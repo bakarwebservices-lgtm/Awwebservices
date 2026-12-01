@@ -41,7 +41,7 @@ export default function AboutPage() {
       <JsonLd data={crumbSchema([{ name: 'About Us', path: '/about' }])} />
       <PageHead
         crumbs={[{ name: 'About' }]}
-        label="Automazio · formerly AW Web Services"
+        label="About Automazio"
         title={<>Built to be <span className="hl" data-paint>owned,</span> not rented.</>}
         lead="We are a small Lahore team that builds custom websites, online stores, ad funnels and the automation behind them, for businesses that are done patching things together."
       />

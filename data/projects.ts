@@ -156,24 +156,29 @@ export const projects: ProjectItem[] = [
     updatedAt: "2026-08-01"
   },
   {
-    slug: "zn-enterprises",
-    title: "ZN Enterprises - AI-Powered BOQ Generator",
-    metaDescription: "AI-assisted bill of quantities generator for an interior design firm, cutting estimation time with automated room-by-room material breakdowns.",
-    category: "Interior Design · AI Automation",
-    client: "ZN Enterprises (Interior Design)",
-    status: "Completed Build",
-    liveUrl: null,
+    slug: "zn-interiors",
+    title: "ZN Interiors - Website, Social Page & BOQ Engine",
+    metaDescription: "Website, social page and an AI-assisted bill of quantities engine for ZN Interiors, an interior design and construction studio in Islamabad.",
+    category: "Interior Design · Website & AI Automation",
+    client: "ZN Interiors (formerly ZN Enterprises)",
+    status: "Live Website + Internal Tool",
+    liveUrl: "https://zninteriors.com",
     tag: null,
-    heroImage: "/images/project-1.jpeg",
+    heroImage: "/images/work/zninteriors-desktop.webp",
     screenshots: [
+      "/images/work/zninteriors-desktop.webp",
       "/images/zn-enterprises/zn-enterprises-intake-wizard.webp",
       "/images/zn-enterprises/zn-enterprises-boq-matrix.webp"
     ],
-    builtWith: ["Instant AI BOQ Generation", "10x Faster Project Estimation", "Multi-Step Client Intake Wizard", "Dynamic Pricing Matrix"],
-    location: "Pakistan",
+    builtWith: ["zninteriors.com Website", "Social Page & Content", "AI BOQ Generation", "Multi-Step Client Intake Wizard"],
+    location: "Islamabad, Pakistan",
     body: {
-      problem: "ZN Enterprises needed a faster way to generate bills of quantities for client projects. Manually itemizing materials, quantities, and costs for every project was slow and inconsistent between team members.",
+      problem: "ZN Interiors (then ZN Enterprises) needed two things: a public face that shows built rooms instead of stock photos, and a faster way to produce bills of quantities. Itemising materials, quantities and costs by hand for every project was slow and varied from person to person.",
       solution: [
+        {
+          heading: "zninteriors.com and the Social Page",
+          text: "A website built around their own finished rooms: built work, a before/after drag of the same room, 3D design views, on-site clips and a four-step process, with WhatsApp and call buttons always in reach on phones. The social page and its content were made to match."
+        },
         {
           heading: "AI-Powered BOQ Generation",
           text: "The system generates structured bills of quantities using AI vision extraction from room specifications, cutting down time needed to produce accurate estimates."
@@ -187,11 +192,100 @@ export const projects: ProjectItem[] = [
           text: "A centralized matrix for interior materials, unit pricing, and labor estimates with dynamic volume scaling, ensuring consistency across all generated proposals."
         }
       ],
-      result: "A faster, more consistent path from client requirements to a usable bill of quantities with automated, room-by-room estimation.",
+      result: "A live site that sells with real built work, and a faster, more consistent path from client requirements to a usable bill of quantities.",
       before: "Days Spent Building Manual BOQ Spreadsheets",
       after: "Instant AI-Generated Itemized Cost Estimates"
     },
-    updatedAt: "2026-08-01"
+    updatedAt: "2026-12-02"
+  },
+  {
+    slug: "hybrid-one-estimating",
+    title: "Hybrid One Estimating - Construction Estimating App",
+    metaDescription: "A complete estimating system for a Houston builder: finds leads, reads plan sets, checks every quantity, prices Good/Better/Best and drafts the proposal for the owner to approve.",
+    category: "Construction · Automation App",
+    client: "Hybrid One Construction (Houston, Texas)",
+    status: "Live Internal App",
+    liveUrl: null,
+    tag: null,
+    heroImage: "/images/hybrid-one/est-takeoff.webp",
+    screenshots: [
+      "/images/hybrid-one/est-takeoff.webp",
+      "/images/hybrid-one/est-estimate.webp",
+      "/images/hybrid-one/est-proposal.webp",
+      "/images/hybrid-one/est-leads.webp"
+    ],
+    builtWith: ["Plan Sets Read & Sorted", "Measured Takeoffs", "Good / Better / Best Pricing", "Owner-Approved Proposals"],
+    location: "Houston, Texas, USA",
+    body: {
+      problem: "Estimating at a construction company lives in plan PDFs, spreadsheets and one person's head. Every bid meant reading the drawing set, measuring by hand, pricing trade by trade and rebuilding the proposal, and only the owner could sign it off.",
+      solution: [
+        {
+          heading: "From Lead to Project",
+          text: "The app finds new jobs in public permit filings, applies the owner's own rules, ranks what is left and looks up who to call. A lead the owner approves becomes a project with one number from first call to signed bid."
+        },
+        {
+          heading: "Plans Read and Measured",
+          text: "Uploaded drawing sets are sorted by trade and sheet. On vector sheets, lengths and areas are read straight from the lines in the file at the printed scale. Claude helps only on scanned sheets, and what it returns is a suggestion for a person to check."
+        },
+        {
+          heading: "No Estimate Until Every Quantity Is Verified",
+          text: "Pricing comes from a locked price book and rate sets, in Good, Better and Best. A missing price shows as 'Not configured' instead of being guessed, and the final estimate stays blocked until every quantity is checked."
+        },
+        {
+          heading: "Proposals the Owner Approves",
+          text: "Proposals, vendor requests and labour scopes come out as PDFs on the company letterhead, stamped DRAFT until the owner approves. Emails are saved as drafts, never sent by the app, and every change is written to an audit log."
+        }
+      ],
+      result: "One app takes a job from permit filing to approved proposal, with every number traceable to a sheet, a price and a person. It also works on a phone, so leads can be called and jobs checked from the field.",
+      before: "Plans, Spreadsheets & Re-typed Proposals",
+      after: "One Checked Path from Lead to Proposal"
+    },
+    updatedAt: "2026-12-02"
+  },
+  {
+    slug: "hybrid-one-operations",
+    title: "Hybrid One Operations - Company Operations App",
+    metaDescription: "One phone-first app that runs a construction company: chats, tasks, approvals, money, projects, documents, people and procurement, with an AI assistant on top.",
+    category: "Construction · Operations App",
+    client: "Hybrid One Construction (Houston, Texas)",
+    status: "Live Internal App",
+    liveUrl: null,
+    tag: null,
+    heroImage: "/images/hybrid-one/ops-trio.webp",
+    screenshots: [
+      "/images/hybrid-one/ops-trio.webp",
+      "/images/hybrid-one/ops-projects.webp",
+      "/images/hybrid-one/ops-money.webp",
+      "/images/hybrid-one/ops-chats.webp",
+      "/images/hybrid-one/ops-procurement.webp"
+    ],
+    builtWith: ["Chats & Approvals", "Money & QuickBooks View", "Projects & Procurement", "Built-in AI Assistant"],
+    location: "Houston, Texas, USA",
+    body: {
+      problem: "The company ran on WhatsApp threads, email, spreadsheets and the owner's memory. Approvals waited in chats, money lived in separate tools, and nobody had one place to see what needed doing today.",
+      solution: [
+        {
+          heading: "Today and Command Center",
+          text: "The owner opens the app to what needs them: approvals with Approve, Decline, Hold and Ask buttons, work status, risks and what happened in the last 24 hours."
+        },
+        {
+          heading: "Chats, Tasks and People",
+          text: "Company chats, groups, calls and meetings in one place. A request can be handed to the right person, project lead or department head as a task, and the sender hears back when it is done or late."
+        },
+        {
+          heading: "Money, Projects and Procurement",
+          text: "Cash flow, receivables, payables, loans, P&L and the QuickBooks view, each figure marked reported or estimated. Projects show contract, paid and due; procurement covers invoices, quotes, orders and vendors."
+        },
+        {
+          heading: "An AI Assistant That Knows the Company",
+          text: "Ask it 'what needs my approval today?' or tell it what happened, and it answers from the company's own records."
+        }
+      ],
+      result: "One phone-first app for running the whole company: messages, decisions, money and projects in the same place, set up together with the company's Google Drive.",
+      before: "Chats, Email, Spreadsheets & Memory",
+      after: "One App for the Whole Company"
+    },
+    updatedAt: "2026-12-02"
   },
   {
     slug: "ventura-auto",

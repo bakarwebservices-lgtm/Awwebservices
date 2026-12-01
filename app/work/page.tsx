@@ -18,18 +18,18 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title: 'Work | Automazio', description: DESC, images: ['/images/og.png'] },
 };
 
-const SYSTEMS = ['vortex-rings', 'css-kro', 'zn-enterprises', 'attireburg'];
+const SYSTEMS = ['hybrid-one-estimating', 'hybrid-one-operations', 'vortex-rings', 'zn-interiors', 'css-kro', 'attireburg'];
 const CONCEPT_CASES: Record<string, string> = { ventura: 'ventura-auto', swannah: 'swanah', gull: 'gull-flowers' };
 
 export default function WorkIndexPage() {
   const tiles: WorkTile[] = [
-    ...liveWork.map((w) => ({
-      key: 'live-' + w.id, group: 'stores' as const, name: w.name, sub: `${w.domain} · ${w.niche}`,
-      img: `/images/work/${w.id}-desktop.webp`, href: w.url, external: true, kind: 'Live',
-    })),
     ...SYSTEMS.map((slug) => projects.find((p) => p.slug === slug)!).map((p) => ({
       key: 'sys-' + p.slug, group: 'systems' as const, name: p.title.split(' - ')[0], sub: `${p.title.split(' - ')[1] ?? p.category} · ${p.location ?? ''}`.replace(/ · $/, ''),
       img: p.screenshots[0] || p.heroImage, href: `/work/${p.slug}`, external: false, kind: 'Case study',
+    })),
+    ...liveWork.map((w) => ({
+      key: 'live-' + w.id, group: 'stores' as const, name: w.name, sub: `${w.domain} · ${w.niche}`,
+      img: `/images/work/${w.id}-desktop.webp`, href: w.url, external: true, kind: 'Live',
     })),
     ...concepts.map((c) => ({
       key: 'con-' + c.id, group: 'concepts' as const, name: c.name, sub: `${c.niche} · concept homepage`,

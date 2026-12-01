@@ -28,7 +28,7 @@ export const testimonials: Testimonial[] = [
     id: 'zn-enterprises',
     name: 'Saad Zaffar',
     title: 'CEO & Founder',
-    company: 'ZN Enterprises',
+    company: 'ZN Interiors',
     avatar: '/images/reviews/zn-enterprises.jpeg',
     highlight: 'An intelligent BOQ engine that slashed our project estimation cycle from days to minutes.',
     quote:

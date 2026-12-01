@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from 'next';
 import React from 'react';
 import Script from 'next/script';
-import { Bricolage_Grotesque, Inter } from 'next/font/google';
+import { Archivo } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ChatWidget from '@/components/ChatWidget';
@@ -10,13 +10,9 @@ import Motion from '@/components/Motion';
 import '@/css/chat-widget.css';
 import '@/css/site.css';
 
-const display = Bricolage_Grotesque({
-  subsets: ['latin'],
-  weight: ['600', '700', '800'],
-  variable: '--ff-display',
-  display: 'swap',
-});
-const body = Inter({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--ff-body', display: 'swap' });
+/* One variable family: the wide cut (wdth axis) for headings, the normal cut for text. */
+const display = Archivo({ subsets: ['latin'], axes: ['wdth'], variable: '--ff-display', display: 'swap' });
+const body = Archivo({ subsets: ['latin'], variable: '--ff-body', display: 'swap' });
 
 export const viewport: Viewport = {
   themeColor: '#F6F2EA',

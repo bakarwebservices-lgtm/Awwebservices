@@ -18,6 +18,55 @@ export interface ServiceItem {
 
 export const services: ServiceItem[] = [
   {
+    slug: "website-design",
+    short: "Websites",
+    oneLine: "Fast, custom sites for businesses that only have a Facebook page today.",
+    title: "Custom Website Design & Development",
+    metaDescription: "Custom-built, fast-loading websites for local businesses and growing brands. If you have a Facebook page but no website, this is where you start.",
+    primaryKeyword: "custom website design",
+    longTailKeywords: [
+      "business website development",
+      "Next.js website developer",
+      "website for local business no online presence"
+    ],
+    heading: "If your business only has a Facebook page, you're losing customers to Google",
+    intro: "A lot of businesses run entirely on a Facebook page and word of mouth. That works until someone searches for you on Google and finds nothing, or finds a competitor instead. We build fast, custom websites that give a business an actual presence people can find and trust.",
+    whatWeHandle: [
+      "Custom design built around your business, not a recycled template",
+      "Mobile-first, fast-loading pages (most visitors are on their phone, and slow sites lose them before they read anything)",
+      "Built on modern infrastructure (Next.js, Node.js) rather than page builders that slow down as content grows",
+      "Booking, quote, or contact forms built directly into the site so visitors can act immediately",
+      "SEO structure from day one, so the site is actually findable, not just online"
+    ],
+    whyItMatters: "A website isn't a formality, it's usually the first real interaction a potential customer has with a business before they call or visit. A slow, generic, or missing website costs more in lost customers than most businesses realize.",
+    updatedAt: "2026-08-01"
+  },
+  {
+    slug: "business-automation",
+    short: "Automation",
+    oneLine: "Business apps, estimating tools and order systems that update themselves, so the spreadsheet can retire.",
+    title: "Business Automation & Workflow Systems",
+    metaDescription: "Custom workflow automation replacing manual spreadsheets and disconnected tools with real-time systems for order tracking, reporting, and operations.",
+    primaryKeyword: "business workflow automation",
+    longTailKeywords: [
+      "custom business automation solutions",
+      "automate order management system",
+      "real-time profit and loss dashboard",
+      "automated invoice and shipping sync"
+    ],
+    heading: "Replace the spreadsheets with a system that updates itself",
+    intro: "Most growing businesses hit a point where spreadsheets and manual reconciliation can't keep up. We build custom automation that connects the tools you already use so data moves on its own instead of someone re-entering it every day.",
+    whatWeHandle: [
+      "Order-to-profit systems that calculate margins automatically as orders move through your pipeline",
+      "Courier and shipping cost syncing, pulled directly from provider APIs instead of manual entry",
+      "Custom admin dashboards that give a single source of truth across sales, inventory, and fulfillment",
+      "Workflow automation between your existing tools (CRM, accounting, communication platforms)",
+      "Automated reporting so daily or weekly numbers are ready without someone compiling them by hand"
+    ],
+    whyItMatters: "Off-the-shelf automation tools solve generic problems. Most real businesses have workflows specific enough that a generic tool needs constant workarounds. We build automation around how your business actually operates, not around a template that assumes you're identical to every other client.",
+    updatedAt: "2026-08-01"
+  },
+  {
     slug: "e-commerce",
     short: "Online stores",
     oneLine: "Your own store with WhatsApp COD confirmation, courier booking and profit built in.",
@@ -42,55 +91,6 @@ export const services: ServiceItem[] = [
       "Full infrastructure handoff: database, repository, and hosting access are yours, not locked to us"
     ],
     whyItMatters: "A platform like Shopify takes a percentage of every sale and limits what you can customize. For COD brands specifically, most platforms weren't built with cash-on-delivery, return rates, or courier reconciliation in mind, so businesses end up bolting on spreadsheets anyway. We build the courier sync and profit tracking into the system from day one.",
-    updatedAt: "2026-08-01"
-  },
-  {
-    slug: "business-automation",
-    short: "Automation",
-    oneLine: "Order, courier and profit systems that update themselves, so the spreadsheet can retire.",
-    title: "Business Automation & Workflow Systems",
-    metaDescription: "Custom workflow automation replacing manual spreadsheets and disconnected tools with real-time systems for order tracking, reporting, and operations.",
-    primaryKeyword: "business workflow automation",
-    longTailKeywords: [
-      "custom business automation solutions",
-      "automate order management system",
-      "real-time profit and loss dashboard",
-      "automated invoice and shipping sync"
-    ],
-    heading: "Replace the spreadsheets with a system that updates itself",
-    intro: "Most growing businesses hit a point where spreadsheets and manual reconciliation can't keep up. We build custom automation that connects the tools you already use so data moves on its own instead of someone re-entering it every day.",
-    whatWeHandle: [
-      "Order-to-profit systems that calculate margins automatically as orders move through your pipeline",
-      "Courier and shipping cost syncing, pulled directly from provider APIs instead of manual entry",
-      "Custom admin dashboards that give a single source of truth across sales, inventory, and fulfillment",
-      "Workflow automation between your existing tools (CRM, accounting, communication platforms)",
-      "Automated reporting so daily or weekly numbers are ready without someone compiling them by hand"
-    ],
-    whyItMatters: "Off-the-shelf automation tools solve generic problems. Most real businesses have workflows specific enough that a generic tool needs constant workarounds. We build automation around how your business actually operates, not around a template that assumes you're identical to every other client.",
-    updatedAt: "2026-08-01"
-  },
-  {
-    slug: "website-design",
-    short: "Websites",
-    oneLine: "Fast, custom sites for businesses that only have a Facebook page today.",
-    title: "Custom Website Design & Development",
-    metaDescription: "Custom-built, fast-loading websites for local businesses and growing brands. If you have a Facebook page but no website, this is where you start.",
-    primaryKeyword: "custom website design",
-    longTailKeywords: [
-      "business website development",
-      "Next.js website developer",
-      "website for local business no online presence"
-    ],
-    heading: "If your business only has a Facebook page, you're losing customers to Google",
-    intro: "A lot of businesses run entirely on a Facebook page and word of mouth. That works until someone searches for you on Google and finds nothing, or finds a competitor instead. We build fast, custom websites that give a business an actual presence people can find and trust.",
-    whatWeHandle: [
-      "Custom design built around your business, not a recycled template",
-      "Mobile-first, fast-loading pages (most visitors are on their phone, and slow sites lose them before they read anything)",
-      "Built on modern infrastructure (Next.js, Node.js) rather than page builders that slow down as content grows",
-      "Booking, quote, or contact forms built directly into the site so visitors can act immediately",
-      "SEO structure from day one, so the site is actually findable, not just online"
-    ],
-    whyItMatters: "A website isn't a formality, it's usually the first real interaction a potential customer has with a business before they call or visit. A slow, generic, or missing website costs more in lost customers than most businesses realize.",
     updatedAt: "2026-08-01"
   },
   {

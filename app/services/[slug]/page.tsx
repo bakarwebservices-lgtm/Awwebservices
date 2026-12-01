@@ -91,8 +91,8 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
   const others = services.filter((s) => s.slug !== service.slug);
   const isStore = service.slug === 'e-commerce';
   const related = projects.filter((p) => !p.tag && (
-    (service.slug === 'business-automation' && ['vortex-rings', 'zn-enterprises', 'css-kro'].includes(p.slug)) ||
-    (service.slug === 'website-design' && ['css-kro', 'zn-enterprises'].includes(p.slug)) ||
+    (service.slug === 'business-automation' && ['hybrid-one-estimating', 'hybrid-one-operations', 'vortex-rings', 'zn-interiors', 'css-kro'].includes(p.slug)) ||
+    (service.slug === 'website-design' && ['zn-interiors', 'css-kro'].includes(p.slug)) ||
     (service.slug === 'e-commerce' && ['attireburg', 'vortex-rings'].includes(p.slug))
   ));
 

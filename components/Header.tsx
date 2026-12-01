@@ -14,13 +14,12 @@ const links = [
   { href: '/contact', label: 'Contact' },
 ];
 
-export function Mark({ sub = true }: { sub?: boolean }) {
+export function Mark(_props: { sub?: boolean }) {
   return (
     <span className="mark">
       <span className="mark__box" aria-hidden="true">Az</span>
       <span className="mark__name">
         <span className="mark__word">automaz<b>io</b></span>
-        {sub && <small>Formerly AW Web Services</small>}
       </span>
     </span>
   );

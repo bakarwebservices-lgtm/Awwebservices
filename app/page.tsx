@@ -4,7 +4,6 @@ import React from 'react';
 import JsonLd from '@/components/JsonLd';
 import Reel from '@/components/home/Reel';
 import Clock from '@/components/home/Clock';
-import StoreRail from '@/components/home/StoreRail';
 import CaseList from '@/components/home/CaseList';
 import DragRail from '@/components/home/DragRail';
 import Words from '@/components/Words';
@@ -50,7 +49,7 @@ export default function HomePage() {
     sameAs: ['https://www.facebook.com/awwebservices', 'https://www.instagram.com/awwebservices'],
   };
 
-  const caseSlugs = ['vortex-rings', 'css-kro', 'zn-enterprises', 'attireburg'];
+  const caseSlugs = ['hybrid-one-estimating', 'hybrid-one-operations', 'vortex-rings', 'zn-interiors', 'css-kro', 'attireburg'];
   const cases = caseSlugs.map((s) => projects.find((p) => p.slug === s)!).filter(Boolean);
 
   return (
@@ -61,7 +60,7 @@ export default function HomePage() {
       <section className="hero">
         <div className="wrap">
           <div className="hero__top">
-            <span className="label">Web · E-commerce · Marketing · Automation</span>
+            <span className="label">Websites · Apps · Automation · Marketing</span>
             <span className="label label--plain muted">Lahore · <Clock /> PKT</span>
           </div>
           <h1 className="hero__title">
@@ -71,7 +70,7 @@ export default function HomePage() {
           </h1>
           <div className="hero__bottom">
             <p className="lead">
-              Custom websites, online stores, Meta ads and business automation for companies in Pakistan and abroad.
+              Websites, business apps, automation and Meta ads for companies in Pakistan, the US and Europe.
               Built around how you work, and fully yours.
             </p>
             <p className="hero__note">
@@ -129,23 +128,34 @@ export default function HomePage() {
         <div className="wrap">
           <div className="stores-head">
             <div>
-              <span className="label" style={{ color: 'var(--emerald-light)' }}>Behind the storefront</span>
+              <span className="label" style={{ color: 'var(--emerald-light)' }}>Apps &amp; automation</span>
               <h2 className="h2" id="cases-title" style={{ marginTop: 22, maxWidth: '14ch' }}>
                 Systems that run the business.
               </h2>
             </div>
             <p className="lead" style={{ maxWidth: '32ch' }}>
-              Profit engines, AI graders and estimating tools, built around how one team actually works.
+              Estimating apps, company operations apps, profit engines and AI graders, each built around how one team actually works.
             </p>
           </div>
           <CaseList items={cases} />
         </div>
       </section>
 
-      {/* E-COMMERCE PROJECTS */}
-      <div id="stores">
-        <StoreRail />
-      </div>
+      {/* E-COMMERCE: one band, the full story lives on stores.automazio.com */}
+      <section className="storeband" id="stores" aria-labelledby="storeband-title">
+        <div className="wrap storeband__in">
+          <div>
+            <span className="label">Online stores</span>
+            <h2 className="h3" id="storeband-title" style={{ marginTop: 16 }}>Selling online in Pakistan? Stores have their own home now.</h2>
+          </div>
+          <div className="storeband__shots" aria-hidden="true">
+            {['baytak', 'hma', 'nain', 'vortex'].map((id) => (
+              <img key={id} src={`/images/work/${id}-mobile.webp`} alt="" loading="lazy" />
+            ))}
+          </div>
+          <a className="btn" href="https://stores.automazio.com" target="_blank" rel="noopener noreferrer">Automazio Stores <Arrow /></a>
+        </div>
+      </section>
 
       {/* CONCEPTS / FREE MOCKUP */}
       <section className="section" aria-labelledby="concepts-title">

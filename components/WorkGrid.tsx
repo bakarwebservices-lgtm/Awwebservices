@@ -16,8 +16,8 @@ export interface WorkTile {
 
 const groups = [
   { id: 'all', label: 'Everything' },
+  { id: 'systems', label: 'Apps & systems' },
   { id: 'stores', label: 'Live stores & sites' },
-  { id: 'systems', label: 'Systems' },
   { id: 'concepts', label: 'Free mockups' },
 ] as const;
 
