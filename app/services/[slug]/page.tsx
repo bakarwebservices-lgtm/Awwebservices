@@ -110,7 +110,7 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
       >
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 36 }}>
           <a className="btn btn--emerald" href={`https://wa.me/923061513191?text=${encodeURIComponent(`Hi Automazio, I'm interested in ${service.title}.`)}`} target="_blank" rel="noopener noreferrer">Talk on WhatsApp</a>
-          <Link className="btn btn--line" href="/work">See related work</Link>
+          {isStore ? <a className="btn btn--line" href="https://stores.automazio.com">See Automazio Stores</a> : <Link className="btn btn--line" href="/work">See related work</Link>}
         </div>
       </PageHead>
 

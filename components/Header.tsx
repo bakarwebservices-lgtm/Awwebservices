@@ -8,6 +8,7 @@ import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL } from '@/lib/siteC
 const links = [
   { href: '/work', label: 'Work' },
   { href: '/services', label: 'Services' },
+  { href: 'https://stores.automazio.com', label: 'Stores' },
   { href: '/about', label: 'About' },
   { href: '/blog', label: 'Journal' },
   { href: '/contact', label: 'Contact' },

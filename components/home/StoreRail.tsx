@@ -105,7 +105,7 @@ export default function StoreRail() {
           ))}
           <div className="store store--end">
             <h3 className="h3">Want one for your brand?</h3>
-            <Link className="link" href="/services/e-commerce">How our stores work</Link>
+            <a className="link" href="https://stores.automazio.com">How our stores work</a>
           </div>
         </div>
         <div className="wrap rail-foot">
