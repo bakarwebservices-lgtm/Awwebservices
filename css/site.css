@@ -790,3 +790,6 @@ html { overflow-x: clip; }
 .mark__word { font-family: var(--font-display); font-weight: 800; font-size: 21px; letter-spacing: -0.04em; line-height: 1; }
 .mark__word b { color: var(--emerald); font-weight: 800; }
 .foot .mark__word b, body.menu-open .nav .mark__word b { color: var(--emerald-light); }
+.reel { touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.reel.is-grabbing { cursor: grabbing; }
+.reel.is-grabbing .reel__item .phone { transform: scale(0.97); }
