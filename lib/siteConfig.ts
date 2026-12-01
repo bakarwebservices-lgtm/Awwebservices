@@ -1,10 +1,10 @@
 /**
  * Centralized site configuration and contact constants.
- * Standardized on www.awweb.online for uniform technical SEO canonicalization.
+ * Standardized on automazio.com for uniform technical SEO canonicalization.
  */
-export const SITE_URL = 'https://www.awweb.online';
+export const SITE_URL = 'https://automazio.com';
 
-export const SITE_NAME = 'AW Web Services';
+export const SITE_NAME = 'Automazio';
 
 export const WHATSAPP_NUMBER = '03061513191';
 export const WHATSAPP_INTL = '+92 306 1513191';

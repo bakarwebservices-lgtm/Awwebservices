@@ -6,21 +6,21 @@ import PageHead from '@/components/PageHead';
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Privacy Policy for AW Web Services (awweb.online). Learn how we handle your contact information, analytics data, and protect your privacy.',
+  description: 'Privacy Policy for Automazio (automazio.com). Learn how we handle your contact information, analytics data, and protect your privacy.',
   alternates: {
-    canonical: 'https://www.awweb.online/privacy-policy',
+    canonical: 'https://automazio.com/privacy-policy',
   },
   openGraph: {
     title: 'Privacy Policy',
-    description: 'Privacy Policy for AW Web Services (awweb.online). Learn how we handle your contact information, analytics data, and protect your privacy.',
-    url: 'https://www.awweb.online/privacy-policy',
+    description: 'Privacy Policy for Automazio (automazio.com). Learn how we handle your contact information, analytics data, and protect your privacy.',
+    url: 'https://automazio.com/privacy-policy',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services Privacy Policy' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio Privacy Policy' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Privacy Policy | AW Web Services',
-    description: 'Privacy Policy for AW Web Services (awweb.online).',
+    title: 'Privacy Policy | Automazio',
+    description: 'Privacy Policy for Automazio (automazio.com).',
     images: ['/images/og.png'],
   },
 };
@@ -30,8 +30,8 @@ export default function PrivacyPolicyPage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.awweb.online' },
-      { '@type': 'ListItem', position: 2, name: 'Privacy Policy', item: 'https://www.awweb.online/privacy-policy' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://automazio.com' },
+      { '@type': 'ListItem', position: 2, name: 'Privacy Policy', item: 'https://automazio.com/privacy-policy' },
     ],
   };
 
@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
         <div className="wrap">
           <div className="prose">
             <p>
-              AW Web Services (&quot;AWWeb,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the website awweb.online. This policy explains what information we collect, how we use it, and the choices you have.
+              Automazio (&quot;Automazio,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;) operates the website automazio.com. This policy explains what information we collect, how we use it, and the choices you have.
             </p>
 
             <h2>Information We Collect</h2>
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
               <li>Budget range (optional)</li>
               <li>Project details you provide</li>
             </ul>
-            <p>We do not collect payment information on awweb.online. We do not process e-commerce transactions on this site.</p>
+            <p>We do not collect payment information on automazio.com. We do not process e-commerce transactions on this site.</p>
 
             <h3 className="text-xl font-bold mt-6 mb-3">Automatically Collected Information</h3>
             <p>Like most websites, we use analytics tools (Google Analytics) that automatically collect:</p>
@@ -123,7 +123,7 @@ export default function PrivacyPolicyPage() {
             <p className="mb-2">If you have questions about this privacy policy, contact us at:</p>
             <p className="mt-2 leading-relaxed">
               <strong>Email:</strong> <a href="mailto:bakarwebservices@gmail.com">bakarwebservices@gmail.com</a><br />
-              <strong>Website:</strong> www.awweb.online
+              <strong>Website:</strong> automazio.com
             </p>
           </div>
         </div>

@@ -31,7 +31,7 @@ export default function StickyWhatsApp() {
         target="_blank"
         rel="noopener noreferrer"
         className="sticky-whatsapp-btn"
-        aria-label={`Chat with AW Web Services on WhatsApp at ${WHATSAPP_INTL}`}
+        aria-label={`Chat with Automazio on WhatsApp at ${WHATSAPP_INTL}`}
         tabIndex={isChatOpen ? -1 : 0}
       >
 

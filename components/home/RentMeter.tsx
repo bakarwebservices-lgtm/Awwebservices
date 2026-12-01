@@ -63,7 +63,7 @@ export default function RentMeter() {
         <div className="rent__bar"><i style={{ width: `${(rent / max) * 100}%` }} /></div>
       </div>
       <div className="rent__row">
-        <span className="small" style={{ color: 'var(--on-ink-2)' }}>Your own AW store, after you pay once</span>
+        <span className="small" style={{ color: 'var(--on-ink-2)' }}>Your own Automazio store, after you pay once</span>
         <span className="rent__num rent__num--own">Rs 0 / month</span>
         <div className="rent__bar"><i style={{ width: '0%' }} /></div>
       </div>

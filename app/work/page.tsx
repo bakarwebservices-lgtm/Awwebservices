@@ -13,9 +13,9 @@ const DESC =
 export const metadata: Metadata = {
   title: 'Work: live stores, systems and mockups',
   description: DESC,
-  alternates: { canonical: 'https://www.awweb.online/work' },
-  openGraph: { title: 'Work | AW Web Services', description: DESC, url: 'https://www.awweb.online/work', type: 'website', images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services work' }] },
-  twitter: { card: 'summary_large_image', title: 'Work | AW Web Services', description: DESC, images: ['/images/og.png'] },
+  alternates: { canonical: 'https://automazio.com/work' },
+  openGraph: { title: 'Work | Automazio', description: DESC, url: 'https://automazio.com/work', type: 'website', images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio work' }] },
+  twitter: { card: 'summary_large_image', title: 'Work | Automazio', description: DESC, images: ['/images/og.png'] },
 };
 
 const SYSTEMS = ['vortex-rings', 'css-kro', 'zn-enterprises', 'attireburg'];

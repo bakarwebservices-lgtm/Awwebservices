@@ -34,7 +34,7 @@ export function crumbSchema(items: { name: string; path: string }[]) {
       '@type': 'ListItem',
       position: i + 1,
       name: it.name,
-      item: `https://www.awweb.online${it.path}`,
+      item: `https://automazio.com${it.path}`,
     })),
   };
 }

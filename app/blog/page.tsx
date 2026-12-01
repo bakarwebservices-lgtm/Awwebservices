@@ -7,20 +7,20 @@ import EndCta from '@/components/EndCta';
 
 export const metadata: Metadata = {
   title: 'Blog & Insights | Web Development & Automation Articles',
-  description: 'Technical insights, e-commerce infrastructure guides, and business automation strategies from the engineering team at AW Web Services.',
+  description: 'Technical insights, e-commerce infrastructure guides, and business automation strategies from the engineering team at Automazio.',
   alternates: {
-    canonical: 'https://www.awweb.online/blog',
+    canonical: 'https://automazio.com/blog',
   },
   openGraph: {
     title: 'Blog & Insights | Web Development & Automation Articles',
-    description: 'Technical insights, e-commerce infrastructure guides, and business automation strategies from the engineering team at AW Web Services.',
-    url: 'https://www.awweb.online/blog',
+    description: 'Technical insights, e-commerce infrastructure guides, and business automation strategies from the engineering team at Automazio.',
+    url: 'https://automazio.com/blog',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services Blog' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio Blog' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blog & Insights | AW Web Services',
+    title: 'Blog & Insights | Automazio',
     description: 'Technical insights, e-commerce infrastructure guides, and business automation strategies.',
     images: ['/images/og.png'],
   },

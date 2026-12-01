@@ -6,21 +6,21 @@ import PageHead from '@/components/PageHead';
 
 export const metadata: Metadata = {
   title: 'Terms of Service',
-  description: 'Terms of Service for AW Web Services (awweb.online). Read our terms governing site usage, intellectual property, and service disclaimers.',
+  description: 'Terms of Service for Automazio (automazio.com). Read our terms governing site usage, intellectual property, and service disclaimers.',
   alternates: {
-    canonical: 'https://www.awweb.online/terms-of-service',
+    canonical: 'https://automazio.com/terms-of-service',
   },
   openGraph: {
     title: 'Terms of Service',
-    description: 'Terms of Service for AW Web Services (awweb.online). Read our terms governing site usage, intellectual property, and service disclaimers.',
-    url: 'https://www.awweb.online/terms-of-service',
+    description: 'Terms of Service for Automazio (automazio.com). Read our terms governing site usage, intellectual property, and service disclaimers.',
+    url: 'https://automazio.com/terms-of-service',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services Terms of Service' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio Terms of Service' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Terms of Service | AW Web Services',
-    description: 'Terms of Service for AW Web Services (awweb.online).',
+    title: 'Terms of Service | Automazio',
+    description: 'Terms of Service for Automazio (automazio.com).',
     images: ['/images/og.png'],
   },
 };
@@ -30,8 +30,8 @@ export default function TermsOfServicePage() {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.awweb.online' },
-      { '@type': 'ListItem', position: 2, name: 'Terms of Service', item: 'https://www.awweb.online/terms-of-service' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://automazio.com' },
+      { '@type': 'ListItem', position: 2, name: 'Terms of Service', item: 'https://automazio.com/terms-of-service' },
     ],
   };
 
@@ -45,7 +45,7 @@ export default function TermsOfServicePage() {
         <div className="wrap">
           <div className="prose">
             <p>
-              These Terms of Service (&quot;Terms&quot;) govern your use of the website awweb.online (the &quot;Site&quot;), operated by AW Web Services (&quot;AWWeb,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). By using this Site, you agree to these Terms.
+              These Terms of Service (&quot;Terms&quot;) govern your use of the website automazio.com (the &quot;Site&quot;), operated by Automazio (&quot;Automazio,&quot; &quot;we,&quot; &quot;us,&quot; or &quot;our&quot;). By using this Site, you agree to these Terms.
             </p>
 
             <h2>Use of the Site</h2>
@@ -64,12 +64,12 @@ export default function TermsOfServicePage() {
               Descriptions of our services and past projects on this Site are for informational purposes. Case studies reflect real client work; project outcomes described (timelines, metrics, results) are specific to that project's context and are not a guarantee of similar results for future clients.
             </p>
             <p>
-              Any actual engagement for services is governed by a separate agreement or proposal between AWWeb and the client, negotiated directly, not by these Terms.
+              Any actual engagement for services is governed by a separate agreement or proposal between Automazio and the client, negotiated directly, not by these Terms.
             </p>
 
             <h2>Intellectual Property</h2>
             <p>
-              All content on this Site (including text, images, logos, and case study descriptions) is the property of AW Web Services unless otherwise noted, and may not be reproduced, distributed, or used without our written permission.
+              All content on this Site (including text, images, logos, and case study descriptions) is the property of Automazio unless otherwise noted, and may not be reproduced, distributed, or used without our written permission.
             </p>
             <p>
               Client names, logos, and project details featured in our portfolio are shown with permission or represent our own work on those projects; if you are a featured client and wish to have your project details removed or modified, contact us.
@@ -87,7 +87,7 @@ export default function TermsOfServicePage() {
 
             <h2>Limitation of Liability</h2>
             <p>
-              To the fullest extent permitted by law, AW Web Services shall not be liable for any indirect, incidental, or consequential damages arising from your use of this Site.
+              To the fullest extent permitted by law, Automazio shall not be liable for any indirect, incidental, or consequential damages arising from your use of this Site.
             </p>
 
             <h2>Changes to These Terms</h2>
@@ -104,7 +104,7 @@ export default function TermsOfServicePage() {
             <p className="mb-2">Questions about these Terms can be sent to:</p>
             <p className="mt-2 leading-relaxed">
               <strong>Email:</strong> <a href="mailto:bakarwebservices@gmail.com">bakarwebservices@gmail.com</a><br />
-              <strong>Website:</strong> www.awweb.online
+              <strong>Website:</strong> automazio.com
             </p>
           </div>
         </div>

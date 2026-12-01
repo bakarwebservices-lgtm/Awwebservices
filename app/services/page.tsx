@@ -10,18 +10,18 @@ export const metadata: Metadata = {
   title: 'Services: web design, e-commerce, marketing & automation',
   description: 'Explore custom web development, owned e-commerce systems, Meta ads management, business workflow automation, and virtual assistance services.',
   alternates: {
-    canonical: 'https://www.awweb.online/services',
+    canonical: 'https://automazio.com/services',
   },
   openGraph: {
-    title: 'Services Overview | Web Design, E-Commerce & Automation | AW Web Services',
+    title: 'Services Overview | Web Design, E-Commerce & Automation | Automazio',
     description: 'Explore custom web development, owned e-commerce systems, Meta ads management, business workflow automation, and virtual assistance services.',
-    url: 'https://www.awweb.online/services',
+    url: 'https://automazio.com/services',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services Overview' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio Overview' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Services Overview | Web Design, E-Commerce & Automation | AW Web Services',
+    title: 'Services Overview | Web Design, E-Commerce & Automation | Automazio',
     description: 'Custom e-commerce platforms, business workflow automation, web design, and digital marketing.',
     images: ['/images/og.png'],
   },

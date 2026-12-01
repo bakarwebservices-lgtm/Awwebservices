@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="wrap">
         <div className="foot__grid">
           <div className="foot__brand">
-            <Link href="/" aria-label="AW Web Services, home"><Mark /></Link>
+            <Link href="/" aria-label="Automazio, home"><Mark /></Link>
             <p>Websites, online stores, Meta ads and automation for growing businesses. Custom-built, and fully yours.</p>
           </div>
           <div>
@@ -42,7 +42,7 @@ export default function Footer() {
         </div>
         <div className="foot__big" aria-hidden="true">Own it.</div>
         <div className="foot__bottom">
-          <span>© {new Date().getFullYear()} AW Web Services · Lahore, Pakistan</span>
+          <span>© {new Date().getFullYear()} Automazio · Lahore, Pakistan</span>
           <span>
             <Link href="/privacy-policy">Privacy</Link> &nbsp;·&nbsp; <Link href="/terms-of-service">Terms</Link>
           </span>

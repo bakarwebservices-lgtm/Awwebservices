@@ -2,7 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import { WHATSAPP_LINK } from '@/lib/siteConfig';
 
-const MOCKUP_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi AW Web Services, I would like to discuss a project.')}`;
+const MOCKUP_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi Automazio, I would like to discuss a project.')}`;
 
 const Arrow = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

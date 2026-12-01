@@ -25,25 +25,25 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.awweb.online'),
+  metadataBase: new URL('https://automazio.com'),
   title: {
-    default: 'AW Web Services | Websites, e-commerce, marketing & automation',
-    template: '%s | AW Web Services',
+    default: 'Automazio | Websites, e-commerce, marketing & automation',
+    template: '%s | Automazio',
   },
   description:
-    'AW Web Services is a Lahore digital agency: custom websites, e-commerce stores, Meta ads, business automation and virtual assistance, built for growth and fully owned by you.',
+    'Automazio is a Lahore digital agency: custom websites, e-commerce stores, Meta ads, business automation and virtual assistance, built for growth and fully owned by you.',
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://www.awweb.online',
-    siteName: 'AW Web Services',
-    title: 'AW Web Services | Websites, e-commerce, marketing & automation',
+    url: 'https://automazio.com',
+    siteName: 'Automazio',
+    title: 'Automazio | Websites, e-commerce, marketing & automation',
     description: 'Custom websites, online stores, Meta ads and automation, fully owned by you.',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AW Web Services | Websites, e-commerce, marketing & automation',
+    title: 'Automazio | Websites, e-commerce, marketing & automation',
     description: 'Custom websites, online stores, Meta ads and automation.',
     images: ['/images/og.png'],
   },

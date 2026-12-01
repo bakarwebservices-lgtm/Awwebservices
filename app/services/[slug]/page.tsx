@@ -27,11 +27,11 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   const service = services.find((s) => s.slug === params.slug);
   if (!service) {
     return {
-      title: 'Service Not Found | AW Web Services',
+      title: 'Service Not Found | Automazio',
     };
   }
 
-  const url = `https://www.awweb.online/services/${service.slug}`;
+  const url = `https://automazio.com/services/${service.slug}`;
 
   return {
     title: service.title,
@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
       canonical: url,
     },
     openGraph: {
-      title: `${service.title} | AW Web Services`,
+      title: `${service.title} | Automazio`,
       description: service.metaDescription,
       url: url,
       type: 'website',
@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${service.title} | AW Web Services`,
+      title: `${service.title} | Automazio`,
       description: service.metaDescription,
       images: ['/images/og.png'],
     },
@@ -67,9 +67,9 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.awweb.online' },
-      { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://www.awweb.online/services' },
-      { '@type': 'ListItem', position: 3, name: service.title, item: `https://www.awweb.online/services/${service.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://automazio.com' },
+      { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://automazio.com/services' },
+      { '@type': 'ListItem', position: 3, name: service.title, item: `https://automazio.com/services/${service.slug}` },
     ],
   };
 
@@ -81,11 +81,11 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
     description: service.metaDescription,
     provider: {
       '@type': 'Organization',
-      name: 'AW Web Services',
-      url: 'https://www.awweb.online',
+      name: 'Automazio',
+      url: 'https://automazio.com',
     },
     areaServed: 'Worldwide',
-    termsOfService: 'https://www.awweb.online/terms-of-service',
+    termsOfService: 'https://automazio.com/terms-of-service',
   };
 
   const others = services.filter((s) => s.slug !== service.slug);
@@ -109,7 +109,7 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
         lead={service.intro}
       >
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 36 }}>
-          <a className="btn btn--emerald" href={`https://wa.me/923061513191?text=${encodeURIComponent(`Hi AW Web Services, I'm interested in ${service.title}.`)}`} target="_blank" rel="noopener noreferrer">Talk on WhatsApp</a>
+          <a className="btn btn--emerald" href={`https://wa.me/923061513191?text=${encodeURIComponent(`Hi Automazio, I'm interested in ${service.title}.`)}`} target="_blank" rel="noopener noreferrer">Talk on WhatsApp</a>
           <Link className="btn btn--line" href="/work">See related work</Link>
         </div>
       </PageHead>

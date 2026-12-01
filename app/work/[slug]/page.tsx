@@ -23,11 +23,11 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
   const project = projects.find((p) => p.slug === params.slug);
   if (!project) {
     return {
-      title: 'Project Not Found | AW Web Services',
+      title: 'Project Not Found | Automazio',
     };
   }
 
-  const url = `https://www.awweb.online/work/${project.slug}`;
+  const url = `https://automazio.com/work/${project.slug}`;
 
   return {
     title: `${project.title.split(' - ')[0]} case study`,
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
       canonical: url,
     },
     openGraph: {
-      title: `${project.title} | Case Study | AW Web Services`,
+      title: `${project.title} | Case Study | Automazio`,
       description: project.metaDescription,
       url: url,
       type: 'article',
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${project.title} | Case Study | AW Web Services`,
+      title: `${project.title} | Case Study | Automazio`,
       description: project.metaDescription,
       images: [project.heroImage],
     },
@@ -62,9 +62,9 @@ export default function DynamicProjectPage({ params }: ProjectPageProps) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.awweb.online' },
-      { '@type': 'ListItem', position: 2, name: 'Work', item: 'https://www.awweb.online/work' },
-      { '@type': 'ListItem', position: 3, name: project.title, item: `https://www.awweb.online/work/${project.slug}` },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://automazio.com' },
+      { '@type': 'ListItem', position: 2, name: 'Work', item: 'https://automazio.com/work' },
+      { '@type': 'ListItem', position: 3, name: project.title, item: `https://automazio.com/work/${project.slug}` },
     ],
   };
 
@@ -75,10 +75,10 @@ export default function DynamicProjectPage({ params }: ProjectPageProps) {
     description: project.metaDescription,
     author: {
       '@type': 'Organization',
-      name: 'AW Web Services',
-      url: 'https://www.awweb.online',
+      name: 'Automazio',
+      url: 'https://automazio.com',
     },
-    image: `https://www.awweb.online${project.heroImage}`,
+    image: `https://automazio.com${project.heroImage}`,
   };
 
   const idx = projects.findIndex((p) => p.slug === project.slug);

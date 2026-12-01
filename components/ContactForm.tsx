@@ -22,7 +22,7 @@ export default function ContactForm() {
     if (!details.trim()) return setErr('Tell us a line or two about the project.');
     setErr('');
     const lines = [
-      `Hi AW Web Services, I'm ${name.trim()}.`,
+      `Hi Automazio, I'm ${name.trim()}.`,
       picked.length ? `Interested in: ${picked.join(', ')}.` : '',
       link.trim() ? `Our current site or Instagram: ${link.trim()}` : '',
       '',

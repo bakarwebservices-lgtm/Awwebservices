@@ -787,3 +787,6 @@ html { overflow-x: clip; }
 .admin-shots .frame img { object-fit: cover; object-position: top left; aspect-ratio: 16 / 10; }
 .admin-shots figcaption { margin-top: 16px; color: var(--ink-2); font-size: 15px; max-width: 46ch; }
 .admin-shots figcaption b { color: var(--ink); font-weight: 600; }
+.mark__word { font-family: var(--font-display); font-weight: 800; font-size: 21px; letter-spacing: -0.04em; line-height: 1; }
+.mark__word b { color: var(--emerald); font-weight: 800; }
+.foot .mark__word b, body.menu-open .nav .mark__word b { color: var(--emerald-light); }

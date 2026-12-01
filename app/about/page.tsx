@@ -10,20 +10,20 @@ import { testimonials } from '@/data/testimonials';
 
 export const metadata: Metadata = {
   title: 'About: a Lahore studio for web, e-commerce and automation',
-  description: 'Learn about AW Web Services. We build owned e-commerce platforms, custom web applications, Meta lead funnels, and real-time business workflow automation.',
+  description: 'Learn about Automazio. We build owned e-commerce platforms, custom web applications, Meta lead funnels, and real-time business workflow automation.',
   alternates: {
-    canonical: 'https://www.awweb.online/about',
+    canonical: 'https://automazio.com/about',
   },
   openGraph: {
-    title: 'About Us | Custom Web Development Agency | AW Web Services',
-    description: 'Learn about AW Web Services. We build owned e-commerce platforms, custom web applications, Meta lead funnels, and real-time business workflow automation.',
-    url: 'https://www.awweb.online/about',
+    title: 'About Us | Custom Web Development Agency | Automazio',
+    description: 'Learn about Automazio. We build owned e-commerce platforms, custom web applications, Meta lead funnels, and real-time business workflow automation.',
+    url: 'https://automazio.com/about',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'About AW Web Services' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'About Automazio' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About Us | Custom Web Development Agency | AW Web Services',
+    title: 'About Us | Custom Web Development Agency | Automazio',
     description: 'Custom web development, owned e-commerce, and automated profit engines built for scale.',
     images: ['/images/og.png'],
   },
@@ -41,7 +41,7 @@ export default function AboutPage() {
       <JsonLd data={crumbSchema([{ name: 'About Us', path: '/about' }])} />
       <PageHead
         crumbs={[{ name: 'About' }]}
-        label="AW Web Services · Lahore"
+        label="Automazio · formerly AW Web Services"
         title={<>Built to be <span className="hl" data-paint>owned,</span> not rented.</>}
         lead="We are a small Lahore team that builds custom websites, online stores, ad funnels and the automation behind them, for businesses that are done patching things together."
       />
@@ -62,6 +62,7 @@ export default function AboutPage() {
             <p>Most businesses get locked into subscription platforms, generic templates and spreadsheet workarounds that slow everything down as orders grow.</p>
             <p>We take a different approach. We build custom storefronts, API bridges and internal admin tools that you fully own. From the database to the codebase, every line belongs to your business, and the hosting account is in your name.</p>
             <p>That is why clients keep working with us after launch: there is nothing to escape from, only things to build next.</p>
+            <p><strong>About the name.</strong> Until December 2026 we were AW Web Services. Automazio comes from <em>automazione</em>, Italian for automation, which is what most of our work now comes down to. Same team, same clients, new name.</p>
           </div>
         </div>
       </section>

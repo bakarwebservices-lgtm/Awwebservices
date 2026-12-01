@@ -8,7 +8,7 @@ import React, { useState, useEffect, useRef } from 'react';
 // or configure NEXT_PUBLIC_CHAT_WEBHOOK_URL in your .env.local file.
 // ============================================================================
 const DEFAULT_WEBHOOK_URL =
-  process.env.NEXT_PUBLIC_CHAT_WEBHOOK_URL || 'https://api.awweb.online/webhook/chat';
+  process.env.NEXT_PUBLIC_CHAT_WEBHOOK_URL || 'https://api.automazio.com/webhook/chat';
 
 interface Message {
   id: string;
@@ -76,8 +76,8 @@ interface ChatWidgetProps {
 
 export default function ChatWidget({
   webhookUrl = DEFAULT_WEBHOOK_URL,
-  initialMessage = "👋 Hello! Welcome to AW Web Services. How can we help elevate your digital presence today?",
-  agentName = "AW Assistant",
+  initialMessage = "👋 Hello! Welcome to Automazio. How can we help elevate your digital presence today?",
+  agentName = "Automazio Assistant",
   agentSubtitle = "Digital Agency AI • Online",
 }: ChatWidgetProps) {
   const [isOpen, setIsOpen] = useState(false);
@@ -245,7 +245,7 @@ export default function ChatWidget({
       const errorMessage: Message = {
         id: `err_${Date.now()}`,
         sender: 'bot',
-        text: "I'm having a little trouble connecting to the server right now. Please feel free to email us directly at contact@awweb.online or try again in a moment.",
+        text: "I'm having a little trouble connecting to the server right now. Please feel free to email us directly at contact@automazio.com or try again in a moment.",
         timestamp: botTimeStr,
         isError: true,
       };
@@ -345,7 +345,7 @@ export default function ChatWidget({
         <header className="chat-header">
           <div className="chat-header__info">
             <div className="chat-header__avatar">
-              <div className="chat-header__avatar-icon">AW</div>
+              <div className="chat-header__avatar-icon">Az</div>
               <span className="chat-header__status-dot" title="Online" />
             </div>
             <div className="chat-header__details">
@@ -394,7 +394,7 @@ export default function ChatWidget({
               >
                 {msg.sender === 'bot' && (
                   <div className="chat-message__avatar" aria-hidden="true">
-                    AW
+                    Az
                   </div>
                 )}
                 <div className="chat-message__content">
@@ -410,7 +410,7 @@ export default function ChatWidget({
             {isLoading && (
               <div className="chat-message chat-message--bot chat-message--loading">
                 <div className="chat-message__avatar" aria-hidden="true">
-                  AW
+                  Az
                 </div>
                 <div className="chat-message__content">
                   <div className="chat-message__bubble chat-bubble--loading">
@@ -486,7 +486,7 @@ export default function ChatWidget({
             </button>
           </form>
           <div className="chat-branding">
-            <span>Powered by <strong>AW Web Services</strong></span>
+            <span>Powered by <strong>Automazio</strong></span>
           </div>
         </footer>
       </div>

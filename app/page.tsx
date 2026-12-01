@@ -15,20 +15,20 @@ import { concepts } from '@/data/stores';
 import { testimonials } from '@/data/testimonials';
 import { WHATSAPP_LINK } from '@/lib/siteConfig';
 
-const TITLE = 'AW Web Services | Custom Web Development, E-Commerce, Marketing & Automation';
+const TITLE = 'Automazio | Custom Web Development, E-Commerce, Marketing & Automation';
 const DESC =
-  'AW Web Services is a Lahore digital agency building custom websites, e-commerce stores, Meta ad campaigns and business automation systems, engineered for growth and fully owned by you.';
+  'Automazio is a Lahore digital agency building custom websites, e-commerce stores, Meta ad campaigns and business automation systems, engineered for growth and fully owned by you.';
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
   description: DESC,
-  alternates: { canonical: 'https://www.awweb.online' },
-  openGraph: { title: TITLE, description: DESC, url: 'https://www.awweb.online', type: 'website', images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'AW Web Services' }] },
+  alternates: { canonical: 'https://automazio.com' },
+  openGraph: { title: TITLE, description: DESC, url: 'https://automazio.com', type: 'website', images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Automazio' }] },
   twitter: { card: 'summary_large_image', title: TITLE, description: DESC, images: ['/images/og.png'] },
 };
 
-const START_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi AW Web Services, I would like to discuss a project.')}`;
-const MOCKUP_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi AW, I would like a free homepage mockup for my brand.')}`;
+const START_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi Automazio, I would like to discuss a project.')}`;
+const MOCKUP_LINK = `${WHATSAPP_LINK}?text=${encodeURIComponent('Hi Automazio, I would like a free homepage mockup for my brand.')}`;
 
 const Arrow = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -40,9 +40,9 @@ export default function HomePage() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    name: 'AW Web Services',
-    url: 'https://www.awweb.online',
-    logo: 'https://www.awweb.online/images/logo-mark.png',
+    name: 'Automazio',
+    url: 'https://automazio.com',
+    logo: 'https://automazio.com/images/logo-mark.png',
     description: 'Digital agency in Lahore providing custom web development, e-commerce platforms, digital marketing, business automation and virtual assistance.',
     email: 'bakarwebservices@gmail.com',
     telephone: '+923061513191',

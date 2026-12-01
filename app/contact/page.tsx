@@ -8,21 +8,21 @@ import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL } from '@/lib/siteC
 
 export const metadata: Metadata = {
   title: 'Contact: start a project',
-  description: 'Get in touch with AW Web Services to discuss your custom web development, e-commerce platform, business automation, or Meta ads management project.',
+  description: 'Get in touch with Automazio to discuss your custom web development, e-commerce platform, business automation, or Meta ads management project.',
   alternates: {
-    canonical: 'https://www.awweb.online/contact',
+    canonical: 'https://automazio.com/contact',
   },
   openGraph: {
-    title: 'Contact Us | Request a Consultation | AW Web Services',
-    description: 'Get in touch with AW Web Services to discuss your custom web development, e-commerce platform, business automation, or Meta ads management project.',
-    url: 'https://www.awweb.online/contact',
+    title: 'Contact Us | Request a Consultation | Automazio',
+    description: 'Get in touch with Automazio to discuss your custom web development, e-commerce platform, business automation, or Meta ads management project.',
+    url: 'https://automazio.com/contact',
     type: 'website',
-    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Contact AW Web Services' }],
+    images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Contact Automazio' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Contact Us | Request a Consultation | AW Web Services',
-    description: 'Start your web development, e-commerce, or automation project with AW Web Services.',
+    title: 'Contact Us | Request a Consultation | Automazio',
+    description: 'Start your web development, e-commerce, or automation project with Automazio.',
     images: ['/images/og.png'],
   },
 };

@@ -1,5 +1,5 @@
 /**
- * AW Web Services - Standalone Floating Chat Widget Embed Script
+ * Automazio - Standalone Floating Chat Widget Embed Script
  * Can be embedded into any HTML page by adding:
  * <script src="/chat-widget.js" data-webhook="YOUR_WEBHOOK_URL"></script>
  */
@@ -17,7 +17,7 @@
   const currentScript = document.currentScript;
   const WEBHOOK_URL =
     (currentScript && currentScript.getAttribute('data-webhook')) ||
-    'https://api.awweb.online/webhook/chat';
+    'https://api.automazio.com/webhook/chat';
 
   // 3. Inject Styles
   const style = document.createElement('style');

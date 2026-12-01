@@ -16,10 +16,10 @@ const links = [
 export function Mark({ sub = true }: { sub?: boolean }) {
   return (
     <span className="mark">
-      <span className="mark__box" aria-hidden="true">AW</span>
+      <span className="mark__box" aria-hidden="true">Az</span>
       <span className="mark__name">
-        AW Web Services
-        {sub && <small>Digital agency · Lahore</small>}
+        <span className="mark__word">automaz<b>io</b></span>
+        {sub && <small>Formerly AW Web Services</small>}
       </span>
     </span>
   );
@@ -59,7 +59,7 @@ export default function Header() {
     <>
       <header className={`nav ${scrolled ? 'is-scrolled' : ''} ${hidden && !open ? 'is-hidden' : ''}`}>
         <div className="wrap nav__in">
-          <Link href="/" aria-label="AW Web Services, home">
+          <Link href="/" aria-label="Automazio, home">
             <Mark />
           </Link>
           <nav className="nav__links" aria-label="Main">
