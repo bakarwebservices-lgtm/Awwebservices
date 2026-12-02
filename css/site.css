@@ -249,14 +249,18 @@ ul, ol { padding: 0; list-style: none; }
 .nav.is-hidden { transform: translateY(-100%); }
 .nav__in { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 76px; }
 .mark { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; letter-spacing: -0.006em; font-size: 16px; }
-.mark__box {
-  width: 40px; height: 40px; border-radius: 9px;
-  background: var(--emerald); color: var(--paper);
-  display: grid; place-items: center;
-  font-family: var(--font-display); font-variation-settings: 'wdth' var(--wdth, 112); font-weight: 800; font-size: 17px; letter-spacing: -0.024em;
-  transition: transform 0.5s var(--ease);
-}
-.mark:hover .mark__box { transform: rotate(-8deg); }
+/* Logo: the "z" of automazio drawn as a flow, start node to end node. Colours come from variables so it
+   flips on dark backgrounds. */
+.mark__svg { width: 40px; height: 40px; flex: none; display: block; overflow: visible;
+  --mk-bg: var(--ink); --mk-fg: var(--paper); --mk-node: var(--emerald-light); }
+.mark__tile { fill: var(--mk-bg); }
+.mark__z { fill: none; stroke: var(--mk-fg); stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 90; stroke-dashoffset: 0; }
+.mark__handle { fill: none; stroke: var(--mk-fg); stroke-width: 4; stroke-linecap: round; }
+.mark__node { fill: var(--mk-node); transition: transform 0.5s var(--ease); transform-box: fill-box; transform-origin: center; }
+.mark:hover .mark__z { animation: mark-draw 0.9s var(--ease); }
+.mark:hover .mark__node { transform: scale(1.18); }
+@keyframes mark-draw { from { stroke-dashoffset: 90; } to { stroke-dashoffset: 0; } }
+.foot .mark__svg, body.menu-open .nav .mark__svg { --mk-bg: var(--paper); --mk-fg: var(--ink); --mk-node: var(--emerald); }
 .mark__name small { display: block; font-size: 11px; font-weight: 500; color: var(--ink-2); letter-spacing: 0.01em; margin-top: 1px; }
 .nav__links { display: none; gap: 4px; }
 .nav__links a {

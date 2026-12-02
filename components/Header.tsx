@@ -17,7 +17,12 @@ const links = [
 export function Mark(_props: { sub?: boolean }) {
   return (
     <span className="mark">
-      <span className="mark__box" aria-hidden="true">Az</span>
+      <svg className="mark__svg" viewBox="0 0 64 64" aria-hidden="true">
+        <rect width="64" height="64" rx="15" className="mark__tile" />
+        <path d="M19 20 H45 L19 44 H45" className="mark__z" />
+        <circle cx="19" cy="20" r="6.5" className="mark__node" />
+        <circle cx="45" cy="44" r="6.5" className="mark__node" />
+      </svg>
       <span className="mark__name">
         <span className="mark__word">automaz<b>io</b></span>
       </span>
