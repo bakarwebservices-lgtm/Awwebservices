@@ -452,6 +452,219 @@ export const posts: Post[] = [
     ],
     next: { label: 'Shopify vs your own store: the full comparison', href: 'https://stores.automazio.com/shopify-alternative-pakistan' },
   },
+  {
+    slug: 'meta-pixel-conversions-api-setup',
+    title: 'Meta Pixel and Conversions API: what a proper ads set-up includes',
+    h1: 'What a proper Meta ads set-up actually includes.',
+    paint: 'actually includes',
+    metaDescription:
+      'A proper Meta ads set-up sends each order or lead from both the browser Pixel and your server (Conversions API), with a shared event ID so Meta counts it once. Here is what that includes and why it matters for COD brands.',
+    answer:
+      'A proper Meta ads set-up sends every lead or order to Meta twice: once from the visitor’s browser through the Meta Pixel and once from your server through the Conversions API, with the same event ID so Meta counts it only once. That gives Meta more complete data to find buyers, even when browsers block tracking.',
+    topic: 'Meta ads',
+    date: '2026-12-05',
+    readMins: 6,
+    inShort: [
+      'Pixel: code in the browser that reports what visitors do on your site.',
+      'Conversions API: your server reports the same events directly to Meta.',
+      'Use both, with a matching event_id and event name, so each event is counted once.',
+      'For COD brands, what you report as a sale decides what Meta learns to find.',
+    ],
+    sections: [
+      {
+        h: 'What are the Pixel and the Conversions API?',
+        p: [
+          'The Meta Pixel is a small piece of code on your website. When someone views a product, adds to cart or places an order, it tells Meta from the visitor’s browser. Ad blockers, privacy settings and slow connections stop some of these signals from arriving.',
+          'The Conversions API sends the same events from your server straight to Meta. Meta describes it as a way to send web, app and offline events through one connection. Because it does not depend on the browser, it fills the gaps the Pixel leaves.',
+        ],
+      },
+      {
+        h: 'Why use both, and how is double counting avoided?',
+        p: [
+          'Meta recommends sending events from both. To stop one order being counted twice, both sides send the same event name and the same ID: the Pixel’s eventID must match the server’s event_id. Meta suggests using something unique like the order number. If they match, Meta keeps one copy.',
+        ],
+      },
+      {
+        h: 'Which events should a Pakistani store send?',
+        table: {
+          caption: 'Standard Meta events a typical online store sends',
+          head: ['Event', 'When it fires', 'Why it matters'],
+          rows: [
+            ['ViewContent', 'A product page is opened', 'Builds audiences of people interested in a product'],
+            ['AddToCart', 'An item is added to the cart', 'Shows buying intent for retargeting'],
+            ['InitiateCheckout', 'Checkout starts', 'Finds people who almost bought'],
+            ['Purchase', 'An order is placed (or confirmed)', 'The signal Meta optimises sales campaigns for'],
+            ['Lead', 'A form is submitted', 'The signal for lead campaigns'],
+          ],
+          note: 'Event names are Meta’s standard events. Which ones you need depends on the campaign.',
+        },
+      },
+      {
+        h: 'The COD question: when is it really a purchase?',
+        p: [
+          'With cash on delivery, a placed order is not money in hand. Some orders are fake, some are refused at the door. If every placed order is reported as a Purchase, Meta learns to find people who place orders, including the ones who never pay.',
+          'Because the Conversions API runs on your server, it can send the Purchase when an order is confirmed by the customer instead of the moment it is placed. That way Meta learns from the orders that turn into deliveries. Whatever you choose, keep it consistent so your results can be compared week to week.',
+        ],
+      },
+      {
+        h: 'What a complete set-up includes',
+        list: [
+          'Pixel installed on every page, with the standard events above.',
+          'Conversions API sending the same events from the server, with matching event IDs.',
+          'Your domain verified in Meta Business Manager.',
+          'Customer details such as phone and email sent in hashed form, which Meta uses to match events to people.',
+          'A check in Events Manager that events arrive, are deduplicated and have a good match quality.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Do I need the Conversions API if I already have the Pixel?', a: 'It is strongly recommended. The Pixel misses events when browsers block it; the Conversions API sends them from your server so Meta sees more of your real orders.' },
+      { q: 'Will using both count my sales twice?', a: 'Not if both send the same event name and the same event ID, such as the order number. Meta uses that pair to keep one copy.' },
+      { q: 'Does Shopify or a custom store support the Conversions API?', a: 'Both can. Shopify does it through Meta’s sales channel app; a custom store sends events from its own server, which also lets you choose when an order counts as a purchase.' },
+    ],
+    sources: [
+      { label: 'Meta for Developers: Conversions API', url: 'https://developers.facebook.com/docs/marketing-api/conversions-api' },
+      { label: 'Meta for Developers: Handling duplicate Pixel and Conversions API events', url: 'https://developers.facebook.com/docs/marketing-api/conversions-api/deduplicate-pixel-and-server-events' },
+      { label: 'Meta for Developers: Conversions API best practices', url: 'https://developers.facebook.com/docs/marketing-api/conversions-api/best-practices' },
+      { label: 'Meta for Developers: Server event parameters', url: 'https://developers.facebook.com/docs/marketing-api/conversions-api/parameters/server-event' },
+    ],
+    next: { label: 'How to cut COD returns in Pakistan', href: '/blog/reduce-cod-returns-pakistan' },
+  },
+  {
+    slug: 'get-business-on-google-maps-pakistan',
+    title: 'How to get your business on Google Maps in Pakistan (Business Profile guide)',
+    h1: 'How to get your business on Google Maps in Pakistan.',
+    paint: 'on Google Maps',
+    metaDescription:
+      'Create a free Google Business Profile, choose the right category, set a storefront or a service area, verify it, then add photos, services and reviews. A step-by-step guide for Pakistani businesses.',
+    answer:
+      'To get your business on Google Maps, create a free Google Business Profile at business.google.com, choose your main category, add your address or service area, and verify that you own the business. Once verified, add photos, services and opening hours, and ask customers for reviews.',
+    topic: 'Local search',
+    date: '2026-12-05',
+    readMins: 5,
+    inShort: [
+      'A Google Business Profile is free and puts you on Maps and in local search.',
+      'If customers don’t visit your address, set a service area and hide the address.',
+      'Google only shows the profile after verification.',
+      'Use the same name, phone and website everywhere you are listed.',
+    ],
+    sections: [
+      {
+        h: 'Step by step',
+        list: [
+          'Go to business.google.com and sign in with the Google account you want to manage the business from. Use a business account you will keep, not a staff member’s personal one.',
+          'Search for your business name. If it already exists, claim it; if not, add it.',
+          'Pick the primary category that best describes what you do, such as “Clothing store” or “Website designer”. You can add more categories later.',
+          'Choose how customers reach you: a shop they visit, a service area you travel or deliver to, or both.',
+          'Add your phone number and website.',
+          'Verify. Google offers the methods available for your business, such as a video recording, a phone or email code, or a postcard. Follow the one it shows.',
+        ],
+      },
+      {
+        h: 'Shop or service area: which should you choose?',
+        p: [
+          'Google calls a business that visits or delivers to customers, but doesn’t serve them at its address, a service-area business. If that is you, hide your address so the profile shows only your service area. You can list up to 20 areas by city or postcode, and Google asks that they stay within roughly two hours’ drive of your base.',
+          'If customers come to you, keep the address visible. A business that does both can show its address and a service area. Google’s guidelines say a business without permanent signage at the address should not list itself as a storefront.',
+        ],
+      },
+      {
+        h: 'What to add once it is verified',
+        list: [
+          'Opening hours, including Fridays and holidays if they differ.',
+          'Real photos: the shop, products, the team, finished work. Not stock images.',
+          'Your services or products with short descriptions.',
+          'A business description that says plainly what you do and where.',
+          'Reviews: ask happy customers directly and reply to every review, good or bad.',
+        ],
+      },
+      {
+        h: 'What gets profiles suspended',
+        p: [
+          'Google’s guidelines are strict. Keep the business name exactly as it appears on your signage and documents, with no keywords or city names added. Don’t list a virtual office or an address you don’t use. Don’t create more than one profile for the same business at the same location.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is a Google Business Profile free?', a: 'Yes. Creating and managing a Business Profile costs nothing.' },
+      { q: 'Can an online-only business get on Google Maps?', a: 'Only if it meets customers in person, at its address or at theirs, for example by delivering. A purely online business with no in-person contact isn’t eligible for a Business Profile.' },
+      { q: 'How long does verification take?', a: 'It depends on the method Google offers. Video and code methods can be quick; reviews of the submission can take a few days. Google shows the status in the profile.' },
+    ],
+    sources: [
+      { label: 'Google Business Profile Help: Add or claim your Business Profile', url: 'https://support.google.com/business/answer/2911778' },
+      { label: 'Google Business Profile Help: Manage your service areas', url: 'https://support.google.com/business/answer/9157481' },
+      { label: 'Google Business Profile Help: Guidelines for representing your business', url: 'https://support.google.com/business/answer/3038177' },
+      { label: 'Google Business Profile Help: Verify your business', url: 'https://support.google.com/business/answer/7107242' },
+    ],
+    next: { label: 'Do you need a website if you sell on Instagram?', href: '/blog/do-i-need-a-website-if-i-sell-on-instagram' },
+  },
+  {
+    slug: 'pk-vs-com-domain-pakistan',
+    title: '.pk or .com: which domain should a Pakistani business choose? (2026)',
+    h1: '.pk or .com: which domain should your business use?',
+    paint: '.pk or .com',
+    metaDescription:
+      'A .pk domain costs Rs 2,100 a year from PKNIC, billed two years at a time, and tells Google you serve Pakistan. A .com is better if you sell abroad. Here is how to choose, with prices and the catches.',
+    answer:
+      'Choose .pk (or .com.pk) if you mainly sell inside Pakistan: it costs Rs 2,100 a year from PKNIC, billed two years at a time, and Google treats a country domain as a strong sign that you target Pakistan. Choose .com if you sell abroad or plan to, and register both if you can so no one else takes the other.',
+    topic: 'Domains',
+    date: '2026-12-05',
+    readMins: 4,
+    inShort: [
+      '.pk domains: Rs 2,100 a year from PKNIC (since 1 August 2026), billed for two years.',
+      'Google reads a .pk domain as a strong signal you target Pakistan.',
+      '.com is neutral and better if you sell abroad.',
+      'Check renewal prices, not just the first-year offer.',
+    ],
+    sections: [
+      {
+        h: 'How much does each cost?',
+        table: {
+          caption: 'Domain costs for a Pakistani business, December 2026',
+          head: ['Domain', 'Price', 'Notes'],
+          rows: [
+            ['.pk / .com.pk', 'Rs 2,100 a year', 'PKNIC price for registrants in Pakistan since 1 August 2026; charged two years at a time (Rs 4,200), up to ten years'],
+            ['.pk (registrant abroad)', '$15.99 a year', 'PKNIC price for registrants outside Pakistan'],
+            ['.com', 'Varies by registrar', 'Often cheap in the first year; compare the renewal price'],
+          ],
+          note: 'PKNIC prices from pknic.net.pk, 5 December 2026. Resellers may charge more than PKNIC for the same .pk domain.',
+        },
+      },
+      {
+        h: 'Does a .pk domain help with Google?',
+        p: [
+          'Google’s guidance for sites targeting specific countries says a country-code domain like .pk is a strong signal that the site is meant for users in that country. For a brand that only delivers inside Pakistan, that is useful. A .com is treated as global, so Google relies on other signals, like your content, language and links, to decide where to show it.',
+          'The domain is one signal among many. A good .com site that clearly serves Pakistan can rank well here too.',
+        ],
+      },
+      {
+        h: 'Which should you pick?',
+        list: [
+          'Selling only inside Pakistan, with cash on delivery: .pk or .com.pk.',
+          'Selling abroad now or soon, or building a brand beyond Pakistan: .com.',
+          'If the budget allows, register both and point one to the other, so a competitor can’t take your name.',
+        ],
+      },
+      {
+        h: 'Things to watch for',
+        list: [
+          'Register the domain in your own name and keep the login. Many businesses lose their domain because a developer or reseller registered it in theirs.',
+          'Turn on auto-renew, or set a reminder. When a domain expires, your website and email stop working.',
+          'PKNIC itself does not provide hosting or email; you add those separately.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is the difference between .pk and .com.pk?', a: 'Both are Pakistani domains from PKNIC at the same price. .pk is shorter; .com.pk signals a commercial business. Pick the one that is available and easiest for customers to remember.' },
+      { q: 'Can I buy a .pk domain directly from PKNIC?', a: 'Yes. PKNIC sells .pk domains directly on pknic.net.pk, and also through authorised resellers who may bundle hosting.' },
+      { q: 'Can I change from .pk to .com later?', a: 'Yes, with permanent redirects from every old page to the new domain and a Change of Address in Google Search Console, so you keep your rankings.' },
+    ],
+    sources: [
+      { label: 'PKNIC: .pk domain pricing and FAQ', url: 'https://pknic.net.pk/' },
+      { label: 'Google Search Central: Managing multi-regional and multilingual sites', url: 'https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites' },
+      { label: 'Google Search Console Help: Change of Address tool', url: 'https://support.google.com/webmasters/answer/9370220' },
+    ],
+    next: { label: 'Leaving Shopify without losing your rankings', href: '/blog/move-from-shopify-without-losing-seo' },
+  },
 ];
 
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);

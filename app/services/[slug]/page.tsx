@@ -11,6 +11,14 @@ import StoreRail from '@/components/home/StoreRail';
 import { storeFeatures } from '@/data/stores';
 import { projects } from '@/data/projects';
 import { services } from '@/data/services';
+import { posts } from '@/data/posts';
+
+const POSTS_FOR: Record<string, string[]> = {
+  'website-design': ['pk-vs-com-domain-pakistan', 'get-business-on-google-maps-pakistan', 'do-i-need-a-website-if-i-sell-on-instagram'],
+  'e-commerce': ['shopify-vs-woocommerce-vs-custom-store-pakistan', 'shopify-cost-per-month-pakistan', 'move-from-shopify-without-losing-seo'],
+  'digital-marketing': ['meta-pixel-conversions-api-setup', 'get-business-on-google-maps-pakistan', 'reduce-cod-returns-pakistan'],
+  'business-automation': ['real-profit-per-order-cod', 'reduce-cod-returns-pakistan', 'meta-pixel-conversions-api-setup'],
+};
 
 interface ServicePageProps {
   params: {
@@ -86,6 +94,7 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
   };
 
   const others = services.filter((s) => s.slug !== service.slug);
+  const reading = (POSTS_FOR[service.slug] || []).map((slug) => posts.find((p) => p.slug === slug)).filter((p): p is (typeof posts)[number] => Boolean(p));
   const isStore = service.slug === 'e-commerce';
   const related = projects.filter((p) => !p.tag && (
     (service.slug === 'business-automation' && ['hybrid-one-estimating', 'hybrid-one-operations', 'vortex-rings', 'zn-interiors', 'css-kro'].includes(p.slug)) ||
@@ -190,6 +199,23 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
                 <Link key={p.slug} className="tile" href={`/work/${p.slug}`}>
                   <div className="frame"><img src={p.screenshots[0] || p.heroImage} alt={p.title} loading="lazy" /></div>
                   <div className="tile__cap"><div><h3 className="tile__name">{p.title.split(' - ')[0]}</h3><p className="tile__sub">{p.title.split(' - ')[1]}</p></div><span className="tile__kind">Case study</span></div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {reading.length > 0 && (
+        <section className="section--tight section--paper2">
+          <div className="wrap">
+            <span className="label">From the journal</span>
+            <div className="post-cards" style={{ marginTop: 28 }}>
+              {reading.map((o) => (
+                <Link key={o.slug} href={`/blog/${o.slug}`} className="post-card">
+                  <small>{o.topic} · {o.readMins} min</small>
+                  <h3>{o.h1}</h3>
+                  <span className="post-card__go">Read <span aria-hidden="true">→</span></span>
                 </Link>
               ))}
             </div>
