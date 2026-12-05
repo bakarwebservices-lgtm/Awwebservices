@@ -5,7 +5,7 @@
 ## Summary
 
 - Both sites are technically sound:
-  - every page has its own title, description, canonical URL, one H1 and valid schema;
+  - all 41 pages have a unique title and description, a matching canonical URL, one H1 and structured data that parses without errors;
   - mobile Lighthouse scores 97–100 for performance and 100 for SEO.
 - The stores site went from **1 page to 10**.
 - The journal went from **0 posts to 9**, each with sources.
@@ -66,7 +66,7 @@ Every post opens with a direct answer, has an "In short" box, FAQs and a source 
 | [Getting your business on Google Maps in Pakistan](https://automazio.com/blog/get-business-on-google-maps-pakistan) | Google Business Profile |
 | [.pk or .com domain](https://automazio.com/blog/pk-vs-com-domain-pakistan) | Domain choice (PKNIC Rs 2,100/yr) |
 
-Commits: `b4354f8`, `32e6bca`, `ecc5f5b`.
+Commits: `b4354f8`, `32e6bca`, `ecc5f5b`, `d899100`.
 
 ### Internal links
 - Each post links to related posts and to a stores page.
@@ -111,15 +111,33 @@ Small open items Lighthouse flagged:
 
 None of these block ranking.
 
-### Page checks (all sitemap URLs)
-- Every page returns 200, with:
-  - a unique title and description;
-  - a canonical URL that matches the page;
-  - exactly one H1.
+### Page checks (all 41 sitemap URLs, run after the last deploy)
+- All 41 return 200.
+- Titles and descriptions: none missing, no duplicates.
+- Every canonical URL matches its page.
+- Every page has exactly one H1.
 - Unknown URLs return a real 404.
 
 ### Schema
-- Every page's JSON-LD parses without errors.
+- Every JSON-LD block on all 41 pages parses without errors.
+
+| Type | Blocks |
+|---|---|
+| BreadcrumbList | 39 |
+| FAQPage | 17 |
+| Article | 10 |
+| CreativeWork | 9 |
+| Service | 7 |
+| WebPage | 6 |
+| Organization | 1 |
+| Blog | 1 |
+| ItemList | 1 |
+
+- Parsing is not the same as a pass in Google's Rich Results Test. That test has not been run.
+
+### Sources in the posts
+- All 21 source links open the right page.
+- Shopify Help blocks automated checks; its link is the one Google search returns.
 
 ### Redirects
 
