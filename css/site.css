@@ -800,3 +800,51 @@ html { overflow-x: clip; }
 .storeband__shots img { width: 25%; max-width: 96px; aspect-ratio: 9 / 16; object-fit: cover; object-position: top; border-radius: 10px; border: 2px solid var(--ink); background: var(--paper); }
 .storeband__shots img:nth-child(even) { transform: translateY(10px); }
 @media (min-width: 1024px) { .storeband__in { grid-template-columns: 1.2fr auto auto; gap: 48px; } }
+
+/* ==========================================================================
+   Journal (blog)
+   ========================================================================== */
+.post-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; font-size: 14px; color: var(--ink-2); }
+.post { display: grid; gap: clamp(40px, 5vw, 72px); align-items: start; }
+@media (min-width: 1024px) {
+  .post { grid-template-columns: minmax(0, 1fr) 340px; }
+  .post__aside { position: sticky; top: 120px; }
+}
+.post__aside { display: grid; gap: 16px; }
+.post__short { border: 2px solid var(--ink); border-radius: var(--r); padding: 26px; background: #FFFDF8; }
+.post__short ul { display: grid; gap: 12px; margin-top: 18px; }
+.post__short li { position: relative; padding-left: 20px; font-size: 15px; line-height: 1.45; }
+.post__short li::before { content: ''; position: absolute; left: 0; top: 0.7em; width: 10px; height: 2px; background: var(--emerald); }
+.post__next { display: grid; gap: 6px; padding: 22px 26px; border-radius: var(--r); background: var(--ink); color: var(--on-ink); transition: background .25s; }
+.post__next small { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--emerald-light); }
+.post__next b { font-family: var(--font-display); font-variation-settings: 'wdth' 112; font-size: 20px; line-height: 1.2; }
+.post__next:hover { background: var(--emerald-deep); }
+.post__sources ol { margin-top: 12px; padding-left: 20px; list-style: decimal; display: grid; gap: 6px; font-size: 15px; }
+
+.ptable-wrap { margin: 24px 0 8px; overflow-x: auto; }
+.ptable { width: 100%; border-collapse: collapse; font-size: 15.5px; }
+.ptable caption { text-align: left; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); padding-bottom: 12px; }
+.ptable thead th { text-align: left; font-weight: 700; padding: 12px; border-bottom: 2px solid var(--ink); white-space: nowrap; }
+.ptable tbody th { text-align: left; font-weight: 600; padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ptable td { padding: 14px 12px; border-bottom: 1px solid var(--line); vertical-align: top; color: #2E2B26; }
+.ptable--total tbody tr:last-child th, .ptable--total tbody tr:last-child td { font-weight: 700; color: var(--ink); }
+.ptable-wrap figcaption { margin-top: 10px; }
+@media (max-width: 640px) { .ptable { font-size: 14px; } .ptable thead th, .ptable tbody th, .ptable td { padding: 10px 6px; } }
+
+.post-lead { display: grid; gap: 28px; padding: clamp(28px, 4vw, 52px); border-radius: var(--r); background: var(--ink); color: var(--on-ink); margin-bottom: 16px; transition: background .3s; }
+.post-lead small, .post-card small { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; font-weight: 600; }
+.post-lead small { color: var(--emerald-light); }
+.post-lead .h2 { margin-top: 14px; max-width: 16ch; }
+.post-lead .lead { color: var(--on-ink-2, rgba(246,242,234,.75)); max-width: 44ch; }
+.post-lead .post-card__go { color: var(--emerald-light); margin-top: 20px; display: inline-block; }
+.post-lead:hover { background: #1d1d1b; }
+@media (min-width: 960px) { .post-lead { grid-template-columns: 1.2fr 1fr; align-items: end; } }
+.post-cards { display: grid; gap: 16px; }
+@media (min-width: 900px) { .post-cards { grid-template-columns: repeat(3, 1fr); } }
+.post-card { display: flex; flex-direction: column; gap: 12px; padding: 28px; border: 2px solid var(--ink); border-radius: var(--r); background: #FFFDF8; transition: transform .25s var(--ease), box-shadow .25s; }
+.post-card small { color: var(--emerald); }
+.post-card h3 { font-family: var(--font-display); font-variation-settings: 'wdth' 112; font-weight: 800; font-size: 24px; letter-spacing: -0.015em; line-height: 1.1; }
+.post-card p { color: var(--ink-2); font-size: 15px; }
+.post-card__go { margin-top: auto; font-weight: 600; color: var(--emerald-deep); }
+.post-card:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--emerald); }
+@media (max-width: 1023px) { .post__aside { order: -1; } .post__next { display: none; } }

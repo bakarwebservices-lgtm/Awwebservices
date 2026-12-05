@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import { services } from '@/data/services';
 import { projects } from '@/data/projects';
+import { posts } from '@/data/posts';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://automazio.com';
@@ -70,5 +71,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...serviceRoutes, ...projectRoutes];
+  const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
+    url: `${baseUrl}/blog/${post.slug}`,
+    lastModified: new Date(post.date),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...serviceRoutes, ...projectRoutes, ...postRoutes];
 }

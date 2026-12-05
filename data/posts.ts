@@ -1,0 +1,313 @@
+/**
+ * Blog posts (automazio.com/blog/<slug>).
+ * Rules: the first sentence of `answer` must stand on its own (Google snippets and AI answers quote it);
+ * every number is either sourced in `sources` or clearly labelled as an example. Never claim a courier
+ * integration other than PostEx and Rocket.
+ */
+
+export interface PostTable { caption: string; head: string[]; rows: string[][]; note?: string }
+export interface PostSection { h: string; p?: string[]; list?: string[]; table?: PostTable; after?: string[] }
+
+export interface Post {
+  slug: string;
+  title: string;
+  h1: string;
+  /** Part of h1 that gets the painted highlight; must appear in h1 exactly. */
+  paint: string;
+  metaDescription: string;
+  answer: string;
+  topic: string;
+  date: string;
+  readMins: number;
+  inShort: string[];
+  sections: PostSection[];
+  faqs: { q: string; a: string }[];
+  sources: { label: string; url: string }[];
+  next: { label: string; href: string };
+}
+
+export const posts: Post[] = [
+  {
+    slug: 'shopify-cost-per-month-pakistan',
+    title: 'How much does Shopify cost per month in Pakistan? (2026, in PKR)',
+    h1: 'What Shopify really costs a Pakistani store each month.',
+    paint: 'really costs',
+    metaDescription:
+      'Shopify Basic costs $25 a month (about Rs 7,000) when viewed from Pakistan, or $19 a month paid yearly. With a COD confirmation app and one or two others, a typical Pakistani store pays around Rs 10,000–13,000 a month.',
+    answer:
+      'Shopify’s Basic plan costs $25 a month billed monthly, or $19 a month billed yearly, on the prices Shopify shows in Pakistan; that is about Rs 7,000 or Rs 5,300 a month. A cash-on-delivery store usually adds paid apps on top, so a typical Pakistani store ends up paying around Rs 10,000–13,000 a month.',
+    topic: 'E-commerce costs',
+    date: '2026-12-05',
+    readMins: 5,
+    inShort: [
+      'Basic plan: $25/month, or $19/month paid yearly (Shopify’s prices shown in Pakistan, December 2026).',
+      'At about Rs 280 to the dollar: roughly Rs 7,000 or Rs 5,300 a month.',
+      'COD stores add apps: WhatsApp confirmation apps start free and commonly cost $9–40 a month.',
+      'A typical set-up lands around Rs 10,000–13,000 a month, every month you sell.',
+    ],
+    sections: [
+      {
+        h: 'What are Shopify’s plan prices in Pakistan?',
+        p: [
+          'Shopify shows regional prices. Opened from Pakistan in December 2026, its pricing page lists these plans, billed in US dollars:',
+        ],
+        table: {
+          caption: 'Shopify plans as shown on shopify.com/pricing from Pakistan, 5 December 2026',
+          head: ['Plan', 'Paid monthly', 'Paid yearly (per month)', 'About, in PKR per month'],
+          rows: [
+            ['Basic', '$25', '$19', 'Rs 7,000 / Rs 5,300'],
+            ['Grow', '$65', '$49', 'Rs 18,200 / Rs 13,700'],
+            ['Advanced', '$399', '$299', 'Rs 111,700 / Rs 83,700'],
+          ],
+          note: 'PKR at about Rs 280 per US dollar. Your card is charged in dollars, so your bank’s rate and any foreign-transaction charges apply; check with your bank.',
+        },
+        after: [
+          'Shopify also says third-party transaction fees may apply if you take online payments through a provider other than Shopify Payments, at a rate that depends on your plan.',
+        ],
+      },
+      {
+        h: 'Which apps does a cash-on-delivery store usually add?',
+        p: [
+          'The plan is only the shop. Most Pakistani brands sell cash on delivery, and the parts that make COD work here usually come from paid apps:',
+        ],
+        list: [
+          'WhatsApp order confirmation, so fake and impulse COD orders are filtered before you pay a courier. On the Shopify App Store these start with small free tiers and commonly cost about $9–40 a month depending on how many messages you send.',
+          'Courier booking and tracking, if you don’t want to copy every address into the courier’s portal by hand.',
+          'Reviews, upsells or a page builder, depending on how you sell.',
+        ],
+      },
+      {
+        h: 'So what does a typical Pakistani Shopify store pay?',
+        p: ['Three realistic set-ups, using the prices above:'],
+        table: {
+          caption: 'Example monthly cost, at about Rs 280 per US dollar',
+          head: ['Set-up', 'What it includes', 'About, per month'],
+          rows: [
+            ['Lean', 'Basic paid yearly, only free app tiers', 'Rs 5,300'],
+            ['Typical COD store', 'Basic paid monthly, a $10 confirmation app, one more $10 app', 'Rs 12,600'],
+            ['Growing brand', 'Grow paid monthly, about $30 of apps', 'Rs 26,600'],
+          ],
+          note: 'App prices vary by app and by order volume. These are examples to show the shape of the bill, not a quote.',
+        },
+        after: [
+          'Over a year the typical set-up comes to about Rs 1.5 lakh, and it keeps going for as long as the store is open. That is the number to compare against any alternative.',
+        ],
+      },
+      {
+        h: 'When is Shopify still worth it?',
+        p: [
+          'Shopify is a good choice if you want to set everything up yourself in a day, if you sell mainly outside Pakistan through Shopify Payments, or if your business depends on a specific Shopify app. The monthly bill buys convenience and a large app store.',
+          'If you sell mostly cash on delivery inside Pakistan, the main alternative is a store you own: built once, on your own hosting, with order confirmation and courier booking inside it, so the monthly platform and app fees disappear.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is Shopify cheaper if I pay yearly?', a: 'Yes. On the prices shown in Pakistan, Basic drops from $25 to $19 a month when billed yearly, about Rs 5,300 a month instead of Rs 7,000, paid upfront for the year.' },
+      { q: 'Does Shopify charge in rupees?', a: 'No. Shopify bills Pakistani stores in US dollars, so the rupee cost moves with the exchange rate and your bank’s card charges.' },
+      { q: 'Can I run a COD store on Shopify without paid apps?', a: 'You can start with free app tiers, but most have low monthly limits. Once you have regular orders, confirmation and courier apps usually move to a paid plan.' },
+    ],
+    sources: [
+      { label: 'Shopify pricing page (viewed from Pakistan, 5 Dec 2026)', url: 'https://www.shopify.com/pricing' },
+      { label: 'Confirmify WhatsApp COD Verify, Shopify App Store', url: 'https://apps.shopify.com/confirmify' },
+      { label: 'CODWatchDog, Shopify App Store', url: 'https://apps.shopify.com/codwatchdog' },
+      { label: 'OrderPing: Cash on Delivery, Shopify App Store', url: 'https://apps.shopify.com/orderping-1' },
+      { label: 'US dollar to Pakistani rupee rate (Wise)', url: 'https://wise.com/gb/currency-converter/usd-to-pkr-rate' },
+    ],
+    next: { label: 'Shopify vs your own store: the full comparison', href: 'https://stores.automazio.com/shopify-alternative-pakistan' },
+  },
+  {
+    slug: 'real-profit-per-order-cod',
+    title: 'How to calculate real profit per order for a COD business in Pakistan',
+    h1: 'How to work out the profit you actually make on a COD order.',
+    paint: 'actually make',
+    metaDescription:
+      'Real profit per COD order = selling price minus product cost, packaging, delivery and ad cost, then adjusted for the orders that come back. A worked example in PKR, and how to track it every day.',
+    answer:
+      'Real profit per cash-on-delivery order is the selling price minus product cost, packaging, delivery and the ad spend it took to get the order, adjusted for the share of parcels that come back. Returns are what most sellers leave out, and they can cut the profit on every order by a third or more.',
+    topic: 'COD operations',
+    date: '2026-12-05',
+    readMins: 6,
+    inShort: [
+      'Sales and margin are not profit: delivery, ads and returns come out first.',
+      'A returned COD parcel earns nothing but still costs delivery (often both ways), packaging and the ad that brought it.',
+      'Work it out per shipped order, using your real return rate.',
+      'Track it daily, not at month end, so you can stop a losing product or ad before the money is gone.',
+    ],
+    sections: [
+      {
+        h: 'Why isn’t my sales figure my profit?',
+        p: [
+          'With cash on delivery, an order is only money once the rider collects it and the courier pays you. Until then it has already cost you: the product leaves your stock, you pay for packaging and delivery, and you paid Meta or TikTok to get the order in the first place.',
+          'When a parcel comes back, you get the product back but none of those costs. That is why a store can show strong sales on its dashboard and still have less money in the bank each month.',
+        ],
+      },
+      {
+        h: 'What goes into the calculation?',
+        list: [
+          'Selling price: what the customer pays, including any delivery charge you collect from them.',
+          'Product cost: what one unit costs you to buy or make.',
+          'Packaging: box, flyer, tape, inserts.',
+          'Delivery: your courier’s charge for the parcel, plus any COD handling fee your courier takes.',
+          'Ad cost per order: your ad spend divided by the number of orders it produced.',
+          'Return rate: of the parcels you ship, the share that comes back, and what a return costs you.',
+        ],
+      },
+      {
+        h: 'A worked example',
+        p: ['Example numbers only, to show the method. Use your own.'],
+        table: {
+          caption: 'One product, per order, in PKR (example numbers)',
+          head: ['', 'Delivered order', 'Returned order'],
+          rows: [
+            ['Customer pays', '3,000', '0'],
+            ['Product cost', '−1,200', '0 (stock comes back)'],
+            ['Packaging', '−80', '−80'],
+            ['Delivery out', '−250', '−250'],
+            ['Return delivery', '0', '−250'],
+            ['Ad cost for the order', '−450', '−450'],
+            ['Result', '+1,020', '−1,030'],
+          ],
+          note: 'Example only. Courier charges, return charges and ad costs differ by courier, city, weight and campaign.',
+        },
+        after: [
+          'If 20% of shipped parcels come back, the real profit per shipped order is 0.8 × 1,020 + 0.2 × (−1,030) = Rs 610, not the Rs 1,020 a delivered order suggests and far from the Rs 1,800 “margin” between price and product cost.',
+          'At a 30% return rate the same product makes about Rs 405 per shipped order. Returns move profit more than almost anything else, which is why confirming COD orders before shipping matters so much.',
+        ],
+      },
+      {
+        h: 'How do I track this every day?',
+        p: [
+          'A spreadsheet works if you update it daily: one row per order with its status (delivered, returned, in transit), product cost, delivery charge and the day’s ad cost per order. Add up delivered results and subtract returned costs.',
+          'The easier way is to have the store do it. In an Automazio store, product cost, delivery charges and returns come off every order, and the reports show net sales and profit after returns in the same admin as your orders.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Should I count ad spend per order or per delivered order?', a: 'Count it per order placed, then let the return rate do its work. Ads pay for orders, not for deliveries, so a returned order still used up its share of ad spend.' },
+      { q: 'What is a good profit per order?', a: 'It depends on your price and category. The useful test is whether real profit per shipped order, after returns and ads, stays clearly above zero when your return rate has a bad week.' },
+      { q: 'Do returned products count as a loss?', a: 'Only if they come back damaged or unsellable. Otherwise the stock returns, and the loss is the delivery, packaging and ad cost.' },
+    ],
+    sources: [],
+    next: { label: 'Profit tracking in an Automazio store', href: 'https://stores.automazio.com/features/profit-tracking' },
+  },
+  {
+    slug: 'reduce-cod-returns-pakistan',
+    title: 'How to reduce COD returns in Pakistan: 8 things that work',
+    h1: 'Eight ways to cut cash-on-delivery returns in Pakistan.',
+    paint: 'cut',
+    metaDescription:
+      'The biggest lever against COD returns is confirming every order before it ships. Then: clean addresses and phone numbers, honest product pages, fast dispatch, and knowing which cities, products and customers return most.',
+    answer:
+      'The most effective way to reduce cash-on-delivery returns is to confirm every order with the customer before you book the courier, so fake, mistaken and impulse orders never leave your warehouse. After that, returns fall when addresses are complete, product pages are honest, parcels go out fast and you track which cities, products and customers return most.',
+    topic: 'COD operations',
+    date: '2026-12-05',
+    readMins: 5,
+    inShort: [
+      'Confirm every COD order before shipping. It is the single biggest lever.',
+      'Check the phone number and full address at confirmation.',
+      'Show real photos, sizes and delivery times so the parcel matches what was expected.',
+      'Ship within a day: the longer the wait, the more customers change their mind.',
+      'Track returns by city, product, courier and customer, and act on the pattern.',
+    ],
+    sections: [
+      {
+        h: 'Why do COD orders come back?',
+        p: [
+          'Placing a COD order costs the customer nothing, so some orders are never meant seriously: someone testing, ordering twice by mistake, or ordering on impulse and changing their mind by the time the rider calls. Others come back because the address was incomplete, the phone was off, or the product did not match what they expected.',
+          'Each of these has a different fix, and most of them can be dealt with before the parcel leaves.',
+        ],
+      },
+      {
+        h: 'What actually reduces returns?',
+        list: [
+          'Confirm every order before booking the courier. A WhatsApp message or call asking the customer to confirm or cancel filters out most fake and impulse orders. Only ship confirmed ones.',
+          'Check the address and phone at confirmation. Ask for a landmark or nearest known place if the address is thin, and make sure the number is the one the customer will answer.',
+          'Make the product page honest. Real photos, a size chart for clothing, the actual material and colour. A parcel that matches the page is rarely refused.',
+          'State delivery times clearly, and meet them. Customers refuse parcels that arrive after they stopped waiting.',
+          'Dispatch the same or next day. Speed reduces second thoughts.',
+          'Message the customer when the parcel ships and when it is out for delivery, so they know to expect the rider and have cash ready.',
+          'Ask for a small advance on high-value orders or from customers who returned before. Many serious buyers accept it when it is explained.',
+          'Track returns by city, product, courier and customer phone number. If one product or one area keeps coming back, fix the page, change courier or stop advertising there.',
+        ],
+      },
+      {
+        h: 'Which of these should I start with?',
+        p: [
+          'Order confirmation, because it acts on every order and costs almost nothing compared with a returned parcel. Then dispatch speed and the product page. Tracking by city and customer comes next, once you have a few weeks of data.',
+        ],
+      },
+      {
+        h: 'Can the store do this for me?',
+        p: [
+          'Yes. In an Automazio store, every COD order gets an automatic WhatsApp message asking the customer to confirm or cancel, the answer shows next to the order, and you only book couriers for confirmed orders. Courier booking and tracking happen in the same admin, so the status of every parcel is in one place.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Does order confirmation really reduce returns?', a: 'It removes the orders that were never going to be accepted (fake, duplicate and impulse orders) before you pay to ship them. It cannot fix a product that disappoints, which is why the product page matters too.' },
+      { q: 'Should I stop offering cash on delivery?', a: 'For most Pakistani brands, no. COD is how most customers here prefer to buy. It is better to keep COD and filter orders before shipping than to lose the customers who will only pay on delivery.' },
+      { q: 'Is it fair to ask for an advance?', a: 'For high-value items or customers with a history of returns, a small advance is common and most genuine buyers accept it when you explain why.' },
+    ],
+    sources: [],
+    next: { label: 'WhatsApp COD confirmation, built into every store', href: 'https://stores.automazio.com/features/whatsapp-cod-confirmation' },
+  },
+  {
+    slug: 'do-i-need-a-website-if-i-sell-on-instagram',
+    title: 'Do I need a website if I already sell on Instagram?',
+    h1: 'Do you need a website if you already sell on Instagram?',
+    paint: 'need a website',
+    metaDescription:
+      'Not on day one. A website starts paying for itself when DMs can’t keep up, when you run ads, when you want customers to find you on Google, or when you need to see real profit. Here is how to tell.',
+    answer:
+      'Not on day one: if you are still testing products and get a handful of orders a week, Instagram DMs are enough. A website becomes worth it once DMs cannot keep up, you are running ads, you want customers to find you on Google, or you need to know your real profit, because a store takes orders, confirms them and keeps the numbers while you sleep.',
+    topic: 'Getting started',
+    date: '2026-12-05',
+    readMins: 4,
+    inShort: [
+      'Starting out with a few orders a week: Instagram alone is fine.',
+      'You need a store when DMs pile up, orders get lost or customers ask for prices you already posted.',
+      'Ads convert better to a product page with a checkout than to a DM.',
+      'A website lets people find you on Google, and it is yours if Instagram restricts your account.',
+    ],
+    sections: [
+      {
+        h: 'When is Instagram alone enough?',
+        p: [
+          'When you are testing what sells, Instagram is the cheapest shop there is. You post, people message, you take the order by hand. If you get a few orders a week and can answer every message quickly, a website would mostly add cost.',
+        ],
+      },
+      {
+        h: 'What are the signs you have outgrown DMs?',
+        list: [
+          'Messages pile up and some customers buy elsewhere before you reply.',
+          'You spend hours answering “price?” and “available in medium?” for things already in the post.',
+          'Orders get lost between DMs, notes and a notebook.',
+          'You are paying for ads and sending people to a DM instead of a checkout.',
+          'You cannot say, without a day of work, how much you actually made last month.',
+          'Customers ask whether you have a website before they trust you with an order.',
+        ],
+      },
+      {
+        h: 'What does a website change?',
+        p: [
+          'A store takes orders at 3 am with the right size, address and phone number, without anyone typing them up. It can confirm every cash-on-delivery order on WhatsApp, book the courier and show you profit after returns. It shows up when people search Google for what you sell. And it is yours: if your Instagram account is restricted or hacked, your shop and your customer list are still there.',
+          'Instagram stays your best place to be seen. The website is where those people buy.',
+        ],
+      },
+      {
+        h: 'How much does it cost to get one?',
+        p: [
+          'You can rent a store on a platform such as Shopify for a monthly fee plus apps, or have one built that you own outright for a one-time price. For Pakistani COD brands, the monthly route typically costs around Rs 10,000–13,000 a month; an owned store has no monthly platform fee. The right choice depends on how long you plan to sell and how much you want to manage yourself.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Will a website replace my Instagram?', a: 'No. Instagram is where people discover you; the website is where they order without waiting for a reply. Most brands link the two and keep posting as before.' },
+      { q: 'Can my website show my Instagram products?', a: 'Products are added to the store separately, with prices, sizes and stock, so customers can order directly. Your Instagram posts can link straight to each product.' },
+    ],
+    sources: [],
+    next: { label: 'See what an owned store includes', href: 'https://stores.automazio.com/features' },
+  },
+];
+
+export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
