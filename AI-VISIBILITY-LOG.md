@@ -1,0 +1,39 @@
+# AI visibility log
+
+Each month, ask the same 10 questions in ChatGPT, Perplexity and Gemini and record whether Automazio appears.
+
+## Baseline: 6 December 2026 (the day after the SEO setup went live)
+
+How it was run:
+- **ChatGPT:** temporary chats with web search on, in Umar's logged-in account. ChatGPT still used the account's memory. In 2 answers it named "AW Web Services" from memory, not from search, so those are not counted.
+- **Gemini:** temporary chats in Umar's logged-in account.
+- **Perplexity:** logged out. It answered only one question before asking to sign in.
+
+| # | Question | ChatGPT | Gemini | Who they named instead |
+|---|---|---|---|---|
+| 1 | Shopify alternative in Pakistan | ✗ | ✗ | WooCommerce, Webx, Storelala, Yuplify, HypeUp, Wicofly, Daraz, Wix |
+| 2 | best web design agency in Lahore | ✗ | ✗ | Lahore Graphic Design, Webiconz, Digital Insides, The Xpertz, Dezinic; Arbisoft, Zapta, Phaedra, Navicosoft, VirtueNetz |
+| 3 | who builds online stores for COD brands in Pakistan | ✗ | ✗ | AHL Technologies, H3 Technologies, CodeInns, SIAR Digital, Rapidgens, Creator Biz, AalaWeb, Marksol; Web Brick Studio, UBINK, MatjarX, iBoostin |
+| 4 | custom e-commerce website Lahore price | ✗ | ✗ | Price ranges only, no agencies. ChatGPT: Rs 60k–200k+. Gemini: Rs 120k–1.2M+ |
+| 5 | agency to set up PostEx with my store | ✗ | ✗ | GenXe, AalaWeb, Shopistan; Courierify, Flowtics |
+| 6 | website for clothing brand Pakistan | ✗ | ✗ | Platform advice (Shopify, WooCommerce, PKNIC), no agencies |
+| 7 | Meta ads agency Lahore | ✗ | ✗ | SolutionByz, Digital Otters, Tanzilite, PPC Fly; Grownix, Creative Dots, Inclivo, Influx.pk, Navicosoft |
+| 8 | business automation company Pakistan | ✗ | ✗ | Code Automation, Sync4Tech, Vertech, Xew AI, Buildberg; DrivenStack, Codility, Rolustech, Plumlogix |
+| 9 | how to get my own online store without monthly fees | ✗ | ✗ | MyShopFront, Yuplify, ShopOS, WooCommerce, Google Sites |
+| 10 | Automazio reviews | **Knows Automazio**: "Lahore-based digital agency" at automazio.com, services right; no independent reviews found | **Wrong company**: assumed "Automatio" (automatio.ai, a scraping tool) | — |
+
+Perplexity, Q1 only: not mentioned. It named HypeUp, Storelala, WooCommerce and Daraz.
+
+## What this says
+
+1. **ChatGPT already recognises the brand** (via Bing). It has nothing to cite yet: no reviews, no listings.
+2. **Gemini confuses Automazio with Automatio.** Fixes:
+   - verified Google Business Profile;
+   - consistent listings;
+   - Google reviews that use the name "Automazio".
+3. **Every list answer is built from directories and reviews**: Google Maps ratings, GoodFirms, Clutch, Sortlist. Our own pages alone won't get Automazio onto those lists. The levers, in order:
+   1. GBP verified, with reviews
+   2. GoodFirms, Clutch and Sortlist profiles
+   3. client footer links
+   4. mentions in Pakistani seller communities
+4. Expected: a new site needs weeks to months before AI answers pick it up. Re-run on **6 January 2027**.
