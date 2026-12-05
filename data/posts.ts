@@ -308,6 +308,150 @@ export const posts: Post[] = [
     sources: [],
     next: { label: 'See what an owned store includes', href: 'https://stores.automazio.com/features' },
   },
+  {
+    slug: 'shopify-vs-woocommerce-vs-custom-store-pakistan',
+    title: 'Shopify vs WooCommerce vs a custom store for a Pakistani brand (2026)',
+    h1: 'Shopify, WooCommerce or your own store: which fits a Pakistani brand?',
+    paint: 'your own store',
+    metaDescription:
+      'Shopify is quickest to start but bills monthly in dollars plus apps. WooCommerce is a free plugin, but you run the hosting, updates and plugins yourself. A custom store costs more upfront but has no platform fee. Here is how to choose.',
+    answer:
+      'Shopify is the fastest way to start, but you pay a monthly plan in US dollars plus apps for as long as you sell. WooCommerce is free software, but you pay for hosting and extensions and you are responsible for updates and security. A custom store costs the most upfront but has no platform fee and is built around cash on delivery.',
+    topic: 'Choosing a platform',
+    date: '2026-12-05',
+    readMins: 6,
+    inShort: [
+      'Shopify: quickest to launch, monthly fee in dollars, COD features come from paid apps.',
+      'WooCommerce: the plugin is free, but hosting, extensions, updates and security are on you.',
+      'Custom store: highest upfront price, no monthly platform fee, COD and couriers built in.',
+      'Pick by how long you plan to sell, who will maintain it, and how much of your business is cash on delivery.',
+    ],
+    sections: [
+      {
+        h: 'What is the real difference between the three?',
+        p: [
+          'All three can sell products online. The difference is who owns the platform, who maintains it, and how you pay for it.',
+        ],
+        table: {
+          caption: 'Shopify vs WooCommerce vs a custom store, side by side',
+          head: ['', 'Shopify', 'WooCommerce', 'Custom store'],
+          rows: [
+            ['How you pay', 'Monthly plan in US dollars, plus apps', 'Free plugin; you pay hosting, domain and paid extensions', 'One-time build price; hosting and domain'],
+            ['Time to launch', 'A day if you set it up yourself', 'Days to weeks, depending on the theme and plugins', 'Usually a few weeks'],
+            ['Who maintains it', 'Shopify', 'You or your developer: WordPress, plugin and security updates', 'Whoever built it, under a care plan or one-off fixes'],
+            ['COD confirmation and couriers', 'Through third-party apps', 'Through plugins, quality varies', 'Built in for your couriers'],
+            ['Can you move away?', 'Products export to CSV; the theme and apps stay behind', 'Yes, you own the files and database', 'Yes, you own the code and data'],
+          ],
+          note: 'Shopify facts from shopify.com/pricing and Shopify Help. WooCommerce facts from woocommerce.com. Custom store details describe how Automazio builds stores; other builders differ.',
+        },
+      },
+      {
+        h: 'When is Shopify the right choice?',
+        p: [
+          'Choose Shopify if you want to launch this week without a developer, you are still testing whether a product sells, or you sell mostly abroad. The monthly bill buys speed and a big app store. For a Pakistani COD brand, budget for the plan and the confirmation and courier apps together; we break that down in our post on what Shopify costs each month in PKR.',
+        ],
+      },
+      {
+        h: 'When is WooCommerce the right choice?',
+        p: [
+          'WooCommerce suits you if you already run a WordPress site, or have someone who can keep WordPress, the theme and every plugin updated. The plugin itself is free. The costs are hosting that can handle traffic on sale days, any paid extensions, and the time spent on updates and fixing conflicts between plugins. A WooCommerce store that nobody updates is a common target for hacks.',
+        ],
+      },
+      {
+        h: 'When is a custom store the right choice?',
+        p: [
+          'A custom store makes sense once you know the business works and plan to keep selling for years. You pay once for the build, then only for hosting and the domain. It can be shaped around how Pakistan buys: WhatsApp order confirmation, courier booking and profit after returns are part of the store, not separate subscriptions.',
+          'The trade-off is the upfront price and relying on a developer for bigger changes. Ask any builder who owns the code, what happens if they disappear, and what a change costs after launch.',
+        ],
+      },
+      {
+        h: 'A simple way to decide',
+        list: [
+          'Testing an idea for the first few months: Shopify, or even Instagram and WhatsApp alone.',
+          'Already on WordPress with someone technical in the team: WooCommerce.',
+          'Selling steadily, mostly cash on delivery, and tired of monthly app bills: your own custom store.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is WooCommerce really free?', a: 'The WooCommerce plugin is free to download and use. You still pay for hosting, a domain and any paid extensions, and someone has to keep WordPress and the plugins updated.' },
+      { q: 'Can I move from Shopify to WooCommerce or a custom store later?', a: 'Yes. Shopify lets you export products as a CSV file, though images are not included in the file. Plan URL redirects so Google sends old links to the new pages.' },
+      { q: 'Which is best for cash on delivery in Pakistan?', a: 'All three can take COD orders. The difference is how confirmation and courier booking work: apps on Shopify, plugins on WooCommerce, or built into a custom store.' },
+    ],
+    sources: [
+      { label: 'Shopify pricing', url: 'https://www.shopify.com/pricing' },
+      { label: 'Shopify Help: exporting products', url: 'https://help.shopify.com/en/manual/products/import-export/export-products' },
+      { label: 'WooCommerce (official site)', url: 'https://woocommerce.com/' },
+      { label: 'WooCommerce Marketplace: extensions', url: 'https://woocommerce.com/products/' },
+    ],
+    next: { label: 'What Shopify really costs each month, in PKR', href: '/blog/shopify-cost-per-month-pakistan' },
+  },
+  {
+    slug: 'move-from-shopify-without-losing-seo',
+    title: 'How to move from Shopify to your own store without losing Google rankings',
+    h1: 'Leaving Shopify without losing your Google rankings.',
+    paint: 'without losing',
+    metaDescription:
+      'Map every old Shopify URL to its new page, set up permanent (301) redirects, keep your domain, and resubmit your sitemap in Search Console. Done in that order, a move from Shopify keeps your rankings.',
+    answer:
+      'To move from Shopify without losing rankings, keep the same domain, map every old Shopify URL to its new page, and send each one there with a permanent (301) redirect. Then submit the new sitemap in Google Search Console and keep the redirects in place for at least 180 days, longer if they still get traffic.',
+    topic: 'Store migration',
+    date: '2026-12-05',
+    readMins: 6,
+    inShort: [
+      'Keep your domain. Moving the store is easier than moving the store and the domain at once.',
+      'List every old URL (products, collections, pages, blog posts) and pick its new address.',
+      'Use permanent 301 redirects; Google says they don’t lose PageRank.',
+      'Resubmit the sitemap and keep redirects for at least 180 days.',
+    ],
+    sections: [
+      {
+        h: 'Why do stores lose rankings when they leave Shopify?',
+        p: [
+          'Shopify uses fixed URL patterns: products live at /products/name, collections at /collections/name, pages at /pages/name and blog posts at /blogs/news/name. A new store usually uses different paths. If those old links stop working, Google sees broken pages, the links other sites gave you point nowhere, and the rankings built on those URLs fade.',
+          'The fix is not complicated, but it has to be done before the switch, not after.',
+        ],
+      },
+      {
+        h: 'The move, step by step',
+        list: [
+          'Export your data. In the Shopify admin, go to Products and click Export to get a CSV. Images are not inside the CSV, so download or re-link them separately. Export customers and orders too if you need the history.',
+          'Make a URL list. Take every URL from your Shopify sitemap (yourdomain.com/sitemap.xml) and from Search Console’s Pages report. Put them in a sheet.',
+          'Map each old URL to a new one. Products to the same product, collections to the same category, old pages to their closest match. Avoid sending everything to the homepage.',
+          'Keep titles and text close. Product names, descriptions and page titles that ranked should move across mostly unchanged at first.',
+          'Add the redirects on the new store. Each old path returns a permanent 301 redirect to its new address in one hop, not a chain.',
+          'Switch the domain. Point the domain’s DNS to the new store, then test a sample of old URLs and check each lands on the right page.',
+          'Tell Google. Submit the new sitemap in Search Console and use URL Inspection on your most important pages.',
+        ],
+      },
+      {
+        h: 'How long should the redirects stay?',
+        p: [
+          'Google’s guidance for site moves is to keep redirects for at least 180 days, and longer if Google Search still sends visitors to the old URLs. In practice, keep them for as long as you own the domain. They cost nothing to leave in place.',
+        ],
+      },
+      {
+        h: 'What to check in the first month',
+        list: [
+          'Search Console, Pages report: watch for a jump in “Not found (404)” pages and add redirects for any you missed.',
+          'Search Console, Performance: clicks may wobble for a few weeks while Google recrawls. A steady fall after a month means something is wrong.',
+          'Your ads and Instagram links: update product links in Meta ads, your bio and saved replies so they skip the redirect.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Will I lose my Google rankings if I leave Shopify?', a: 'Not if every old URL redirects permanently to the matching new page and you keep the same domain. Google says 301 redirects don’t cause a loss in PageRank. Rankings can move a little for a few weeks while Google recrawls.' },
+      { q: 'Do I need to cancel Shopify before moving?', a: 'Keep Shopify running until the new store is live and the domain points to it, so you never have a gap. Cancel after you have checked orders and redirects on the new store.' },
+      { q: 'Can I keep my .pk or .com domain?', a: 'Yes. The domain is yours, not Shopify’s, unless you bought it through Shopify, in which case you can transfer it out. You only change where it points.' },
+    ],
+    sources: [
+      { label: 'Google Search Central: Site moves with URL changes', url: 'https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes' },
+      { label: 'Google Search Central: Redirects and Google Search', url: 'https://developers.google.com/search/docs/crawling-indexing/301-redirects' },
+      { label: 'Google Search Console Help: Change of Address tool', url: 'https://support.google.com/webmasters/answer/9370220' },
+      { label: 'Shopify Help: exporting products', url: 'https://help.shopify.com/en/manual/products/import-export/export-products' },
+    ],
+    next: { label: 'Shopify vs your own store: the full comparison', href: 'https://stores.automazio.com/shopify-alternative-pakistan' },
+  },
 ];
 
 export const postBySlug = (slug: string) => posts.find((p) => p.slug === slug);
