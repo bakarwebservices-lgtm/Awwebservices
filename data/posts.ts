@@ -468,7 +468,7 @@ export const posts: Post[] = [
       'Pixel: code in the browser that reports what visitors do on your site.',
       'Conversions API: your server reports the same events directly to Meta.',
       'Use both, with a matching event_id and event name, so each event is counted once.',
-      'For COD brands, what you report as a sale decides what Meta learns to find.',
+      'For COD brands, what you report as a Purchase, and when, decides what Meta learns to find.',
     ],
     sections: [
       {
@@ -503,7 +503,7 @@ export const posts: Post[] = [
         h: 'The COD question: when is it really a purchase?',
         p: [
           'With cash on delivery, a placed order is not money in hand. Some orders are fake, some are refused at the door. If every placed order is reported as a Purchase, Meta learns to find people who place orders, including the ones who never pay.',
-          'Because the Conversions API runs on your server, it can send the Purchase when an order is confirmed by the customer instead of the moment it is placed. That way Meta learns from the orders that turn into deliveries. Whatever you choose, keep it consistent so your results can be compared week to week.',
+          'One option is to report Purchase only when the customer confirms the order. For that to work, the browser Pixel must not send Purchase at checkout; it sends an earlier event such as InitiateCheckout instead, and your server sends Purchase through the Conversions API once the order is confirmed. Deduplication only removes copies of the same event, so if the Pixel still fires Purchase at checkout, every placed order still counts. Whichever you choose, keep it consistent so results can be compared week to week.',
         ],
       },
       {
@@ -519,7 +519,7 @@ export const posts: Post[] = [
     ],
     faqs: [
       { q: 'Do I need the Conversions API if I already have the Pixel?', a: 'It is strongly recommended. The Pixel misses events when browsers block it; the Conversions API sends them from your server so Meta sees more of your real orders.' },
-      { q: 'Will using both count my sales twice?', a: 'Not if both send the same event name and the same event ID, such as the order number. Meta uses that pair to keep one copy.' },
+      { q: 'Will using both count my sales twice?', a: 'Not if both send the same event name and the same event ID, such as the order number. Meta uses that pair to keep one copy. If you only want confirmed COD orders counted as purchases, send Purchase from the server alone, after confirmation.' },
       { q: 'Does Shopify or a custom store support the Conversions API?', a: 'Both can. Shopify does it through Meta’s sales channel app; a custom store sends events from its own server, which also lets you choose when an order counts as a purchase.' },
     ],
     sources: [
