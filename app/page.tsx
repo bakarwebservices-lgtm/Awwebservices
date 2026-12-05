@@ -12,7 +12,7 @@ import { projects } from '@/data/projects';
 import { services } from '@/data/services';
 import { concepts } from '@/data/stores';
 import { testimonials } from '@/data/testimonials';
-import { WHATSAPP_LINK } from '@/lib/siteConfig';
+import { WHATSAPP_LINK, ORG_ID, SAME_AS } from '@/lib/siteConfig';
 
 const TITLE = 'Automazio | Custom Web Development, E-Commerce, Marketing & Automation';
 const DESC =
@@ -39,14 +39,19 @@ export default function HomePage() {
   const organizationSchema = {
     '@context': 'https://schema.org',
     '@type': 'Organization',
+    '@id': ORG_ID,
     name: 'Automazio',
+    alternateName: 'AW Web Services',
     url: 'https://automazio.com',
     logo: 'https://automazio.com/images/logo-mark.png',
-    description: 'Digital agency in Lahore providing custom web development, e-commerce platforms, digital marketing, business automation and virtual assistance.',
+    image: 'https://automazio.com/images/og.png',
+    description: 'Automazio is a Lahore studio that builds custom websites, online stores, Meta ad funnels and business automation for businesses in Pakistan, the US and Europe. The code, data and hosting stay in the client’s name, with no monthly platform fees.',
+    areaServed: ['Pakistan', 'United States', 'United Kingdom', 'Europe'],
+    knowsAbout: ['Custom website development', 'E-commerce development', 'Cash on delivery e-commerce in Pakistan', 'Courier integration (PostEx)', 'Meta ads and lead funnels', 'Business process automation', 'Next.js'],
     email: 'bakarwebservices@gmail.com',
     telephone: '+923061513191',
     address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' },
-    sameAs: ['https://www.facebook.com/awwebservices', 'https://www.instagram.com/awwebservices'],
+    sameAs: SAME_AS,
   };
 
   const caseSlugs = ['hybrid-one-estimating', 'hybrid-one-operations', 'vortex-rings', 'zn-interiors', 'css-kro', 'attireburg'];
@@ -70,8 +75,8 @@ export default function HomePage() {
           </h1>
           <div className="hero__bottom">
             <p className="lead">
-              Websites, business apps, automation and Meta ads for companies in Pakistan, the US and Europe.
-              Built around how you work, and fully yours.
+              Automazio is a Lahore studio that builds websites, online stores, business apps, automation and Meta ads
+              for companies in Pakistan, the US and Europe. Built around how you work, and fully yours.
             </p>
             <p className="hero__note">
               <span>No vendor lock-in. <b>Code, data and hosting stay in your name.</b></span>

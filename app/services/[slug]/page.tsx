@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import React from 'react';
+import { ORG_REF } from '@/lib/siteConfig';
 import JsonLd from '@/components/JsonLd';
 import PageHead from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
@@ -79,11 +80,7 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
     serviceType: service.title,
     name: service.title,
     description: service.metaDescription,
-    provider: {
-      '@type': 'Organization',
-      name: 'Automazio',
-      url: 'https://automazio.com',
-    },
+    provider: ORG_REF,
     areaServed: 'Worldwide',
     termsOfService: 'https://automazio.com/terms-of-service',
   };

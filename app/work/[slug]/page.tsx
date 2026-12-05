@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import React from 'react';
+import { ORG_REF } from '@/lib/siteConfig';
 import JsonLd from '@/components/JsonLd';
 import PageHead from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
@@ -73,11 +74,7 @@ export default function DynamicProjectPage({ params }: ProjectPageProps) {
     '@type': 'CreativeWork',
     name: project.title,
     description: project.metaDescription,
-    author: {
-      '@type': 'Organization',
-      name: 'Automazio',
-      url: 'https://automazio.com',
-    },
+    author: ORG_REF,
     image: `https://automazio.com${project.heroImage}`,
   };
 

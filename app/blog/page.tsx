@@ -37,7 +37,7 @@ export default function BlogIndexPage() {
         lead="Write-ups on owned e-commerce, courier and profit automation, WhatsApp lead funnels and fast local-business sites. The first articles are being written now."
       >
         <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap', marginTop: 36 }}>
-          <a className="btn" href="https://www.instagram.com/awwebservices" target="_blank" rel="noopener noreferrer">Follow on Instagram meanwhile</a>
+          <a className="btn" href="https://www.instagram.com/automazio" target="_blank" rel="noopener noreferrer">Follow on Instagram meanwhile</a>
           <Link className="btn btn--line" href="/contact">Request a topic</Link>
         </div>
       </PageHead>

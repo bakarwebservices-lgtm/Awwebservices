@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { Mark } from '@/components/Header';
-import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL } from '@/lib/siteConfig';
+import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL, FACEBOOK_URL, INSTAGRAM_URL, LINKEDIN_URL } from '@/lib/siteConfig';
 import { services } from '@/data/services';
 import { liveWork } from '@/data/stores';
 
@@ -19,8 +19,9 @@ export default function Footer() {
             <ul>
               <li><a href={WHATSAPP_INQUIRY_LINK} target="_blank" rel="noopener noreferrer">WhatsApp {WHATSAPP_INTL}</a></li>
               <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
-              <li><a href="https://www.facebook.com/awwebservices" target="_blank" rel="noopener noreferrer">Facebook</a></li>
-              <li><a href="https://www.instagram.com/awwebservices" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href={FACEBOOK_URL} target="_blank" rel="noopener noreferrer">Facebook</a></li>
+              <li><a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a></li>
+              <li><a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
             </ul>
           </div>
           <div>
