@@ -195,3 +195,22 @@ Also needed from you, when you can:
 - **Reviews:** ask each happy client for a Google review that names the service and city.
 
 **What to expect:** new pages usually get indexed within days to a few weeks. Rankings for a new brand build over 3–6 months. Perplexity picks up new content in days; ChatGPT and Gemini take weeks to months.
+
+---
+
+## Update: 6 December 2026
+
+- **awweb.online is not being renewed** (Umar's decision). It expires on 14 Dec 2026. Old awweb.online links and results stop working then; automazio.com is unaffected. Umar has moved almost all his own links to automazio.com. The Vercel redirect fix is no longer needed.
+- **"Website by Automazio" footer credits are live**, each linking to https://automazio.com with the brand name as the link text. Checked in the browser:
+  - Vortex
+  - Attireburg
+  - ZN Interiors
+  - Swanah
+  - Gull Flowers
+  - Ventura Auto
+  - **Not yet on CSS Kro**: its footer has no credit.
+- **AI visibility baseline** is recorded in `AI-VISIBILITY-LOG.md`:
+  - Automazio appears in none of the 9 general answers.
+  - ChatGPT recognises the brand.
+  - Gemini confuses it with "Automatio".
+  - Re-run on 6 Jan 2027.
