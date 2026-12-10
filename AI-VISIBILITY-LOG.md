@@ -37,3 +37,13 @@ Perplexity, Q1 only: not mentioned. It named HypeUp, Storelala, WooCommerce and 
    3. client footer links
    4. mentions in Pakistani seller communities
 4. Expected: a new site needs weeks to months before AI answers pick it up. Re-run on **6 January 2027**.
+
+## Change log: 10 December 2026 (for the before/after comparison)
+- All 9 blog posts were restructured answer-first, following the AEO checklist (commit 3c364eb):
+  - every H1 is a question;
+  - the opening answer is 60–67 words;
+  - every section heading is a question with a 2-line answer under it;
+  - titles are keyword + benefit, with "2027" on the cost, guide and comparison posts;
+  - dateModified is now 2026-12-10.
+- Service and stores pages were not changed yet.
+- The 6 Jan 2027 re-check falls only about 4 weeks after this change, so treat it as an early read. Judge it properly around February.
