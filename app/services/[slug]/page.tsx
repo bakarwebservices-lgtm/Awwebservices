@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   const url = `https://automazio.com/services/${service.slug}`;
 
   return {
-    title: service.seoTitle,
+    title: { absolute: service.seoTitle.length > 48 ? service.seoTitle : `${service.seoTitle} | Automazio` },
     description: service.metaDescription,
     keywords: [service.primaryKeyword, ...service.longTailKeywords],
     alternates: {

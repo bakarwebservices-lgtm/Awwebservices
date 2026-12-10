@@ -20,7 +20,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   if (!p) return {};
   const url = `${SITE_URL}/blog/${p.slug}`;
   return {
-    title: { absolute: `${p.title} | Automazio` },
+    // Long titles drop the brand suffix so the keyword and year are not cut off in results.
+    title: { absolute: p.title.length > 48 ? p.title : `${p.title} | Automazio` },
     description: p.metaDescription,
     alternates: { canonical: url },
     openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', publishedTime: p.date, images: [{ url: '/images/og.png', width: 1200, height: 630, alt: p.title }] },

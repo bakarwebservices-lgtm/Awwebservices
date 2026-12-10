@@ -16,7 +16,7 @@ import { WHATSAPP_LINK, ORG_ID, SAME_AS } from '@/lib/siteConfig';
 
 const TITLE = 'Automazio | Custom Web Development, E-Commerce, Marketing & Automation';
 const DESC =
-  'Automazio is a Lahore digital agency building custom websites, e-commerce stores, Meta ad campaigns and business automation systems, engineered for growth and fully owned by you.';
+  'Lahore agency building custom websites, online stores, Meta ad campaigns and business automation. Engineered for growth, fully owned by you.';
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -42,12 +42,13 @@ export default function HomePage() {
     '@id': ORG_ID,
     name: 'Automazio',
     alternateName: 'AW Web Services',
+    disambiguatingDescription: 'Automazio (automazio.com, formerly AW Web Services) is a web and automation studio in Lahore, Pakistan. It is not related to Automatio (automatio.ai), a web-scraping tool.',
     url: 'https://automazio.com',
     logo: 'https://automazio.com/images/logo-mark.png',
     image: 'https://automazio.com/images/og.png',
     description: 'Automazio is a Lahore studio that builds custom websites, online stores, Meta ad funnels and business automation for businesses in Pakistan, the US and Europe. The code, data and hosting stay in the client’s name, with no monthly platform fees.',
     areaServed: ['Pakistan', 'United States', 'United Kingdom', 'Europe'],
-    knowsAbout: ['Custom website development', 'E-commerce development', 'Cash on delivery e-commerce in Pakistan', 'Courier integration (PostEx)', 'Meta ads and lead funnels', 'Business process automation', 'Next.js'],
+    knowsAbout: ['Custom website development', 'E-commerce development', 'Cash on delivery e-commerce in Pakistan', 'Courier integration (PostEx, Rocket)', 'Meta ads and lead funnels', 'Business process automation', 'Next.js'],
     email: 'bakarwebservices@gmail.com',
     telephone: '+923061513191',
     address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' },
@@ -60,6 +61,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={organizationSchema} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'WebSite', '@id': 'https://automazio.com/#website', url: 'https://automazio.com', name: 'Automazio', inLanguage: 'en', publisher: { '@id': ORG_ID } }} />
 
       {/* HERO */}
       <section className="hero">
@@ -155,7 +157,7 @@ export default function HomePage() {
           </div>
           <div className="storeband__shots" aria-hidden="true">
             {['baytak', 'hma', 'nain', 'vortex'].map((id) => (
-              <img key={id} src={`/images/work/${id}-mobile.webp`} alt="" loading="lazy" />
+              <img key={id} src={`/images/work/${id}-mobile.webp`} alt="" width={540} height={1168} loading="lazy" />
             ))}
           </div>
           <a className="btn" href="https://stores.automazio.com" target="_blank" rel="noopener noreferrer">Automazio Stores <Arrow /></a>

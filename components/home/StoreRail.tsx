@@ -92,7 +92,7 @@ export default function StoreRail() {
                   <img src={`/images/work/${s.id}-desktop.webp`} alt={`${s.name} homepage`} width={1200} height={750} loading="lazy" />
                 </div>
                 <div className="store__phone">
-                  <div className="phone"><img src={`/images/work/${s.id}-mobile.webp`} alt="" width={540} height={1168} loading="lazy" /></div>
+                  <div className="phone"><img src={`/images/work/${s.id}-mobile.webp`} alt={`${s.name} on a phone`} width={540} height={1168} loading="lazy" /></div>
                 </div>
               </div>
               <div className="store__body">

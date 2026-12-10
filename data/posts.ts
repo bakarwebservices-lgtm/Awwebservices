@@ -35,7 +35,7 @@ export const posts: Post[] = [
     h1: 'How much does Shopify really cost a Pakistani store each month?',
     paint: 'really cost',
     metaDescription:
-      'Shopify Basic costs $25 a month (about Rs 7,000) when viewed from Pakistan, or $19 a month paid yearly. With a COD confirmation app and one or two others, a typical Pakistani store pays around Rs 10,000–13,000 a month.',
+      'Shopify Basic costs $25 a month seen from Pakistan. With a COD confirmation app and one or two more, a typical store pays Rs 10,000–13,000 a month.',
     answer:
       'Shopify’s Basic plan costs $25 a month billed monthly, or $19 a month billed yearly, on the prices Shopify shows in Pakistan; that is about Rs 7,000 or Rs 5,300 a month. A cash-on-delivery store usually adds paid apps for order confirmation and courier booking, so a typical Pakistani store ends up paying around Rs 10,000–13,000 a month, every month it sells.',
     topic: 'E-commerce costs',
@@ -128,7 +128,7 @@ export const posts: Post[] = [
     h1: 'How do you work out the real profit on a COD order?',
     paint: 'real profit',
     metaDescription:
-      'Real profit per COD order = selling price minus product cost, packaging, delivery and ad cost, then adjusted for the orders that come back. A worked example in PKR, and how to track it every day.',
+      'Real profit = selling price minus product cost, packaging, delivery and ad cost, adjusted for returns. A worked example in PKR.',
     answer:
       'Real profit per cash-on-delivery order is the selling price minus product cost, packaging, delivery and the ad spend it took to get the order, adjusted for the share of parcels that come back. Returns are what most sellers leave out: in our worked example, a 20% return rate cuts the profit per shipped order from Rs 1,020 to Rs 610.',
     topic: 'COD operations',
@@ -208,7 +208,7 @@ export const posts: Post[] = [
     h1: 'How can you cut cash-on-delivery returns in Pakistan?',
     paint: 'cut',
     metaDescription:
-      'The biggest lever against COD returns is confirming every order before it ships. Then: clean addresses and phone numbers, honest product pages, fast dispatch, and knowing which cities, products and customers return most.',
+      'The biggest lever is confirming every order before it ships. Then clean addresses, honest product pages, fast dispatch and tracking which cities return most.',
     answer:
       'The most effective way to reduce cash-on-delivery returns is to confirm every order with the customer on WhatsApp or by phone before you book the courier, so fake, mistaken and impulse orders never leave your warehouse. After that, returns fall when addresses are complete, product pages are honest, parcels go out fast and you track which cities, products and customers return most.',
     topic: 'COD operations',
@@ -274,7 +274,7 @@ export const posts: Post[] = [
     h1: 'Do you need a website if you already sell on Instagram?',
     paint: 'need a website',
     metaDescription:
-      'Not on day one. A website starts paying for itself when DMs can’t keep up, when you run ads, when you want customers to find you on Google, or when you need to see real profit. Here is how to tell.',
+      'Not on day one. A website pays off when DMs cannot keep up, when you run ads, want to be found on Google, or need to see real profit.',
     answer:
       'Not on day one: if you are still testing products and get a handful of orders a week, Instagram DMs are enough. A website becomes worth it once DMs cannot keep up, you are running ads, you want customers to find you on Google, or you need to know your real profit, because a store takes orders, confirms them and keeps the numbers while you sleep.',
     topic: 'Getting started',
@@ -336,7 +336,7 @@ export const posts: Post[] = [
     h1: 'Shopify, WooCommerce or your own store: which fits a Pakistani brand?',
     paint: 'your own store',
     metaDescription:
-      'Shopify is quickest to start but bills monthly in dollars plus apps. WooCommerce is a free plugin, but you run the hosting, updates and plugins yourself. A custom store costs more upfront but has no platform fee. Here is how to choose.',
+      'Shopify bills monthly in dollars plus apps. WooCommerce is a free plugin, but you run hosting and updates. A custom store has no platform fee. How to choose.',
     answer:
       'Shopify is the fastest way to start, but you pay a monthly plan in US dollars plus apps for as long as you sell. WooCommerce is free software, but you pay for hosting and extensions and you are responsible for updates and security. A custom store costs the most upfront but has no platform fee and is built around cash on delivery.',
     topic: 'Choosing a platform',
@@ -420,7 +420,7 @@ export const posts: Post[] = [
     h1: 'How do you leave Shopify without losing your Google rankings?',
     paint: 'without losing',
     metaDescription:
-      'Map every old Shopify URL to its new page, set up permanent (301) redirects, keep your domain, and resubmit your sitemap in Search Console. Done in that order, a move from Shopify keeps your rankings.',
+      'Map every old Shopify URL to its new page, set up 301 redirects, keep your domain and resubmit your sitemap. Done in that order, rankings hold.',
     answer:
       'To move from Shopify without losing rankings, keep the same domain, map every old Shopify URL, such as /products/ and /collections/ pages, to its new page, and send each one there with a permanent (301) redirect. Then submit the new sitemap in Google Search Console and keep the redirects for at least 180 days, as Google advises, and longer if they still get traffic.',
     topic: 'Store migration',
@@ -491,7 +491,7 @@ export const posts: Post[] = [
     h1: 'What should a proper Meta Pixel and Conversions API set-up include?',
     paint: 'proper',
     metaDescription:
-      'A proper Meta ads set-up sends each order or lead from both the browser Pixel and your server (Conversions API), with a shared event ID so Meta counts it once. Here is what that includes and why it matters for COD brands.',
+      'A proper Meta ads set-up sends each order or lead from both the browser Pixel and your server (Conversions API), with a shared event ID so Meta counts it once.',
     answer:
       'A proper Meta ads set-up sends every lead or order to Meta twice: once from the visitor’s browser through the Meta Pixel and once from your server through the Conversions API, with the same event ID so Meta counts it only once. That gives Meta more complete data to find buyers, even when browsers block tracking. For COD stores, report Purchase only after the order is confirmed.',
     topic: 'Meta ads',
@@ -575,7 +575,7 @@ export const posts: Post[] = [
     h1: 'How do you get your business on Google Maps in Pakistan?',
     paint: 'on Google Maps',
     metaDescription:
-      'Create a free Google Business Profile, choose the right category, set a storefront or a service area, verify it, then add photos, services and reviews. A step-by-step guide for Pakistani businesses.',
+      'Create a free Google Business Profile, choose the right category, set a storefront or service area, verify it, then add photos, services and reviews.',
     answer:
       'To get your business on Google Maps, create a free Google Business Profile at business.google.com, choose your main category, add your address or service area, and verify that you own the business by the method Google offers, such as a video, a phone code or a postcard. Once verified, add photos, services and opening hours, and ask customers for reviews.',
     topic: 'Local search',
@@ -647,7 +647,7 @@ export const posts: Post[] = [
     h1: '.pk or .com: which domain should your business use?',
     paint: '.pk or .com',
     metaDescription:
-      'A .pk domain costs Rs 2,100 a year from PKNIC, billed two years at a time, and tells Google you serve Pakistan. A .com is better if you sell abroad. Here is how to choose, with prices and the catches.',
+      'A .pk domain tells Google you serve Pakistan. A .com is better if you sell abroad. How to choose, with current prices and the catches.',
     answer:
       'Choose .pk (or .com.pk) if you mainly sell inside Pakistan: it costs Rs 2,100 a year from PKNIC, billed two years at a time, and Google treats a country domain as a strong sign that you target Pakistan. Choose .com if you sell abroad or plan to, and register both if you can so no one else takes the other.',
     topic: 'Domains',
