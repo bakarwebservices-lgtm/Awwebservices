@@ -6,6 +6,7 @@ import JsonLd from '@/components/JsonLd';
 import PageHead, { crumbSchema } from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
 import RentMeter from '@/components/home/RentMeter';
+import ProfitCalc from '@/components/ProfitCalc';
 import { posts, postBySlug, type PostTable } from '@/data/posts';
 import { SITE_URL, ORG_REF } from '@/lib/siteConfig';
 
@@ -91,6 +92,16 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
           <span>{p.readMins} min read</span>
         </p>
       </PageHead>
+
+      {p.slug === 'cod-profit-calculator' && (
+        <section className="section section--ink" aria-labelledby="calc-title" id="calculator">
+          <div className="wrap">
+            <span className="label" style={{ color: 'var(--emerald-light)' }}>Calculator</span>
+            <h2 className="h2" id="calc-title" style={{ marginTop: 22, marginBottom: 40 }}>Put in <span className="hl hl--light" data-paint>your numbers</span>.</h2>
+            <ProfitCalc />
+          </div>
+        </section>
+      )}
 
       <section className="section--tight" style={{ paddingTop: 0 }}>
         <div className="wrap post">

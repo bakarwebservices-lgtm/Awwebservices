@@ -30,6 +30,78 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'cod-profit-calculator',
+    title: 'COD profit calculator: real profit per order after returns',
+    h1: 'How much do you really make on each COD order?',
+    paint: 'really make',
+    metaDescription:
+      'Free COD profit calculator for Pakistani sellers. Enter price, costs, ad spend and return rate to see real profit per shipped order and your break-even rate.',
+    answer:
+      'Real profit per cash-on-delivery order is what a delivered order makes, minus what returned orders lose, weighted by your return rate. Enter your selling price, product cost, packaging, delivery, return delivery, ad cost per order and return rate in the calculator. It shows your real profit per shipped order and the return rate at which you stop making money. Nothing you type is saved.',
+    topic: 'COD operations',
+    date: '2026-12-10',
+    updated: '2026-12-10',
+    readMins: 4,
+    inShort: [
+      'Profit per shipped order = (1 − return rate) × delivered result + return rate × returned result.',
+      'A returned COD order still costs packaging, delivery both ways and the ad that brought it.',
+      'Break-even return rate = delivered profit ÷ (delivered profit + loss on a return).',
+      'With the example numbers, a 20% return rate turns Rs 1,020 per delivered order into Rs 610 per shipped order.',
+    ],
+    sections: [
+      {
+        h: 'How does the calculator work it out?',
+        short: 'It works out what one delivered order makes and what one returned order loses, then blends the two using your return rate.',
+        list: [
+          'Delivered order = selling price − product cost − packaging − delivery out − ad cost per order.',
+          'Returned order = −(packaging + delivery out + return delivery + ad cost per order). The product comes back, so its cost is not lost.',
+          'Real profit per shipped order = (1 − return rate) × delivered order + return rate × returned order.',
+        ],
+        p: ['The starting numbers are the example from our guide to real profit per COD order. Replace them with your own.'],
+      },
+      {
+        h: 'What is a break-even return rate?',
+        short: 'It is the share of returned parcels at which your profit per shipped order hits zero. Above it, every order you ship loses money on average.',
+        p: [
+          'Break-even return rate = delivered profit ÷ (delivered profit + loss on one return). With the example numbers that is 1,020 ÷ (1,020 + 1,030), or about 50%.',
+          'The gap between your real return rate and the break-even rate is your safety margin. A product with thin margins and expensive ads can have a break-even rate low enough that one bad week of returns wipes out the month.',
+        ],
+      },
+      {
+        h: 'Which numbers should I put in?',
+        short: 'Use averages from your last month of orders, not hopes. The two that matter most are ad cost per order and return rate.',
+        table: {
+          caption: 'Where to find each number',
+          head: ['Input', 'Where it comes from'],
+          rows: [
+            ['Selling price', 'What the customer pays, including any delivery charge you collect'],
+            ['Product cost', 'Your purchase or making cost for one unit'],
+            ['Packaging', 'Box, flyer, tape and inserts for one parcel'],
+            ['Delivery out', 'Your courier’s charge for the parcel, plus its COD fee if it takes one'],
+            ['Return delivery', 'What your courier charges when a parcel comes back'],
+            ['Ad cost per order', 'Last month’s ad spend ÷ orders placed (not delivered)'],
+            ['Return rate', 'Returned parcels ÷ shipped parcels, last month'],
+          ],
+        },
+      },
+      {
+        h: 'How do I raise my profit per order?',
+        short: 'Lower the return rate first: confirm every COD order before you ship it. Then work on ad cost per order and on price.',
+        p: [
+          'Returns hurt twice: the order earns nothing and still costs delivery both ways. Confirming each order with the customer before booking the courier stops fake and impulse orders before they cost you anything.',
+          'In an Automazio store, every COD order is confirmed on WhatsApp before it is booked, and profit tracking after returns can be added, so these numbers update on their own from real orders.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Should ad cost be per order or per delivered order?', a: 'Per order placed. Ads pay for orders, not deliveries, so a returned order still used its share of ad spend. The return rate in the calculator then accounts for the orders that come back.' },
+      { q: 'What if my courier does not charge for returns?', a: 'Set return delivery to 0. A returned order will still lose packaging, delivery out and its ad cost.' },
+      { q: 'Does the calculator save my numbers?', a: 'No. It runs in your browser and nothing is sent or stored.' },
+    ],
+    sources: [],
+    next: { label: 'How to cut COD returns in Pakistan', href: '/blog/reduce-cod-returns-pakistan' },
+  },
+  {
     slug: 'daraz-vs-own-website-pakistan',
     title: 'Daraz vs your own website: which is better in Pakistan? (2027)',
     h1: 'Should you sell on Daraz or on your own website?',
