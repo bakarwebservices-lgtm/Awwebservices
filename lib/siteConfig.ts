@@ -9,7 +9,7 @@ export const SITE_NAME = 'Automazio';
 /** One Organization entity for automazio.com and stores.automazio.com (same @id on both). */
 export const ORG_ID = 'https://automazio.com/#organization';
 export const INSTAGRAM_URL = 'https://www.instagram.com/automazio';
-export const FACEBOOK_URL = 'https://www.facebook.com/awwebservices';
+export const FACEBOOK_URL = 'https://www.facebook.com/automazio';
 export const LINKEDIN_URL = 'https://www.linkedin.com/company/automazio-hq';
 export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stores.automazio.com'];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
