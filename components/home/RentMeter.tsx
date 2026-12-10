@@ -2,7 +2,7 @@
 
 /**
  * "How long will you sell online?" Drag the years and watch Shopify rent pile up against a store you own.
- * Shopify side: Rs 11,000 a month, the middle of the Rs 10–12k a plan plus apps typically costs in Pakistan
+ * Shopify side: Rs 11,000 a month, the middle of the Rs 10–13k a plan plus apps typically costs in Pakistan
  * (sales playbook). We never show our own price here: that goes out after the free mockup.
  */
 import React, { useEffect, useRef, useState } from 'react';
@@ -68,7 +68,7 @@ export default function RentMeter() {
         <div className="rent__bar"><i style={{ width: '0%' }} /></div>
       </div>
       <p className="rent__fine">
-        Shopify figure: about Rs 10,000–12,000 a month for a plan and the apps a Pakistani COD store needs. Your store runs on
+        Shopify figure: about Rs 10,000–13,000 a month for a plan and the apps a Pakistani COD store needs. Your store runs on
         your own free hosting account, so there is no monthly rent to us or anyone else.
       </p>
     </div>
