@@ -8,7 +8,7 @@ import { projects } from '@/data/projects';
 import { liveWork, concepts } from '@/data/stores';
 
 const DESC =
-  'Live online stores we built for Pakistani and German brands, the systems behind them (profit engines, AI graders, estimating tools), and the free homepage mockups we make for new clients.';
+  'Live online stores we built for Pakistani and German brands, the systems behind them, and the free homepage mockups we make for new clients.';
 
 export const metadata: Metadata = {
   title: 'Work: live stores, systems and mockups',

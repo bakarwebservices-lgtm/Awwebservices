@@ -14,7 +14,7 @@ import { concepts } from '@/data/stores';
 import { testimonials } from '@/data/testimonials';
 import { WHATSAPP_LINK, ORG_ID, SAME_AS } from '@/lib/siteConfig';
 
-const TITLE = 'Automazio | Custom Web Development, E-Commerce, Marketing & Automation';
+const TITLE = 'Automazio | Websites, Online Stores, Ads & Automation';
 const DESC =
   'Lahore agency building custom websites, online stores, Meta ad campaigns and business automation. Engineered for growth, fully owned by you.';
 

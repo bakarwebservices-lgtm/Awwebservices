@@ -7,9 +7,9 @@ import EndCta from '@/components/EndCta';
 import { posts } from '@/data/posts';
 import { SITE_URL, ORG_REF } from '@/lib/siteConfig';
 
-const TITLE = 'Journal: owned e-commerce, COD and automation in Pakistan';
+const TITLE = 'Journal: e-commerce and COD guides for Pakistan';
 const DESC =
-  'Plain answers for Pakistani businesses: what Shopify really costs, real profit per COD order, cutting COD returns and when you need a website. Written by Automazio.';
+  'Plain answers for Pakistani businesses: what Shopify really costs, real profit per COD order, cutting COD returns and when you need a website.';
 
 export const metadata: Metadata = {
   title: { absolute: `${TITLE} | Automazio` },

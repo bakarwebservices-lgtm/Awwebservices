@@ -201,7 +201,7 @@ export const projects: ProjectItem[] = [
   {
     slug: "hybrid-one-estimating",
     title: "Hybrid One Estimating - Construction Estimating App",
-    metaDescription: "A complete estimating system for a Houston builder: finds leads, reads plan sets, checks every quantity, prices Good/Better/Best and drafts the proposal for the owner to approve.",
+    metaDescription: "An estimating system for a Houston builder: finds leads, reads plan sets, checks quantities, prices Good/Better/Best and drafts the proposal.",
     category: "Construction · Automation App",
     client: "Hybrid One Construction (Houston, Texas)",
     status: "Live Internal App",

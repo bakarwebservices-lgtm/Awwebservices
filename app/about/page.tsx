@@ -9,7 +9,7 @@ import { services } from '@/data/services';
 import { testimonials } from '@/data/testimonials';
 
 export const metadata: Metadata = {
-  title: 'About: a Lahore studio for web, e-commerce and automation',
+  title: 'About Automazio, a Lahore web and automation studio',
   description: 'Learn about Automazio. We build owned e-commerce platforms, custom web applications, Meta lead funnels, and real-time business workflow automation.',
   alternates: {
     canonical: 'https://automazio.com/about',

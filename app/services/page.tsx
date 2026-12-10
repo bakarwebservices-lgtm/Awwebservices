@@ -7,7 +7,7 @@ import EndCta from '@/components/EndCta';
 import { services } from '@/data/services';
 
 export const metadata: Metadata = {
-  title: 'Services: web design, e-commerce, marketing & automation',
+  title: 'Services: websites, stores, ads and automation',
   description: 'Explore custom web development, owned e-commerce systems, Meta ads management, business workflow automation, and virtual assistance services.',
   alternates: {
     canonical: 'https://automazio.com/services',
@@ -50,7 +50,7 @@ export default function ServicesPage() {
           {services.map((s, i) => (
             <Link key={s.slug} href={`/services/${s.slug}`} className="svc-row">
               <div className="frame svc-row__img">
-                <img src={serviceImages[s.slug]} alt="" loading={i < 2 ? 'eager' : 'lazy'} />
+                <img src={serviceImages[s.slug]} alt={s.title} loading={i < 2 ? 'eager' : 'lazy'} />
               </div>
               <div className="svc-row__body">
                 <span className="label">{s.title}</span>
