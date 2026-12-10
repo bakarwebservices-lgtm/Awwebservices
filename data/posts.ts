@@ -30,6 +30,94 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'meta-ads-budget-pakistan',
+    title: 'Meta ads budget in Pakistan: how much to spend (2027)',
+    h1: 'How much should you spend on Meta ads in Pakistan?',
+    paint: 'spend on Meta ads',
+    metaDescription:
+      'Work out a Meta ads budget from your own numbers: the most you can pay per order, the ~50 results Meta needs each week to learn, and how daily budgets flex.',
+    answer:
+      'Start from the most you can pay for one order and still make money, then set a budget that can buy about 50 orders a week. Meta says an ad set usually leaves its learning phase after about 50 results in a week. In our worked example, that limit is Rs 1,060 per order, and a Rs 450 cost per order needs about Rs 3,200 a day.',
+    topic: 'Ads',
+    date: '2026-12-10',
+    updated: '2026-12-10',
+    readMins: 5,
+    inShort: [
+      'Meta does not publish ad prices: cost comes from an auction and depends on your goal, bid and ad quality.',
+      'Your ceiling is break-even ad cost per order: what an order earns after product, delivery and returns.',
+      'Meta’s learning phase usually ends after about 50 results in a week, so budget for that many.',
+      'A daily budget can be overspent by up to 75% on a day, but never more than 7× the daily budget in a week.',
+      'Your daily budget does not include VAT or tax, so the amount charged can be higher.',
+    ],
+    sections: [
+      {
+        h: 'How does Meta decide what an ad costs?',
+        short: 'There is no price list. Meta runs an auction, and what you pay depends on your objective, bid strategy, budget and how good your ad is.',
+        p: [
+          'Meta’s pricing page says several factors drive a campaign’s cost, including ad quality, bidding strategy, performance goal, budget type and objective. That is why two brands in the same city can pay very different amounts for an order.',
+          'So the useful question is not “what do Meta ads cost” but “what can I afford to pay for one order”. That number comes from your own margins.',
+        ],
+      },
+      {
+        h: 'What is the most I can pay for one order?',
+        short: 'Your break-even ad cost per order: what a shipped order earns on average after product, packaging, delivery and returns, before ads.',
+        p: ['Example numbers only, the same ones as our COD profit calculator. Use your own.'],
+        table: {
+          caption: 'Break-even ad cost per order (example, PKR)',
+          head: ['', 'Amount'],
+          rows: [
+            ['Delivered order, before ads (3,000 − 1,200 − 80 − 250)', '1,470'],
+            ['Returned order, before ads (packaging, delivery both ways)', '−580'],
+            ['Return rate', '20%'],
+            ['Result', '0.8 × 1,470 − 0.2 × 580 = Rs 1,060'],
+          ],
+          note: 'If you pay more than this per order placed, you lose money on average. Stay well below it to leave profit.',
+        },
+        after: ['At Rs 450 per order, this example keeps Rs 610 per shipped order. Every point of return rate you cut raises the ceiling.'],
+      },
+      {
+        h: 'How big should my daily budget be?',
+        short: 'Big enough to get about 50 results a week, because that is when Meta says an ad set usually leaves the learning phase and delivers stably.',
+        p: [
+          'Meta’s help centre says ad sets exit the learning phase after about 50 results in the week after the last significant edit, and that results are less stable with a higher cost per result while learning.',
+          'Example: if an order costs you about Rs 450 in ads and you optimise for purchases, 50 orders a week is about Rs 22,500, or roughly Rs 3,200 a day. If that is more than you can spend, optimise for an easier event, such as landing page views, which Meta notes can need less budget than purchases.',
+          'If you use a cost-per-result goal, Meta recommends a daily budget at least five times that goal.',
+        ],
+      },
+      {
+        h: 'Why did Meta spend more than my daily budget?',
+        short: 'Daily budgets are averages over a week. Meta can spend up to 75% more on a good day, but never more than 7× your daily budget across the week.',
+        list: [
+          'Per day: spend won’t exceed 175% of your daily budget.',
+          'Per week (Sunday to Saturday): spend won’t exceed 7 times your daily budget.',
+          'Tax: your daily budget does not include VAT, so if you are charged VAT the total can be higher than the budget.',
+        ],
+      },
+      {
+        h: 'How do I stop wasting ad money while learning?',
+        short: 'Don’t edit ad sets during learning, keep fewer ad sets, and keep budgets steady. Each significant edit restarts learning.',
+        p: [
+          'Meta advises waiting to edit until an ad set is out of learning, avoiding many small ad sets, and using realistic budgets without frequent changes. Judge an ad after it has had a fair week, not after one day.',
+          'Then track cost per order against your break-even number every day. Our COD profit calculator does the maths, and an Automazio store can add profit tracking so ad cost, returns and profit sit next to your orders.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'What is the minimum budget for Meta ads in Pakistan?', a: 'Meta sets the minimum in Ads Manager based on your currency, objective, bid strategy and other settings, and shows an alert if your budget is too low. It does not publish one fixed figure for Pakistan.' },
+      { q: 'How much does one sale cost on Facebook or Instagram ads?', a: 'There is no standard figure: it comes from Meta’s auction and depends on your product, ad and audience. Work out the most you can pay from your margins and return rate, then test against it.' },
+      { q: 'How long should I run an ad before judging it?', a: 'At least a week. Meta recommends a budget that runs at least seven days so it can learn, and ad sets usually leave learning after about 50 results in a week.' },
+      { q: 'Is tax included in my Meta ads budget?', a: 'No. Meta says your daily budget does not include VAT, so if VAT applies the total charged can be more than the budget.' },
+    ],
+    sources: [
+      { label: 'Meta Business Help Centre: about the learning phase', url: 'https://www.facebook.com/business/help/112167992830700' },
+      { label: 'Meta Business Help Centre: best practices for minimum budgets', url: 'https://www.facebook.com/business/help/203183363050448' },
+      { label: 'Meta Business Help Centre: about daily budgets', url: 'https://www.facebook.com/business/help/190490051321426' },
+      { label: 'Meta Business Help Centre: about value-added tax (VAT)', url: 'https://www.facebook.com/business/help/155641834501332' },
+      { label: 'Meta for Business: ads pricing overview', url: 'https://www.facebook.com/business/ads/pricing' },
+    ],
+    next: { label: 'Work out your numbers with the COD profit calculator', href: '/blog/cod-profit-calculator' },
+  },
+  {
     slug: 'cod-profit-calculator',
     title: 'COD profit calculator: real profit per order after returns',
     h1: 'How much do you really make on each COD order?',
