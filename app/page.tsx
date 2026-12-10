@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { srcSetFor } from '@/lib/smallImages';
 import Link from 'next/link';
 import React from 'react';
 import JsonLd from '@/components/JsonLd';
@@ -157,7 +158,7 @@ export default function HomePage() {
           </div>
           <div className="storeband__shots" aria-hidden="true">
             {['baytak', 'hma', 'nain', 'vortex'].map((id) => (
-              <img key={id} src={`/images/work/${id}-mobile.webp`} alt="" width={540} height={1168} loading="lazy" />
+              <img key={id} src={`/images/work/${id}-mobile.webp`} srcSet={srcSetFor(`/images/work/${id}-mobile.webp`)} sizes="100px" alt="" width={540} height={1168} loading="lazy" />
             ))}
           </div>
           <a className="btn" href="https://stores.automazio.com" target="_blank" rel="noopener noreferrer">Automazio Stores <Arrow /></a>
@@ -188,7 +189,7 @@ export default function HomePage() {
             <a key={c.id} className="concept" href={c.url} target="_blank" rel="noopener noreferrer" draggable={false}>
               <div className="frame">
                 <div className="frame__bar"><i /><i /><i /><span>Concept · {c.niche}</span></div>
-                <img src={`/images/work/${c.id}-desktop.webp`} alt={`${c.name} concept homepage`} width={1200} height={750} loading="lazy" draggable={false} />
+                <img src={`/images/work/${c.id}-desktop.webp`} srcSet={srcSetFor(`/images/work/${c.id}-desktop.webp`)} sizes="(max-width: 760px) 92vw, 520px" alt={`${c.name} concept homepage`} width={1200} height={750} loading="lazy" draggable={false} />
               </div>
               <div className="concept__cap">
                 <b>{c.name}</b>

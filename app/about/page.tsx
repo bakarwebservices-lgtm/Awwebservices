@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import React from 'react';
 import JsonLd from '@/components/JsonLd';
+import { ORG_ID } from '@/lib/siteConfig';
 import PageHead, { crumbSchema } from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
 import { liveWork, concepts } from '@/data/stores';
@@ -39,6 +40,7 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd data={crumbSchema([{ name: 'About Us', path: '/about' }])} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'AboutPage', '@id': 'https://automazio.com/about#webpage', url: 'https://automazio.com/about', name: 'About Automazio', isPartOf: { '@id': 'https://automazio.com/#website' }, about: { '@id': ORG_ID }, mainEntity: { '@id': ORG_ID } }} />
       <PageHead
         crumbs={[{ name: 'About' }]}
         label="About Automazio"

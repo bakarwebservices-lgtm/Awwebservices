@@ -41,6 +41,7 @@ export default function WorkIndexPage() {
   return (
     <>
       <JsonLd data={crumbSchema([{ name: 'Work', path: '/work' }])} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': 'https://automazio.com/work#webpage', url: 'https://automazio.com/work', name: 'Automazio work and case studies', isPartOf: { '@id': 'https://automazio.com/#website' }, mainEntity: { '@type': 'ItemList', itemListElement: tiles.filter((t) => !t.external).map((t, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://automazio.com${t.href}`, name: t.name })) } }} />
       <PageHead
         crumbs={[{ name: 'Work' }]}
         label={`${liveWork.length} live · ${SYSTEMS.length} systems · ${concepts.length} mockups`}

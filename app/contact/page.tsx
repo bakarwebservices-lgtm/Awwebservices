@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import React from 'react';
 import JsonLd from '@/components/JsonLd';
+import { ORG_ID } from '@/lib/siteConfig';
 import PageHead, { crumbSchema } from '@/components/PageHead';
 import ContactForm from '@/components/ContactForm';
 import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL } from '@/lib/siteConfig';
@@ -31,6 +32,7 @@ export default function ContactPage() {
   return (
     <>
       <JsonLd data={crumbSchema([{ name: 'Contact Us', path: '/contact' }])} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'ContactPage', '@id': 'https://automazio.com/contact#webpage', url: 'https://automazio.com/contact', name: 'Contact Automazio', isPartOf: { '@id': 'https://automazio.com/#website' }, about: { '@id': ORG_ID } }} />
       <PageHead
         crumbs={[{ name: 'Contact' }]}
         label="Start a project"

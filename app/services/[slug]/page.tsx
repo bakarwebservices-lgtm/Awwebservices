@@ -85,6 +85,8 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
   const serviceSchema = {
     '@context': 'https://schema.org',
     '@type': 'Service',
+    '@id': `https://automazio.com/services/${service.slug}#service`,
+    url: `https://automazio.com/services/${service.slug}`,
     serviceType: service.title,
     name: service.title,
     description: service.metaDescription,

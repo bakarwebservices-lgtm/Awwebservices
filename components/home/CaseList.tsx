@@ -5,6 +5,7 @@
  * per row; on touch screens each row shows its own image instead.
  */
 import React, { useEffect, useRef, useState } from 'react';
+import { srcSetFor } from '@/lib/smallImages';
 import Link from 'next/link';
 import type { ProjectItem } from '@/data/projects';
 
@@ -42,7 +43,7 @@ export default function CaseList({ items }: { items: ProjectItem[] }) {
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
               </span>
               <span className="frame case__img">
-                <img src={p.screenshots[0] || p.heroImage} alt={`${p.title.split(" - ")[0]} website screenshot`} loading="lazy" />
+                <img src={p.screenshots[0] || p.heroImage} srcSet={srcSetFor(p.screenshots[0] || p.heroImage)} sizes="(max-width: 760px) 92vw, 520px" alt={`${p.title.split(" - ")[0]} website screenshot`} loading="lazy" />
               </span>
             </Link>
           </li>

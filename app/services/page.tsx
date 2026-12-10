@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import React from 'react';
 import JsonLd from '@/components/JsonLd';
+import { ORG_ID } from '@/lib/siteConfig';
 import PageHead, { crumbSchema } from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
 import { services } from '@/data/services';
@@ -39,6 +40,7 @@ export default function ServicesPage() {
   return (
     <>
       <JsonLd data={crumbSchema([{ name: 'Services', path: '/services' }])} />
+      <JsonLd data={{ '@context': 'https://schema.org', '@type': 'CollectionPage', '@id': 'https://automazio.com/services#webpage', url: 'https://automazio.com/services', name: 'Automazio services', isPartOf: { '@id': 'https://automazio.com/#website' }, about: { '@id': ORG_ID }, mainEntity: { '@type': 'ItemList', itemListElement: services.map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: `https://automazio.com/services/${s.slug}`, name: s.title })) } }} />
       <PageHead
         crumbs={[{ name: 'Services' }]}
         label="What we do"

@@ -6,6 +6,7 @@
  * It can also be grabbed: swipe on a phone or drag with a mouse, and it glides with momentum before drifting again.
  */
 import React, { useEffect, useRef } from 'react';
+import { srcSetFor } from '@/lib/smallImages';
 import { liveWork, concepts } from '@/data/stores';
 
 export default function Reel() {
@@ -109,7 +110,7 @@ export default function Reel() {
             tabIndex={i >= items.length ? -1 : 0}
           >
             <div className="phone">
-              <img draggable={false} src={`/images/work/${s.id}-mobile.webp`} alt={i < items.length ? `${s.name} on a phone` : ''} width={540} height={1168} loading={i < 5 ? 'eager' : 'lazy'} />
+              <img draggable={false} src={`/images/work/${s.id}-mobile.webp`} srcSet={srcSetFor(`/images/work/${s.id}-mobile.webp`)} sizes="(max-width: 760px) 140px, 180px" alt={i < items.length ? `${s.name} on a phone` : ''} width={540} height={1168} loading={i < 5 ? 'eager' : 'lazy'} />
             </div>
             <div className="reel__cap">
               <b>{s.name}</b>
