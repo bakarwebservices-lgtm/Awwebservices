@@ -30,6 +30,88 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'shopify-payments-pakistan',
+    title: 'Shopify Payments in Pakistan: not available. What to use (2027)',
+    h1: 'Can you use Shopify Payments in Pakistan?',
+    paint: 'Shopify Payments',
+    metaDescription:
+      'Shopify Payments is not available in Pakistan. What Pakistani Shopify stores use instead (COD, bank transfer or a gateway app) and the extra fee involved.',
+    answer:
+      'No. Shopify Payments is not available to stores based in Pakistan: Shopify’s Help Center lists 41 supported countries and Pakistan is not one of them. Pakistani Shopify stores take cash on delivery, bank transfer, or online payments through a third-party gateway app such as PayFast or Safepay. Shopify adds a transaction fee on gateway payments, but not on cash on delivery or bank transfers.',
+    topic: 'E-commerce payments',
+    date: '2026-12-10',
+    updated: '2026-12-10',
+    readMins: 5,
+    inShort: [
+      'Shopify Payments works in 41 countries (Shopify Help Center, December 2026). Pakistan is not on the list.',
+      'Pakistani stores use cash on delivery, bank transfer, or a third-party payment gateway app.',
+      'PayFast and Safepay both have apps on the Shopify App Store. Both are free to install and charge per transaction.',
+      'Shopify charges a third-party transaction fee on gateway payments. Cash on delivery and bank transfers are not charged it.',
+    ],
+    sections: [
+      {
+        h: 'Why can’t Pakistani stores use Shopify Payments?',
+        short: 'Shopify Payments only works for businesses in the countries Shopify supports, and Pakistan is not one of them. Shopify’s own advice is to use a third-party provider.',
+        p: [
+          'Shopify Payments is Shopify’s built-in way to take card payments. It is only offered to businesses based in the countries on Shopify’s supported list. In December 2026 that list has 41 countries, including the United States, the United Kingdom, the United Arab Emirates, Singapore and most of the European Union. Pakistan is not on it.',
+          'Shopify’s Help Center is direct about what to do instead: if your country is not listed, you need to use a third-party payment provider. Your Shopify store still works normally; only the payment part changes.',
+        ],
+      },
+      {
+        h: 'What do Pakistani Shopify stores use instead?',
+        short: 'Three options: cash on delivery, direct bank transfer, and a payment gateway app for cards and bank accounts. Most stores start with cash on delivery.',
+        table: {
+          caption: 'Payment options for a Shopify store based in Pakistan',
+          head: ['Method', 'How the customer pays', 'Shopify third-party fee?'],
+          rows: [
+            ['Cash on delivery', 'Pays the courier when the parcel arrives', 'No (manual method)'],
+            ['Bank transfer', 'Sends money to your account; you check it by hand before shipping', 'No (manual method)'],
+            ['Gateway app (for example PayFast or Safepay)', 'Pays by card or bank account at checkout', 'Yes, on top of the gateway’s own fee'],
+          ],
+          note: 'Fee status from Shopify’s Help Center: manual payment methods such as cash on delivery and bank transfer are not charged third-party transaction fees.',
+        },
+      },
+      {
+        h: 'Which payment gateway apps work with Shopify in Pakistan?',
+        short: 'PayFast and Safepay both list apps on the Shopify App Store. Both are free to install and charge a fee per transaction; their rates are not on the listings.',
+        p: [
+          'PayFast’s app describes PayFast as a regulated payment service provider and offers payment by card, bank account and wallet. Safepay’s app is published by Safepay, based in Karachi, and shows payment by card and by bank account.',
+          'Neither listing names JazzCash or Easypaisa directly, and neither shows its rates. If mobile wallets matter to your customers, ask the provider which wallets it supports and what it charges before you install it.',
+        ],
+      },
+      {
+        h: 'What extra fee does Shopify charge when you use a gateway?',
+        short: 'Shopify adds a third-party transaction fee to every payment taken through a gateway app, on top of the gateway’s own charge. The rate depends on your Shopify plan.',
+        p: [
+          'Shopify’s Help Center says third-party transaction fees apply to all transactions processed through third-party gateways, and that the rate varies by plan. Shopify points to its pricing page for the rate in your country, so check it there for your plan.',
+          'Manual methods are the exception: cash on delivery and bank transfers are not charged this fee. You still pay the monthly plan and any apps; see our breakdown of what Shopify costs a Pakistani store each month.',
+        ],
+      },
+      {
+        h: 'Should a Pakistani COD brand add online payments at all?',
+        short: 'Start with cash on delivery and confirm every order before it ships. Add online payments when enough customers ask to pay in advance.',
+        p: [
+          'Most Pakistani shoppers still expect cash on delivery, so it is the method to get right first. Confirming each COD order on WhatsApp before booking the courier cuts fake and impulse orders far more than adding a card option does.',
+          'In our own builds, every Automazio store takes cash on delivery from day one, and JazzCash, Easypaisa and card payments are added on request. On a store you own there is no platform taking its own transaction fee on top of the gateway’s charge.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Is Shopify Payments available in Pakistan?', a: 'No. Shopify Payments is only available to businesses in the countries on Shopify’s supported list, and Pakistan is not one of them. Pakistani stores use cash on delivery, bank transfer or a third-party payment gateway.' },
+      { q: 'Can I add JazzCash or Easypaisa to my Shopify store?', a: 'Not through Shopify Payments. You need a third-party gateway app that supports mobile wallets. The PayFast and Safepay listings we checked do not name JazzCash or Easypaisa, so confirm wallet support with the provider first.' },
+      { q: 'Does Shopify charge a fee on cash on delivery orders?', a: 'No. Shopify’s Help Center says manual payment methods, including cash on delivery and bank transfers, are not charged third-party transaction fees. Your monthly plan and app fees still apply.' },
+      { q: 'Do I pay two fees when I use a gateway app on Shopify?', a: 'Yes. The gateway charges its own fee per transaction, and Shopify adds a third-party transaction fee whose rate depends on your plan.' },
+    ],
+    sources: [
+      { label: 'Shopify Help Center: supported countries for Shopify Payments', url: 'https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries' },
+      { label: 'Shopify Help Center: pricing plans and billing overview', url: 'https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/pricing-overview' },
+      { label: 'Shopify Help Center: third-party payment providers', url: 'https://help.shopify.com/en/manual/payments/third-party-providers' },
+      { label: 'Shopify App Store: PayFast Gateway App', url: 'https://apps.shopify.com/payfast-gateway-app' },
+      { label: 'Shopify App Store: Safepay Checkout', url: 'https://apps.shopify.com/safepay-checkout' },
+    ],
+    next: { label: 'What Shopify really costs each month, in PKR', href: '/blog/shopify-cost-per-month-pakistan' },
+  },
+  {
     slug: 'shopify-cost-per-month-pakistan',
     title: 'Shopify cost per month in Pakistan (2027): plans and apps in PKR',
     h1: 'How much does Shopify really cost a Pakistani store each month?',
