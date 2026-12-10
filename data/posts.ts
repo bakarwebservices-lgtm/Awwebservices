@@ -6,7 +6,7 @@
  */
 
 export interface PostTable { caption: string; head: string[]; rows: string[][]; note?: string }
-export interface PostSection { h: string; p?: string[]; list?: string[]; table?: PostTable; after?: string[] }
+export interface PostSection { h: string; /** Two-line direct answer shown right under the heading (AI/snippet friendly). */ short?: string; p?: string[]; list?: string[]; table?: PostTable; after?: string[] }
 
 export interface Post {
   slug: string;
@@ -18,6 +18,8 @@ export interface Post {
   answer: string;
   topic: string;
   date: string;
+  /** Last substantive edit (ISO date); used for dateModified. */
+  updated?: string;
   readMins: number;
   inShort: string[];
   sections: PostSection[];
@@ -29,15 +31,16 @@ export interface Post {
 export const posts: Post[] = [
   {
     slug: 'shopify-cost-per-month-pakistan',
-    title: 'How much does Shopify cost per month in Pakistan? (2026, in PKR)',
-    h1: 'What Shopify really costs a Pakistani store each month.',
-    paint: 'really costs',
+    title: 'Shopify cost per month in Pakistan (2027): plans and apps in PKR',
+    h1: 'How much does Shopify really cost a Pakistani store each month?',
+    paint: 'really cost',
     metaDescription:
       'Shopify Basic costs $25 a month (about Rs 7,000) when viewed from Pakistan, or $19 a month paid yearly. With a COD confirmation app and one or two others, a typical Pakistani store pays around Rs 10,000–13,000 a month.',
     answer:
-      'Shopify’s Basic plan costs $25 a month billed monthly, or $19 a month billed yearly, on the prices Shopify shows in Pakistan; that is about Rs 7,000 or Rs 5,300 a month. A cash-on-delivery store usually adds paid apps on top, so a typical Pakistani store ends up paying around Rs 10,000–13,000 a month.',
+      'Shopify’s Basic plan costs $25 a month billed monthly, or $19 a month billed yearly, on the prices Shopify shows in Pakistan; that is about Rs 7,000 or Rs 5,300 a month. A cash-on-delivery store usually adds paid apps for order confirmation and courier booking, so a typical Pakistani store ends up paying around Rs 10,000–13,000 a month, every month it sells.',
     topic: 'E-commerce costs',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 5,
     inShort: [
       'Basic plan: $25/month, or $19/month paid yearly (Shopify’s prices shown in Pakistan, December 2026).',
@@ -48,6 +51,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'What are Shopify’s plan prices in Pakistan?',
+        short: 'Basic is $25 a month, Grow $65 and Advanced $399, billed in US dollars. Paying yearly brings them down to $19, $49 and $299 a month.',
         p: [
           'Shopify shows regional prices. Opened from Pakistan in December 2026, its pricing page lists these plans, billed in US dollars:',
         ],
@@ -67,6 +71,7 @@ export const posts: Post[] = [
       },
       {
         h: 'Which apps does a cash-on-delivery store usually add?',
+        short: 'Usually a WhatsApp order-confirmation app, often a courier booking app, and sometimes reviews or upsells. Confirmation apps commonly cost about $9–40 a month.',
         p: [
           'The plan is only the shop. Most Pakistani brands sell cash on delivery, and the parts that make COD work here usually come from paid apps:',
         ],
@@ -78,6 +83,7 @@ export const posts: Post[] = [
       },
       {
         h: 'So what does a typical Pakistani Shopify store pay?',
+        short: 'About Rs 12,600 a month for a typical COD store on Basic with two small paid apps, or around Rs 5,300 if you pay yearly and stay on free app tiers.',
         p: ['Three realistic set-ups, using the prices above:'],
         table: {
           caption: 'Example monthly cost, at about Rs 280 per US dollar',
@@ -95,6 +101,7 @@ export const posts: Post[] = [
       },
       {
         h: 'When is Shopify still worth it?',
+        short: 'When you want to launch on your own in a day, sell mainly abroad through Shopify Payments, or depend on a specific Shopify app.',
         p: [
           'Shopify is a good choice if you want to set everything up yourself in a day, if you sell mainly outside Pakistan through Shopify Payments, or if your business depends on a specific Shopify app. The monthly bill buys convenience and a large app store.',
           'If you sell mostly cash on delivery inside Pakistan, the main alternative is a store you own: built once, on your own hosting, with order confirmation and courier booking inside it, so the monthly platform and app fees disappear.',
@@ -117,15 +124,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'real-profit-per-order-cod',
-    title: 'How to calculate real profit per order for a COD business in Pakistan',
-    h1: 'How to work out the profit you actually make on a COD order.',
-    paint: 'actually make',
+    title: 'Real profit per COD order: how to calculate it (Pakistan)',
+    h1: 'How do you work out the real profit on a COD order?',
+    paint: 'real profit',
     metaDescription:
       'Real profit per COD order = selling price minus product cost, packaging, delivery and ad cost, then adjusted for the orders that come back. A worked example in PKR, and how to track it every day.',
     answer:
-      'Real profit per cash-on-delivery order is the selling price minus product cost, packaging, delivery and the ad spend it took to get the order, adjusted for the share of parcels that come back. Returns are what most sellers leave out, and they can cut the profit on every order by a third or more.',
+      'Real profit per cash-on-delivery order is the selling price minus product cost, packaging, delivery and the ad spend it took to get the order, adjusted for the share of parcels that come back. Returns are what most sellers leave out: in our worked example, a 20% return rate cuts the profit per shipped order from Rs 1,020 to Rs 610.',
     topic: 'COD operations',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 6,
     inShort: [
       'Sales and margin are not profit: delivery, ads and returns come out first.',
@@ -136,6 +144,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'Why isn’t my sales figure my profit?',
+        short: 'Because a COD order only becomes money when the courier pays you, and by then you have already paid for the product, packaging, delivery and the ad that brought it.',
         p: [
           'With cash on delivery, an order is only money once the rider collects it and the courier pays you. Until then it has already cost you: the product leaves your stock, you pay for packaging and delivery, and you paid Meta or TikTok to get the order in the first place.',
           'When a parcel comes back, you get the product back but none of those costs. That is why a store can show strong sales on its dashboard and still have less money in the bank each month.',
@@ -143,6 +152,7 @@ export const posts: Post[] = [
       },
       {
         h: 'What goes into the calculation?',
+        short: 'Six things: selling price, product cost, packaging, delivery with any COD fee, ad cost per order, and your return rate with what each return costs you.',
         list: [
           'Selling price: what the customer pays, including any delivery charge you collect from them.',
           'Product cost: what one unit costs you to buy or make.',
@@ -153,7 +163,8 @@ export const posts: Post[] = [
         ],
       },
       {
-        h: 'A worked example',
+        h: 'What does a worked example look like?',
+        short: 'In this example a delivered order makes Rs 1,020 and a returned one loses Rs 1,030, so at a 20% return rate each shipped order earns about Rs 610.',
         p: ['Example numbers only, to show the method. Use your own.'],
         table: {
           caption: 'One product, per order, in PKR (example numbers)',
@@ -176,6 +187,7 @@ export const posts: Post[] = [
       },
       {
         h: 'How do I track this every day?',
+        short: 'Keep one row per order with its status and costs, and update it every day, so a losing product or ad is caught before the money is gone.',
         p: [
           'A spreadsheet works if you update it daily: one row per order with its status (delivered, returned, in transit), product cost, delivery charge and the day’s ad cost per order. Add up delivered results and subtract returned costs.',
           'The easier way is to have the store do it. In an Automazio store, product cost, delivery charges and returns come off every order, and the reports show net sales and profit after returns in the same admin as your orders.',
@@ -192,15 +204,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'reduce-cod-returns-pakistan',
-    title: 'How to reduce COD returns in Pakistan: 8 things that work',
-    h1: 'Eight ways to cut cash-on-delivery returns in Pakistan.',
+    title: 'How to reduce COD returns in Pakistan: 8 fixes that work',
+    h1: 'How can you cut cash-on-delivery returns in Pakistan?',
     paint: 'cut',
     metaDescription:
       'The biggest lever against COD returns is confirming every order before it ships. Then: clean addresses and phone numbers, honest product pages, fast dispatch, and knowing which cities, products and customers return most.',
     answer:
-      'The most effective way to reduce cash-on-delivery returns is to confirm every order with the customer before you book the courier, so fake, mistaken and impulse orders never leave your warehouse. After that, returns fall when addresses are complete, product pages are honest, parcels go out fast and you track which cities, products and customers return most.',
+      'The most effective way to reduce cash-on-delivery returns is to confirm every order with the customer on WhatsApp or by phone before you book the courier, so fake, mistaken and impulse orders never leave your warehouse. After that, returns fall when addresses are complete, product pages are honest, parcels go out fast and you track which cities, products and customers return most.',
     topic: 'COD operations',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 5,
     inShort: [
       'Confirm every COD order before shipping. It is the single biggest lever.',
@@ -212,6 +225,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'Why do COD orders come back?',
+        short: 'Because placing a COD order costs the customer nothing. Some orders are fake or impulsive; others fail on a thin address, a phone that is off or a product that disappoints.',
         p: [
           'Placing a COD order costs the customer nothing, so some orders are never meant seriously: someone testing, ordering twice by mistake, or ordering on impulse and changing their mind by the time the rider calls. Others come back because the address was incomplete, the phone was off, or the product did not match what they expected.',
           'Each of these has a different fix, and most of them can be dealt with before the parcel leaves.',
@@ -219,6 +233,7 @@ export const posts: Post[] = [
       },
       {
         h: 'What actually reduces returns?',
+        short: 'Confirming every order before booking the courier does the most. Complete addresses, honest product pages, fast dispatch, delivery updates and tracking returns by city and product do the rest.',
         list: [
           'Confirm every order before booking the courier. A WhatsApp message or call asking the customer to confirm or cancel filters out most fake and impulse orders. Only ship confirmed ones.',
           'Check the address and phone at confirmation. Ask for a landmark or nearest known place if the address is thin, and make sure the number is the one the customer will answer.',
@@ -232,12 +247,14 @@ export const posts: Post[] = [
       },
       {
         h: 'Which of these should I start with?',
+        short: 'Order confirmation, because it works on every order and costs far less than one returned parcel. Then dispatch speed and the product page.',
         p: [
           'Order confirmation, because it acts on every order and costs almost nothing compared with a returned parcel. Then dispatch speed and the product page. Tracking by city and customer comes next, once you have a few weeks of data.',
         ],
       },
       {
         h: 'Can the store do this for me?',
+        short: 'Yes. An Automazio store sends every COD order a WhatsApp confirmation, shows the answer next to the order, and lets you book the courier only for confirmed ones.',
         p: [
           'Yes. In an Automazio store, every COD order gets an automatic WhatsApp message asking the customer to confirm or cancel, the answer shows next to the order, and you only book couriers for confirmed orders. Courier booking and tracking happen in the same admin, so the status of every parcel is in one place.',
         ],
@@ -253,7 +270,7 @@ export const posts: Post[] = [
   },
   {
     slug: 'do-i-need-a-website-if-i-sell-on-instagram',
-    title: 'Do I need a website if I already sell on Instagram?',
+    title: 'Do I need a website if I sell on Instagram? When it pays off',
     h1: 'Do you need a website if you already sell on Instagram?',
     paint: 'need a website',
     metaDescription:
@@ -262,6 +279,7 @@ export const posts: Post[] = [
       'Not on day one: if you are still testing products and get a handful of orders a week, Instagram DMs are enough. A website becomes worth it once DMs cannot keep up, you are running ads, you want customers to find you on Google, or you need to know your real profit, because a store takes orders, confirms them and keeps the numbers while you sleep.',
     topic: 'Getting started',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 4,
     inShort: [
       'Starting out with a few orders a week: Instagram alone is fine.',
@@ -272,12 +290,14 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'When is Instagram alone enough?',
+        short: 'While you are still testing what sells and get a few orders a week that you can answer quickly. At that stage a website mostly adds cost.',
         p: [
           'When you are testing what sells, Instagram is the cheapest shop there is. You post, people message, you take the order by hand. If you get a few orders a week and can answer every message quickly, a website would mostly add cost.',
         ],
       },
       {
         h: 'What are the signs you have outgrown DMs?',
+        short: 'Messages go unanswered, orders get lost, you pay for ads that land in DMs, or you cannot say what you made last month.',
         list: [
           'Messages pile up and some customers buy elsewhere before you reply.',
           'You spend hours answering “price?” and “available in medium?” for things already in the post.',
@@ -289,6 +309,7 @@ export const posts: Post[] = [
       },
       {
         h: 'What does a website change?',
+        short: 'It takes complete orders around the clock, confirms COD orders on WhatsApp, books couriers, shows profit after returns, appears on Google, and stays yours if Instagram is restricted.',
         p: [
           'A store takes orders at 3 am with the right size, address and phone number, without anyone typing them up. It can confirm every cash-on-delivery order on WhatsApp, book the courier and show you profit after returns. It shows up when people search Google for what you sell. And it is yours: if your Instagram account is restricted or hacked, your shop and your customer list are still there.',
           'Instagram stays your best place to be seen. The website is where those people buy.',
@@ -296,6 +317,7 @@ export const posts: Post[] = [
       },
       {
         h: 'How much does it cost to get one?',
+        short: 'Renting on Shopify typically runs about Rs 10,000–13,000 a month for a Pakistani COD brand. A store you own is a one-time price with no monthly platform fee.',
         p: [
           'You can rent a store on a platform such as Shopify for a monthly fee plus apps, or have one built that you own outright for a one-time price. For Pakistani COD brands, the monthly route typically costs around Rs 10,000–13,000 a month; an owned store has no monthly platform fee. The right choice depends on how long you plan to sell and how much you want to manage yourself.',
         ],
@@ -310,7 +332,7 @@ export const posts: Post[] = [
   },
   {
     slug: 'shopify-vs-woocommerce-vs-custom-store-pakistan',
-    title: 'Shopify vs WooCommerce vs a custom store for a Pakistani brand (2026)',
+    title: 'Shopify vs WooCommerce vs custom store in Pakistan (2027)',
     h1: 'Shopify, WooCommerce or your own store: which fits a Pakistani brand?',
     paint: 'your own store',
     metaDescription:
@@ -319,6 +341,7 @@ export const posts: Post[] = [
       'Shopify is the fastest way to start, but you pay a monthly plan in US dollars plus apps for as long as you sell. WooCommerce is free software, but you pay for hosting and extensions and you are responsible for updates and security. A custom store costs the most upfront but has no platform fee and is built around cash on delivery.',
     topic: 'Choosing a platform',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 6,
     inShort: [
       'Shopify: quickest to launch, monthly fee in dollars, COD features come from paid apps.',
@@ -329,6 +352,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'What is the real difference between the three?',
+        short: 'Who owns the platform, who maintains it, and how you pay: Shopify is rented monthly, WooCommerce is free software you maintain, and a custom store is bought once.',
         p: [
           'All three can sell products online. The difference is who owns the platform, who maintains it, and how you pay for it.',
         ],
@@ -347,25 +371,29 @@ export const posts: Post[] = [
       },
       {
         h: 'When is Shopify the right choice?',
+        short: 'When you want to launch this week without a developer, are still testing whether a product sells, or sell mostly abroad.',
         p: [
           'Choose Shopify if you want to launch this week without a developer, you are still testing whether a product sells, or you sell mostly abroad. The monthly bill buys speed and a big app store. For a Pakistani COD brand, budget for the plan and the confirmation and courier apps together; we break that down in our post on what Shopify costs each month in PKR.',
         ],
       },
       {
         h: 'When is WooCommerce the right choice?',
+        short: 'When you already run WordPress and someone will keep WordPress, the theme and every plugin updated.',
         p: [
           'WooCommerce suits you if you already run a WordPress site, or have someone who can keep WordPress, the theme and every plugin updated. The plugin itself is free. The costs are hosting that can handle traffic on sale days, any paid extensions, and the time spent on updates and fixing conflicts between plugins. A WooCommerce store that nobody updates is a common target for hacks.',
         ],
       },
       {
         h: 'When is a custom store the right choice?',
+        short: 'When the business already works and you plan to sell for years: you pay once for the build, then only for hosting and the domain.',
         p: [
           'A custom store makes sense once you know the business works and plan to keep selling for years. You pay once for the build, then only for hosting and the domain. It can be shaped around how Pakistan buys: WhatsApp order confirmation, courier booking and profit after returns are part of the store, not separate subscriptions.',
           'The trade-off is the upfront price and relying on a developer for bigger changes. Ask any builder who owns the code, what happens if they disappear, and what a change costs after launch.',
         ],
       },
       {
-        h: 'A simple way to decide',
+        h: 'How do you decide quickly?',
+        short: 'Testing an idea: Shopify. Already on WordPress with technical help: WooCommerce. Selling steadily on COD and tired of monthly app bills: your own store.',
         list: [
           'Testing an idea for the first few months: Shopify, or even Instagram and WhatsApp alone.',
           'Already on WordPress with someone technical in the team: WooCommerce.',
@@ -388,15 +416,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'move-from-shopify-without-losing-seo',
-    title: 'How to move from Shopify to your own store without losing Google rankings',
-    h1: 'Leaving Shopify without losing your Google rankings.',
+    title: 'Move from Shopify without losing Google rankings (2027 guide)',
+    h1: 'How do you leave Shopify without losing your Google rankings?',
     paint: 'without losing',
     metaDescription:
       'Map every old Shopify URL to its new page, set up permanent (301) redirects, keep your domain, and resubmit your sitemap in Search Console. Done in that order, a move from Shopify keeps your rankings.',
     answer:
-      'To move from Shopify without losing rankings, keep the same domain, map every old Shopify URL to its new page, and send each one there with a permanent (301) redirect. Then submit the new sitemap in Google Search Console and keep the redirects in place for at least 180 days, longer if they still get traffic.',
+      'To move from Shopify without losing rankings, keep the same domain, map every old Shopify URL, such as /products/ and /collections/ pages, to its new page, and send each one there with a permanent (301) redirect. Then submit the new sitemap in Google Search Console and keep the redirects for at least 180 days, as Google advises, and longer if they still get traffic.',
     topic: 'Store migration',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 6,
     inShort: [
       'Keep your domain. Moving the store is easier than moving the store and the domain at once.',
@@ -407,13 +436,15 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'Why do stores lose rankings when they leave Shopify?',
+        short: 'Because Shopify’s fixed URLs, like /products/name, change on a new store. If the old links break, Google sees missing pages and the rankings built on them fade.',
         p: [
           'Shopify uses fixed URL patterns: products live at /products/name, collections at /collections/name, pages at /pages/name and blog posts at /blogs/news/name. A new store usually uses different paths. If those old links stop working, Google sees broken pages, the links other sites gave you point nowhere, and the rankings built on those URLs fade.',
           'The fix is not complicated, but it has to be done before the switch, not after.',
         ],
       },
       {
-        h: 'The move, step by step',
+        h: 'How do you move, step by step?',
+        short: 'Export your data, list every old URL, map each to its new page, add one-hop 301 redirects, switch the domain, then submit the new sitemap to Google.',
         list: [
           'Export your data. In the Shopify admin, go to Products and click Export to get a CSV. Images are not inside the CSV, so download or re-link them separately. Export customers and orders too if you need the history.',
           'Make a URL list. Take every URL from your Shopify sitemap (yourdomain.com/sitemap.xml) and from Search Console’s Pages report. Put them in a sheet.',
@@ -426,12 +457,14 @@ export const posts: Post[] = [
       },
       {
         h: 'How long should the redirects stay?',
+        short: 'At least 180 days, as Google advises, and in practice for as long as you own the domain. They cost nothing to keep.',
         p: [
           'Google’s guidance for site moves is to keep redirects for at least 180 days, and longer if Google Search still sends visitors to the old URLs. In practice, keep them for as long as you own the domain. They cost nothing to leave in place.',
         ],
       },
       {
-        h: 'What to check in the first month',
+        h: 'What should you check in the first month?',
+        short: 'Watch Search Console for new 404 pages and a steady fall in clicks, and update product links in your ads and Instagram bio.',
         list: [
           'Search Console, Pages report: watch for a jump in “Not found (404)” pages and add redirects for any you missed.',
           'Search Console, Performance: clicks may wobble for a few weeks while Google recrawls. A steady fall after a month means something is wrong.',
@@ -454,15 +487,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'meta-pixel-conversions-api-setup',
-    title: 'Meta Pixel and Conversions API: what a proper ads set-up includes',
-    h1: 'What a proper Meta ads set-up actually includes.',
-    paint: 'actually includes',
+    title: 'Meta Pixel and Conversions API set-up for Pakistani stores (2027)',
+    h1: 'What should a proper Meta Pixel and Conversions API set-up include?',
+    paint: 'proper',
     metaDescription:
       'A proper Meta ads set-up sends each order or lead from both the browser Pixel and your server (Conversions API), with a shared event ID so Meta counts it once. Here is what that includes and why it matters for COD brands.',
     answer:
-      'A proper Meta ads set-up sends every lead or order to Meta twice: once from the visitor’s browser through the Meta Pixel and once from your server through the Conversions API, with the same event ID so Meta counts it only once. That gives Meta more complete data to find buyers, even when browsers block tracking.',
+      'A proper Meta ads set-up sends every lead or order to Meta twice: once from the visitor’s browser through the Meta Pixel and once from your server through the Conversions API, with the same event ID so Meta counts it only once. That gives Meta more complete data to find buyers, even when browsers block tracking. For COD stores, report Purchase only after the order is confirmed.',
     topic: 'Meta ads',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 6,
     inShort: [
       'Pixel: code in the browser that reports what visitors do on your site.',
@@ -473,6 +507,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'What are the Pixel and the Conversions API?',
+        short: 'The Pixel reports actions from the visitor’s browser. The Conversions API reports the same actions from your server, where ad blockers and privacy settings cannot stop them.',
         p: [
           'The Meta Pixel is a small piece of code on your website. When someone views a product, adds to cart or places an order, it tells Meta from the visitor’s browser. Ad blockers, privacy settings and slow connections stop some of these signals from arriving.',
           'The Conversions API sends the same events from your server straight to Meta. Meta describes it as a way to send web, app and offline events through one connection. Because it does not depend on the browser, it fills the gaps the Pixel leaves.',
@@ -480,12 +515,14 @@ export const posts: Post[] = [
       },
       {
         h: 'Why use both, and how is double counting avoided?',
+        short: 'Meta recommends both because each catches events the other misses. Sending the same event ID from both lets Meta keep only one copy of each order.',
         p: [
           'Meta recommends sending events from both. To stop one order being counted twice, both sides send the same event name and the same ID: the Pixel’s eventID must match the server’s event_id. Meta suggests using something unique like the order number. If they match, Meta keeps one copy.',
         ],
       },
       {
         h: 'Which events should a Pakistani store send?',
+        short: 'ViewContent, AddToCart, InitiateCheckout and Purchase for a store, plus Lead if you collect enquiries through a form.',
         table: {
           caption: 'Standard Meta events a typical online store sends',
           head: ['Event', 'When it fires', 'Why it matters'],
@@ -501,13 +538,15 @@ export const posts: Post[] = [
       },
       {
         h: 'The COD question: when is it really a purchase?',
+        short: 'Only once the order is confirmed. Reporting every placed COD order as a Purchase teaches Meta to find people who order, not people who pay.',
         p: [
           'With cash on delivery, a placed order is not money in hand. Some orders are fake, some are refused at the door. If every placed order is reported as a Purchase, Meta learns to find people who place orders, including the ones who never pay.',
           'One option is to report Purchase only when the customer confirms the order. For that to work, the browser Pixel must not send Purchase at checkout; it sends an earlier event such as InitiateCheckout instead, and your server sends Purchase through the Conversions API once the order is confirmed. Deduplication only removes copies of the same event, so if the Pixel still fires Purchase at checkout, every placed order still counts. Whichever you choose, keep it consistent so results can be compared week to week.',
         ],
       },
       {
-        h: 'What a complete set-up includes',
+        h: 'What does a complete set-up include?',
+        short: 'The Pixel and Conversions API sending the same events with matching IDs, a verified domain, hashed customer details, and a check in Events Manager that it all arrives.',
         list: [
           'Pixel installed on every page, with the standard events above.',
           'Conversions API sending the same events from the server, with matching event IDs.',
@@ -532,15 +571,16 @@ export const posts: Post[] = [
   },
   {
     slug: 'get-business-on-google-maps-pakistan',
-    title: 'How to get your business on Google Maps in Pakistan (Business Profile guide)',
-    h1: 'How to get your business on Google Maps in Pakistan.',
+    title: 'How to get your business on Google Maps in Pakistan (2027)',
+    h1: 'How do you get your business on Google Maps in Pakistan?',
     paint: 'on Google Maps',
     metaDescription:
       'Create a free Google Business Profile, choose the right category, set a storefront or a service area, verify it, then add photos, services and reviews. A step-by-step guide for Pakistani businesses.',
     answer:
-      'To get your business on Google Maps, create a free Google Business Profile at business.google.com, choose your main category, add your address or service area, and verify that you own the business. Once verified, add photos, services and opening hours, and ask customers for reviews.',
+      'To get your business on Google Maps, create a free Google Business Profile at business.google.com, choose your main category, add your address or service area, and verify that you own the business by the method Google offers, such as a video, a phone code or a postcard. Once verified, add photos, services and opening hours, and ask customers for reviews.',
     topic: 'Local search',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 5,
     inShort: [
       'A Google Business Profile is free and puts you on Maps and in local search.',
@@ -550,7 +590,8 @@ export const posts: Post[] = [
     ],
     sections: [
       {
-        h: 'Step by step',
+        h: 'What are the steps to get on Google Maps?',
+        short: 'Sign in at business.google.com, find or add your business, pick a main category, set your address or service area, add phone and website, then verify.',
         list: [
           'Go to business.google.com and sign in with the Google account you want to manage the business from. Use a business account you will keep, not a staff member’s personal one.',
           'Search for your business name. If it already exists, claim it; if not, add it.',
@@ -562,13 +603,15 @@ export const posts: Post[] = [
       },
       {
         h: 'Shop or service area: which should you choose?',
+        short: 'If customers don’t come to your address, choose a service area and hide the address. You can list up to 20 areas within about two hours’ drive.',
         p: [
           'Google calls a business that visits or delivers to customers, but doesn’t serve them at its address, a service-area business. If that is you, hide your address so the profile shows only your service area. You can list up to 20 areas by city or postcode, and Google asks that they stay within roughly two hours’ drive of your base.',
           'If customers come to you, keep the address visible. A business that does both can show its address and a service area. Google’s guidelines say a business without permanent signage at the address should not list itself as a storefront.',
         ],
       },
       {
-        h: 'What to add once it is verified',
+        h: 'What should you add once it is verified?',
+        short: 'Opening hours, real photos, your services or products, a plain description of what you do and where, and reviews you reply to.',
         list: [
           'Opening hours, including Fridays and holidays if they differ.',
           'Real photos: the shop, products, the team, finished work. Not stock images.',
@@ -578,7 +621,8 @@ export const posts: Post[] = [
         ],
       },
       {
-        h: 'What gets profiles suspended',
+        h: 'What gets a profile suspended?',
+        short: 'Business names stuffed with keywords or cities, virtual offices or addresses you don’t use, and more than one profile for the same business at one location.',
         p: [
           'Google’s guidelines are strict. Keep the business name exactly as it appears on your signage and documents, with no keywords or city names added. Don’t list a virtual office or an address you don’t use. Don’t create more than one profile for the same business at the same location.',
         ],
@@ -599,7 +643,7 @@ export const posts: Post[] = [
   },
   {
     slug: 'pk-vs-com-domain-pakistan',
-    title: '.pk or .com: which domain should a Pakistani business choose? (2026)',
+    title: '.pk or .com for a Pakistani business? Costs compared (2027)',
     h1: '.pk or .com: which domain should your business use?',
     paint: '.pk or .com',
     metaDescription:
@@ -608,6 +652,7 @@ export const posts: Post[] = [
       'Choose .pk (or .com.pk) if you mainly sell inside Pakistan: it costs Rs 2,100 a year from PKNIC, billed two years at a time, and Google treats a country domain as a strong sign that you target Pakistan. Choose .com if you sell abroad or plan to, and register both if you can so no one else takes the other.',
     topic: 'Domains',
     date: '2026-12-05',
+    updated: '2026-12-10',
     readMins: 4,
     inShort: [
       '.pk domains: Rs 2,100 a year from PKNIC (since 1 August 2026), billed for two years.',
@@ -618,6 +663,7 @@ export const posts: Post[] = [
     sections: [
       {
         h: 'How much does each cost?',
+        short: '.pk and .com.pk cost Rs 2,100 a year from PKNIC, charged two years at a time. A .com varies by registrar, so compare the renewal price, not the first year.',
         table: {
           caption: 'Domain costs for a Pakistani business, December 2026',
           head: ['Domain', 'Price', 'Notes'],
@@ -631,6 +677,7 @@ export const posts: Post[] = [
       },
       {
         h: 'Does a .pk domain help with Google?',
+        short: 'Yes, for Pakistan. Google treats a country domain like .pk as a strong sign that a site is meant for users there; a .com is treated as global.',
         p: [
           'Google’s guidance for sites targeting specific countries says a country-code domain like .pk is a strong signal that the site is meant for users in that country. For a brand that only delivers inside Pakistan, that is useful. A .com is treated as global, so Google relies on other signals, like your content, language and links, to decide where to show it.',
           'The domain is one signal among many. A good .com site that clearly serves Pakistan can rank well here too.',
@@ -638,6 +685,7 @@ export const posts: Post[] = [
       },
       {
         h: 'Which should you pick?',
+        short: '.pk or .com.pk if you sell only inside Pakistan, .com if you sell abroad or plan to, and both if the budget allows.',
         list: [
           'Selling only inside Pakistan, with cash on delivery: .pk or .com.pk.',
           'Selling abroad now or soon, or building a brand beyond Pakistan: .com.',
@@ -645,7 +693,8 @@ export const posts: Post[] = [
         ],
       },
       {
-        h: 'Things to watch for',
+        h: 'What should you watch out for?',
+        short: 'Register the domain in your own name, keep the login, and turn on auto-renew. An expired domain takes your website and email down with it.',
         list: [
           'Register the domain in your own name and keep the login. Many businesses lose their domain because a developer or reseller registered it in theirs.',
           'Turn on auto-renew, or set a reminder. When a domain expires, your website and email stop working.',

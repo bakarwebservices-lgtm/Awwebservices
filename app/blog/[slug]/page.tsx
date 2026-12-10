@@ -64,7 +64,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     url,
     mainEntityOfPage: url,
     datePublished: p.date,
-    dateModified: p.date,
+    dateModified: p.updated ?? p.date,
     author: ORG_REF,
     publisher: ORG_REF,
     image: `${SITE_URL}/images/og.png`,
@@ -86,6 +86,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
         <p className="post-meta">
           <span>By Automazio</span><span aria-hidden="true">·</span>
           <time dateTime={p.date}>{fmtDate(p.date)}</time><span aria-hidden="true">·</span>
+          {p.updated && p.updated !== p.date && <><span>Updated <time dateTime={p.updated}>{fmtDate(p.updated)}</time></span><span aria-hidden="true">·</span></>}
           <span>{p.readMins} min read</span>
         </p>
       </PageHead>
@@ -96,6 +97,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
             {p.sections.map((s) => (
               <React.Fragment key={s.h}>
                 <h2>{s.h}</h2>
+                {s.short && <p className="post__answer">{s.short}</p>}
                 {s.p?.map((t) => <p key={t.slice(0, 48)}>{t}</p>)}
                 {s.list && <ul>{s.list.map((t) => <li key={t.slice(0, 48)}>{t}</li>)}</ul>}
                 {s.table && <Table t={s.table} />}

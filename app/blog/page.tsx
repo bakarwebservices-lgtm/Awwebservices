@@ -27,7 +27,7 @@ export default function BlogIndexPage() {
     name: 'Automazio Journal',
     url: `${SITE_URL}/blog`,
     publisher: ORG_REF,
-    blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE_URL}/blog/${p.slug}`, datePublished: p.date })),
+    blogPost: posts.map((p) => ({ '@type': 'BlogPosting', headline: p.title, url: `${SITE_URL}/blog/${p.slug}`, datePublished: p.date, dateModified: p.updated ?? p.date })),
   };
 
   return (

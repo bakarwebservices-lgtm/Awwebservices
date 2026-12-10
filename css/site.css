@@ -694,6 +694,7 @@ body.menu-open .burger span { background: var(--paper); }
 .prose h3 { font-weight: 700; font-size: 19px; margin: 28px 0 10px; }
 .prose p, .prose li { color: #2E2B26; }
 .prose p + p { margin-top: 14px; }
+.prose .post__answer { font-size: 1.08em; font-weight: 500; color: var(--ink); line-height: 1.5; }
 .prose ul { margin: 12px 0 14px; display: grid; gap: 8px; }
 .prose ul li { position: relative; padding-left: 22px; }
 .prose ul li::before { content: ''; position: absolute; left: 2px; top: 0.72em; width: 8px; height: 2px; background: var(--emerald); }
