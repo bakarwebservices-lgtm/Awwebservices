@@ -849,3 +849,9 @@ html { overflow-x: clip; }
 .post-card__go { margin-top: auto; font-weight: 600; color: var(--emerald-deep); }
 .post-card:hover { transform: translateY(-4px); box-shadow: 6px 6px 0 var(--emerald); }
 @media (max-width: 1023px) { .post__aside { order: -1; } .post__next { display: none; } }
+
+/* Service pages: two-line answers under question headings, and the FAQ block */
+.svc-answer { margin-top: 16px; font-size: 17px; line-height: 1.5; color: var(--ink); font-weight: 500; max-width: 46ch; }
+.callout .svc-answer { color: inherit; max-width: none; }
+.svc-faq h3 { font-family: var(--font-display); font-variation-settings: 'wdth' var(--wdth, 112); font-weight: 700; font-size: 20px; line-height: 1.25; margin: 30px 0 8px; }
+.svc-faq h3:first-child { margin-top: 0; }

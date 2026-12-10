@@ -43,14 +43,14 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
   const url = `https://automazio.com/services/${service.slug}`;
 
   return {
-    title: service.title,
+    title: service.seoTitle,
     description: service.metaDescription,
     keywords: [service.primaryKeyword, ...service.longTailKeywords],
     alternates: {
       canonical: url,
     },
     openGraph: {
-      title: `${service.title} | Automazio`,
+      title: `${service.seoTitle} | Automazio`,
       description: service.metaDescription,
       url: url,
       type: 'website',
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: ServicePageProps): Promise<Me
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${service.title} | Automazio`,
+      title: `${service.seoTitle} | Automazio`,
       description: service.metaDescription,
       images: ['/images/og.png'],
     },
@@ -93,6 +93,12 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
     termsOfService: 'https://automazio.com/terms-of-service',
   };
 
+  const faqSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: service.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  };
+
   const others = services.filter((s) => s.slug !== service.slug);
   const reading = (POSTS_FOR[service.slug] || []).map((slug) => posts.find((p) => p.slug === slug)).filter((p): p is (typeof posts)[number] => Boolean(p));
   const isStore = service.slug === 'e-commerce';
@@ -106,6 +112,7 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
     <>
       <JsonLd data={breadcrumbSchema} />
       <JsonLd data={serviceSchema} />
+      <JsonLd data={faqSchema} />
 
       <PageHead
         crumbs={[{ name: 'Services', href: '/services' }, { name: service.short }]}
@@ -124,7 +131,8 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
         <div className="wrap svc-detail">
           <aside>
             <span className="label">What we handle</span>
-            <h2 className="h3" style={{ marginTop: 20, maxWidth: '16ch' }}>Everything from the first call to the handover.</h2>
+            <h2 className="h3" style={{ marginTop: 20, maxWidth: '18ch' }}>{service.includedQ}</h2>
+            <p className="svc-answer">{service.includedA}</p>
           </aside>
           <ul className="ticks">
             {service.whatWeHandle.map((item) => <li key={item}>{item}</li>)}
@@ -136,7 +144,9 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
         <div className="wrap">
           <div className="callout">
             <span className="label" style={{ color: 'var(--emerald-light)' }}>Why it matters</span>
-            <p style={{ marginTop: 20 }}>{service.whyItMatters}</p>
+            <h2 className="h3" style={{ marginTop: 20 }}>{service.whyQ}</h2>
+            <p className="svc-answer" style={{ marginTop: 14 }}>{service.whyA}</p>
+            <p style={{ marginTop: 14 }}>{service.whyItMatters}</p>
           </div>
         </div>
       </section>
@@ -189,6 +199,23 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
           <StoreRail />
         </>
       )}
+
+      <section className="section--tight" aria-labelledby="svc-faq">
+        <div className="wrap svc-detail">
+          <aside>
+            <span className="label">Common questions</span>
+            <h2 className="h3" id="svc-faq" style={{ marginTop: 20, maxWidth: '16ch' }}>What people ask before they hire us.</h2>
+          </aside>
+          <div className="prose svc-faq">
+            {service.faqs.map((f) => (
+              <React.Fragment key={f.q}>
+                <h3>{f.q}</h3>
+                <p>{f.a}</p>
+              </React.Fragment>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {related.length > 0 && (
         <section className="section--tight">

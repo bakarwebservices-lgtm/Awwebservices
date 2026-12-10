@@ -249,14 +249,14 @@ export const posts: Post[] = [
         h: 'Which of these should I start with?',
         short: 'Order confirmation, because it works on every order and costs far less than one returned parcel. Then dispatch speed and the product page.',
         p: [
-          'Order confirmation, because it acts on every order and costs almost nothing compared with a returned parcel. Then dispatch speed and the product page. Tracking by city and customer comes next, once you have a few weeks of data.',
+          'Confirmation acts on every single order, while the other fixes each help a share of them. Tracking returns by city and customer comes next, once you have a few weeks of data to look at.',
         ],
       },
       {
         h: 'Can the store do this for me?',
         short: 'Yes. An Automazio store sends every COD order a WhatsApp confirmation, shows the answer next to the order, and lets you book the courier only for confirmed ones.',
         p: [
-          'Yes. In an Automazio store, every COD order gets an automatic WhatsApp message asking the customer to confirm or cancel, the answer shows next to the order, and you only book couriers for confirmed orders. Courier booking and tracking happen in the same admin, so the status of every parcel is in one place.',
+          'Courier booking and tracking happen in the same admin, so the status of every parcel is in one place, and nobody on your team has to call customers one by one.',
         ],
       },
     ],
@@ -373,21 +373,21 @@ export const posts: Post[] = [
         h: 'When is Shopify the right choice?',
         short: 'When you want to launch this week without a developer, are still testing whether a product sells, or sell mostly abroad.',
         p: [
-          'Choose Shopify if you want to launch this week without a developer, you are still testing whether a product sells, or you sell mostly abroad. The monthly bill buys speed and a big app store. For a Pakistani COD brand, budget for the plan and the confirmation and courier apps together; we break that down in our post on what Shopify costs each month in PKR.',
+          'The monthly bill buys speed and a big app store. For a Pakistani COD brand, budget for the plan and the confirmation and courier apps together; we break that down in our post on what Shopify costs each month in PKR.',
         ],
       },
       {
         h: 'When is WooCommerce the right choice?',
         short: 'When you already run WordPress and someone will keep WordPress, the theme and every plugin updated.',
         p: [
-          'WooCommerce suits you if you already run a WordPress site, or have someone who can keep WordPress, the theme and every plugin updated. The plugin itself is free. The costs are hosting that can handle traffic on sale days, any paid extensions, and the time spent on updates and fixing conflicts between plugins. A WooCommerce store that nobody updates is a common target for hacks.',
+          'The plugin itself is free. The costs are hosting that can handle traffic on sale days, any paid extensions, and the time spent on updates and fixing conflicts between plugins. A WooCommerce store that nobody updates is a common target for hacks.',
         ],
       },
       {
         h: 'When is a custom store the right choice?',
         short: 'When the business already works and you plan to sell for years: you pay once for the build, then only for hosting and the domain.',
         p: [
-          'A custom store makes sense once you know the business works and plan to keep selling for years. You pay once for the build, then only for hosting and the domain. It can be shaped around how Pakistan buys: WhatsApp order confirmation, courier booking and profit after returns are part of the store, not separate subscriptions.',
+          'You pay once for the build, then only for hosting and the domain. It can be shaped around how Pakistan buys: WhatsApp order confirmation, courier booking and profit after returns are part of the store, not separate subscriptions.',
           'The trade-off is the upfront price and relying on a developer for bigger changes. Ask any builder who owns the code, what happens if they disappear, and what a change costs after launch.',
         ],
       },
@@ -459,7 +459,7 @@ export const posts: Post[] = [
         h: 'How long should the redirects stay?',
         short: 'At least 180 days, as Google advises, and in practice for as long as you own the domain. They cost nothing to keep.',
         p: [
-          'Google’s guidance for site moves is to keep redirects for at least 180 days, and longer if Google Search still sends visitors to the old URLs. In practice, keep them for as long as you own the domain. They cost nothing to leave in place.',
+          'That is Google’s guidance for site moves, and it applies for as long as Google Search still sends visitors to the old URLs. Keeping them longer does no harm.',
         ],
       },
       {
@@ -605,7 +605,7 @@ export const posts: Post[] = [
         h: 'Shop or service area: which should you choose?',
         short: 'If customers don’t come to your address, choose a service area and hide the address. You can list up to 20 areas within about two hours’ drive.',
         p: [
-          'Google calls a business that visits or delivers to customers, but doesn’t serve them at its address, a service-area business. If that is you, hide your address so the profile shows only your service area. You can list up to 20 areas by city or postcode, and Google asks that they stay within roughly two hours’ drive of your base.',
+          'Google calls this a service-area business. You can list up to 20 areas by city or postcode, and Google asks that they stay within roughly two hours’ drive of your base.',
           'If customers come to you, keep the address visible. A business that does both can show its address and a service area. Google’s guidelines say a business without permanent signage at the address should not list itself as a storefront.',
         ],
       },
@@ -679,7 +679,7 @@ export const posts: Post[] = [
         h: 'Does a .pk domain help with Google?',
         short: 'Yes, for Pakistan. Google treats a country domain like .pk as a strong sign that a site is meant for users there; a .com is treated as global.',
         p: [
-          'Google’s guidance for sites targeting specific countries says a country-code domain like .pk is a strong signal that the site is meant for users in that country. For a brand that only delivers inside Pakistan, that is useful. A .com is treated as global, so Google relies on other signals, like your content, language and links, to decide where to show it.',
+          'Google’s guidance for sites that target specific countries says this. For a brand that only delivers inside Pakistan, that is useful. A .com is treated as global, so Google relies on other signals, like your content, language and links, to decide where to show it.',
           'The domain is one signal among many. A good .com site that clearly serves Pakistan can rank well here too.',
         ],
       },
