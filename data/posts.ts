@@ -30,6 +30,94 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'daraz-vs-own-website-pakistan',
+    title: 'Daraz vs your own website: which is better in Pakistan? (2027)',
+    h1: 'Should you sell on Daraz or on your own website?',
+    paint: 'your own website',
+    metaDescription:
+      'Daraz brings shoppers but takes a commission, pays out after delivery and keeps the customer. Your own website keeps all three. How to choose, or use both.',
+    answer:
+      'Use Daraz to be found and your own website to keep what you build. Daraz brings shoppers, but under its Marketplace Agreement it takes a commission on every sale, pays out at least 15 days after delivery, controls where your products appear and limits how you use buyers’ details. Your own website has no commission and keeps the customer, but you must bring the traffic yourself.',
+    topic: 'Selling online',
+    date: '2026-12-10',
+    updated: '2026-12-10',
+    readMins: 6,
+    inShort: [
+      'Daraz charges a commission as a percentage of your listed price, set by product category and deducted from your payout.',
+      'Daraz pays sellers twice a month, starting at least 15 days after an order is delivered.',
+      'Daraz decides where your products appear and can delist a seller without prior notice.',
+      'Buyer details from Daraz orders may only be used for those orders, so you cannot build your own customer list from them.',
+      'Your own website has no commission and keeps the customer, but you pay to build it and to bring visitors.',
+    ],
+    sections: [
+      {
+        h: 'How does Daraz charge sellers?',
+        short: 'Daraz takes a commission on each sale, calculated as a percentage of your listed price including taxes. The rate depends on the product category.',
+        p: [
+          'Under the Daraz Marketplace Agreement, Daraz acts as the seller’s commission agent. Commission is a percentage of the listed price inclusive of taxes, taken at the rate in Daraz’s commission schedule for your category, and deducted when Daraz pays you out. Daraz can change the percentage with 14 days’ notice.',
+          'The agreement also lets Daraz charge fees for extra services such as pick-up, cross-docking and product photos, and deduct them from your payouts. It states no listing or registration fee. For your exact commission, check the Marketplace Commission Structure in your Daraz seller account.',
+        ],
+      },
+      {
+        h: 'When does Daraz pay you?',
+        short: 'Twice a month, into your bank account, and only once an order has been delivered for at least 15 days. Returned orders are clawed back in the next cycle.',
+        p: [
+          'Daraz pays the listed price minus commission, fees and any penalties, on a bi-monthly basis. Payment for a product starts no sooner than 15 days after it is delivered, and if an order is returned later, Daraz deducts it from the next payout.',
+          'For a small brand this means cash sits with Daraz for two to six weeks after you have already paid for stock and packaging. Plan your stock buying around that gap.',
+        ],
+      },
+      {
+        h: 'What do you give up by selling only on Daraz?',
+        short: 'Control. Daraz decides where your products appear, ranks sellers with daily order limits, can delist without notice, and limits how you use buyer details.',
+        list: [
+          'Placement: how and where your products are featured is at Daraz’s sole discretion.',
+          'Ranking: Daraz ranks sellers on performance, and each rank comes with a daily order limit.',
+          'Delisting: Daraz may delist, downgrade or upgrade a seller at any time without prior notice.',
+          'Customers: buyer information may be used only for the purposes of the agreement, so a Daraz buyer is Daraz’s customer, not yours.',
+          'Price: your listed price on Daraz may not be higher than the price on your own sales channels.',
+          'Returns: Daraz may bill you the shipping cost of rejected deliveries and returns.',
+        ],
+      },
+      {
+        h: 'How does Daraz compare with your own website?',
+        short: 'Daraz is quicker to start and brings its own shoppers. Your own website costs more upfront but has no commission and lets you keep and re-market to customers.',
+        table: {
+          caption: 'Daraz marketplace vs your own website, for a Pakistani brand',
+          head: ['', 'Daraz', 'Your own website'],
+          rows: [
+            ['Who brings shoppers', 'Daraz, from its own traffic', 'You: Instagram, ads, Google, word of mouth'],
+            ['Cost per sale', 'Category commission plus any service fees', 'No commission; courier and payment charges only'],
+            ['When you get paid', 'Twice a month, 15+ days after delivery', 'Depends on your courier’s COD payment cycle'],
+            ['Customer details', 'Usable only for that Daraz order', 'Yours, for repeat sales and offers'],
+            ['Where you appear', 'Decided by Daraz', 'Decided by you'],
+            ['Brand look', 'Daraz’s product page template', 'Your own design'],
+          ],
+          note: 'Daraz terms from the Daraz Pakistan Marketplace Agreement, read December 2026.',
+        },
+      },
+      {
+        h: 'Should a Pakistani brand use both?',
+        short: 'For most growing brands, yes: Daraz for discovery, your own website for repeat customers, ads and the brand itself. Move loyal buyers to your site over time.',
+        p: [
+          'Daraz is a good way to test products and reach shoppers who search there first. But every repeat sale through Daraz pays commission again, and you can never message those buyers yourself. Your own website is where a returning customer costs you nothing extra, and where your ads, reviews and Google rankings build up for you.',
+          'Keep prices consistent across both, because Daraz’s agreement does not allow your Daraz price to be higher than your own channels. On your own site, confirm every cash-on-delivery order before shipping to keep returns down.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'How much commission does Daraz charge?', a: 'It depends on the product category. Daraz charges a percentage of your listed price including taxes, set in its commission schedule, and deducts it from your payout. Check the Marketplace Commission Structure in your seller account for your category’s rate.' },
+      { q: 'How often does Daraz pay sellers?', a: 'Twice a month, into your bank account in rupees. Payment for an order starts no sooner than 15 days after it has been delivered, and returns are deducted from the next payout.' },
+      { q: 'Can I contact my Daraz customers to sell to them again?', a: 'The Marketplace Agreement says customer information may be used solely for the purposes of the agreement, so you should not use Daraz buyers’ details for your own marketing. Your own website lets you build that customer list.' },
+      { q: 'Can I sell cheaper on my own website than on Daraz?', a: 'Daraz’s agreement says your listed price on Daraz may not be higher than the price you offer through your own sales channels, so your own site should not undercut your Daraz price.' },
+      { q: 'Is there a fee to open a Daraz seller account?', a: 'The Marketplace Agreement does not state any listing or registration fee. Daraz earns through commission and fees for optional services such as pick-up.' },
+    ],
+    sources: [
+      { label: 'Daraz Pakistan: Marketplace Agreement', url: 'https://pages.daraz.pk/wow/i/pk/help/marketplace-agreement?hybrid=1' },
+      { label: 'Daraz University (commission structure, inside the seller account)', url: 'https://university.daraz.pk/' },
+    ],
+    next: { label: 'See what an owned store includes', href: 'https://stores.automazio.com/features' },
+  },
+  {
     slug: 'shopify-payments-pakistan',
     title: 'Shopify Payments in Pakistan: not available. What to use (2027)',
     h1: 'Can you use Shopify Payments in Pakistan?',
