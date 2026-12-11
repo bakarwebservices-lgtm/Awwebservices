@@ -30,6 +30,521 @@ export interface Post {
 
 export const posts: Post[] = [
   {
+    slug: 'online-business-tax-pakistan',
+    title: 'Tax on online business in Pakistan: what sellers pay (2027)',
+    h1: 'What tax does an online seller pay in Pakistan?',
+    paint: 'online seller pay',
+    metaDescription:
+      'Couriers withhold 2% income tax on COD orders, 1% applies to digital payments, and non-filers pay double. What the FBR rules mean for a small online store.',
+    answer:
+      'For tax year 2027, couriers withhold 2% income tax from cash-on-delivery sales, and banks or gateways withhold 1% from digital payments. If you are not on the FBR’s Active Taxpayers List, both rates double. For sellers with turnover up to Rs 200 million, this is normally the final income tax on those sales. Sales tax can also be withheld on taxable goods.',
+    topic: 'Tax',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 6,
+    inShort: [
+      'COD orders: 2% income tax, taken by the courier before it pays you. 4% if you are not an active taxpayer.',
+      'Card, wallet and bank payments: 1%, taken by the bank or gateway. 2% if you are not an active taxpayer.',
+      'The tax is on the sale amount, not on your profit.',
+      'Couriers and marketplaces are barred from serving sellers who are not registered with the FBR.',
+      'This is general information, not tax advice. Check your own case with a tax adviser.',
+    ],
+    sections: [
+      {
+        h: 'How much tax is taken from each order?',
+        short: 'It depends on how the customer pays. Cash on delivery is taxed at twice the rate of a digital payment, and non-filers pay twice the filer rate.',
+        table: {
+          caption: 'Income tax withheld on online sales, tax year 2027',
+          head: ['Payment', 'Filer', 'Non-filer', 'Taken by'],
+          rows: [
+            ['Cash on delivery', '2%', '4%', 'The courier'],
+            ['Card, wallet or bank', '1%', '2%', 'The bank or gateway'],
+          ],
+          note: 'Section 153(2A), from the FBR Withholding Income Tax Rate Card updated to 30 June 2026. The rate applies to the gross amount. Filer means you are on the Active Taxpayers List.',
+        },
+        after: [
+          'On a Rs 3,000 cash-on-delivery order, 2% is Rs 60. The FBR says the gap between the two rates is deliberate: it wants more people to pay digitally.',
+        ],
+      },
+      {
+        h: 'Is that the only income tax I pay on those sales?',
+        short: 'Usually yes, if your turnover is Rs 200 million a year or less. Above that, the tax withheld is adjusted against your normal income tax.',
+        p: [
+          'The FBR describes the tax collected under this scheme as a final tax on income from local e-commerce. The Finance Act 2026 changed this for bigger sellers: above Rs 200 million turnover in a tax year, it becomes adjustable.',
+          'Sellers up to Rs 200 million can choose the normal tax regime instead when they file their return, starting with tax year 2027. That can be worth asking an adviser about if your margins are thin, because the final tax is charged on sales even in a month when you lose money.',
+        ],
+      },
+      {
+        h: 'Do I have to charge sales tax too?',
+        short: 'If your goods are taxable, the courier or gateway can withhold sales tax as well. For most small retailers, that is treated as the final sales tax on the sale.',
+        p: [
+          'Sales tax is separate from income tax. Since the Finance Act 2025, couriers and payment intermediaries also withhold sales tax on digitally ordered taxable goods. The FBR’s 2026 user manual caps the amount at 2% of the gross value of supplies.',
+          'The FBR’s sales tax circular says this is a final discharge for cottage industry and for retailers who are not Tier-1, and that they cannot claim input tax against it. Everyone else is taxed under the standard regime and adjusts it in their return. Some goods are exempt, so check yours.',
+        ],
+      },
+      {
+        h: 'Do I need an NTN to sell online?',
+        short: 'Yes. The FBR says every seller must register for income tax, and couriers and marketplaces are barred from serving sellers who have not.',
+        list: [
+          'Register with the FBR through its IRIS portal and get a National Tax Number (NTN).',
+          'File your yearly income tax return, so you appear on the Active Taxpayers List and pay the lower rates.',
+          'Give your NTN to your courier and payment gateway, so the tax they deposit is recorded in your name.',
+          'Keep the statements from your courier. They show what was withheld.',
+        ],
+      },
+      {
+        h: 'How does this change my profit?',
+        short: 'Treat it as a cost on every delivered order. On thin margins, 2% to 4% of the selling price can be a large share of what you keep.',
+        p: [
+          'In the example from our COD profit calculator, a delivered Rs 3,000 order makes Rs 1,020. Take off Rs 60 of income tax and it makes Rs 960. A seller who is not on the Active Taxpayers List loses Rs 120 instead. If sales tax is withheld on your goods too, that comes off as well: up to another Rs 60 on this order.',
+          'Getting on the list halves the rate, with nothing else about your business changing.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Who pays the 2% tax on COD orders?', a: 'You, the seller. The courier holds it back from the cash it collected and deposits it with the FBR in your name.' },
+      { q: 'Do I pay tax on returned orders?', a: 'The courier withholds tax when it pays you for cash it collected. A parcel that comes back has no cash collected, so there should be nothing to withhold from. Check your courier statement to be sure.' },
+      { q: 'Does this apply if I sell only on Instagram?', a: 'The FBR’s rules cover sellers on online marketplaces and websites, and its circular makes couriers handling cash on delivery responsible for collecting the tax. If you ship by courier, expect to be asked for your NTN.' },
+      { q: 'Are export sales taxed the same way?', a: 'No. Export proceeds taxed under sections 154 and 154A fall outside this scheme.' },
+    ],
+    sources: [
+      { label: 'FBR: Withholding Income Tax Rate Card, tax year 2027 (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202681113864992WithholdingTaxRatesCard2027.pdf' },
+      { label: 'FBR: Income Tax Circular No. 01 of 2025-26, e-commerce regime (PDF)', url: 'https://download1.fbr.gov.pk/Docs/2025841183918948CircularNo01of2025-26IncomeTax.pdf' },
+      { label: 'FBR: Income Tax Circular No. 02 of 2026-27, section 6A changes (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202698139527880CircularNo.2of2026-27.pdf' },
+      { label: 'FBR: Sales Tax Circular No. 02 of 2025-26 (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202584118361586CircularNO02of2025-26SalesTax%26FederalExcise.pdf' },
+      { label: 'FBR/PRAL: user manual, sales tax withheld on digitally ordered goods (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202621112287954WHTPAYMENT&CLAIMONDIGITALLYORDEREDGOODS.pdf' },
+    ],
+    next: { label: 'Work out your real profit per COD order', href: '/blog/cod-profit-calculator' },
+  },
+  {
+    slug: 'ecommerce-website-cost-pakistan',
+    title: 'Ecommerce website cost in Pakistan: what you pay for (2027)',
+    h1: 'How much does an ecommerce website cost in Pakistan?',
+    paint: 'cost in Pakistan',
+    metaDescription:
+      'An online store has a build cost, a yearly domain and, on some platforms, a monthly fee. Compare Shopify, WooCommerce and a custom store over two years.',
+    answer:
+      'An ecommerce website in Pakistan has three costs: the build, the domain and whatever you pay every month to keep it running. A .pk domain costs Rs 2,100 a year. Shopify with the apps a cash-on-delivery store needs runs about Rs 10,000–13,000 a month. A store you own costs more at the start but has no monthly platform fee, so compare two-year totals.',
+    topic: 'E-commerce costs',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 5,
+    inShort: [
+      'Three costs: the build (once), the domain (yearly), the platform and apps (monthly).',
+      '.pk domain: Rs 2,100 a year from PKNIC, paid two years at a time.',
+      'Shopify with COD apps: about Rs 10,000–13,000 a month, or Rs 2.4–3.1 lakh over two years.',
+      'Online payment gateways take a cut of each sale on top.',
+      'Ask for the two-year total in writing before you choose.',
+    ],
+    sections: [
+      {
+        h: 'What are you actually paying for?',
+        short: 'A one-time build, a yearly domain, and running costs. Most surprises come from the running costs, because a quote usually shows only the build.',
+        list: [
+          'Build: design, set-up, adding products and testing the checkout. Paid once, or your own time if you do it yourself.',
+          'Domain: your web address. A .pk costs Rs 2,100 a year from PKNIC, charged two years at a time.',
+          'Platform or hosting: Shopify is a monthly fee in dollars. WooCommerce and custom stores need hosting.',
+          'Apps or plugins: order confirmation, courier booking and reviews, if they are not already built in.',
+          'Payment fees: a gateway charges a percentage of each online payment. Cash on delivery has courier charges instead.',
+        ],
+      },
+      {
+        h: 'Which costs less: Shopify, WooCommerce or a custom store?',
+        short: 'Shopify costs least to start and most to keep. A custom store is the reverse. WooCommerce sits between, if someone can maintain it.',
+        table: {
+          caption: 'Where the money goes on each route',
+          head: ['', 'Shopify', 'WooCommerce', 'Custom store'],
+          rows: [
+            ['To start', 'Low: you can set it up yourself', 'Medium: theme and set-up work', 'Highest: designed and built for you'],
+            ['Every month', 'About Rs 10,000–13,000 for a typical COD store', 'Hosting, plus any paid plugins', 'No platform fee; hosting depends on the set-up'],
+            ['Two years of monthly fees', 'About Rs 2.4–3.1 lakh', 'Depends on your host and plugins', 'No platform fee'],
+            ['Who fixes problems', 'Shopify, but not your apps or theme edits', 'You or your developer', 'Whoever built it'],
+          ],
+          note: 'Shopify range from our breakdown of Shopify’s December 2026 prices in Pakistan. It moves with the dollar rate.',
+        },
+      },
+      {
+        h: 'Why do quotes vary so much?',
+        short: 'Because “ecommerce website” can mean a ready-made theme with your logo or a store designed page by page. Ask what is included before comparing prices.',
+        p: [
+          'Two quotes for “an online store” can differ many times over and both be honest. The gap is usually in design, how many products are uploaded for you, whether order confirmation and courier booking work, and how long fixes are covered.',
+        ],
+      },
+      {
+        h: 'What should you ask before paying for a website?',
+        short: 'Ask who owns it, what it costs each month, and what happens if you leave. The answers matter more than the build price.',
+        list: [
+          'Is the domain registered in my name, with my own login?',
+          'Do I own the code and the customer data, and when?',
+          'What will I pay every month and every year after launch?',
+          'Are COD confirmation and courier booking included, or extra apps?',
+          'How long are fixes covered, and what does a change cost after that?',
+          'Can I see a live store you built and try its checkout?',
+        ],
+      },
+      {
+        h: 'What is the cheapest way to start?',
+        short: 'Sell on Instagram until orders come in steadily. Then get a store, because that is when lost messages start to cost more than a website.',
+        p: [
+          'If you are still testing what sells, spend on product photos and stock first. If you already get steady orders, compare one month of platform fees with one month of profit. Our stores page lists what each Automazio package includes.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Can I make an online store for free in Pakistan?', a: 'Nearly. WooCommerce is free software, but you still need hosting and a domain. An Instagram page is free, but you take every order by hand.' },
+      { q: 'Is a one-time website really free of monthly costs?', a: 'There is no platform fee, but you still renew the domain and may pay for hosting or a care plan. Ask for those in writing.' },
+      { q: 'How long does it take to build an online store?', a: 'From a couple of days on a ready design to a few weeks for a fully custom one. Product photos and descriptions are often what delay it.' },
+    ],
+    sources: [
+      { label: 'PKNIC: .pk domain pricing', url: 'https://pknic.net.pk/' },
+      { label: 'Shopify pricing page', url: 'https://www.shopify.com/pricing' },
+      { label: 'WooCommerce (official site)', url: 'https://woocommerce.com/' },
+    ],
+    next: { label: 'See what each store package includes', href: 'https://stores.automazio.com/packages' },
+  },
+  {
+    slug: 'accept-online-payments-website-pakistan',
+    title: 'How to accept online payments in Pakistan: website guide (2027)',
+    h1: 'How do you accept online payments on your website in Pakistan?',
+    paint: 'accept online payments',
+    metaDescription:
+      'Three ways to get paid online in Pakistan: bank transfer, a payment gateway, or part advance and part COD. What each costs and which to add first.',
+    answer:
+      'There are three practical ways to take online payments in Pakistan: a bank transfer you check by hand, a payment gateway that takes cards at checkout, or a small advance with the rest paid on delivery. Gateways charge per payment: Safepay lists 2.9% plus Rs 30, before tax, for domestic cards. Most stores should keep cash on delivery and add these beside it.',
+    topic: 'E-commerce payments',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 5,
+    inShort: [
+      'Bank transfer: easiest to start, but someone has to match every payment to an order.',
+      'Gateway: cards at checkout, confirmed automatically, for a fee on each payment.',
+      'Advance plus COD: useful for expensive or made-to-order items.',
+      'Safepay’s published card fee is 2.9% + Rs 30 domestic and 3.2% + Rs 30 international, before tax.',
+      'Income tax withheld on digital payments is half the COD rate.',
+    ],
+    sections: [
+      {
+        h: 'Which payment methods can a Pakistani website offer?',
+        short: 'Cash on delivery, bank transfer, a payment gateway, or an advance with the balance on delivery. You can offer more than one at checkout.',
+        table: {
+          caption: 'Payment methods for a Pakistani online store',
+          head: ['Method', 'What you do', 'What it costs', 'Good for'],
+          rows: [
+            ['Cash on delivery', 'Confirm the order, then ship', 'Courier charges and returned parcels', 'Most first-time customers'],
+            ['Bank transfer', 'Check your account, then ship', 'Staff time; ask your bank about fees', 'Small stores, repeat customers'],
+            ['Payment gateway', 'Nothing: the order is marked paid', 'A fee on each payment', 'Regular orders, buyers abroad'],
+            ['Advance + COD', 'Collect part first, rest at the door', 'Transfer or gateway cost on the advance', 'Costly or custom-made items'],
+          ],
+        },
+      },
+      {
+        h: 'What does a payment gateway charge?',
+        short: 'Usually a percentage plus a fixed amount per payment, and tax on that fee. Safepay publishes 2.9% + Rs 30 for domestic cards.',
+        p: [
+          'Safepay’s help centre, updated in January 2026, lists 2.9% plus Rs 30 for domestic transactions and 3.2% plus Rs 30 for international ones, both excluding tax. It says there are no yearly fees and no minimum balance.',
+          'On a Rs 3,000 order that is Rs 87 plus Rs 30: Rs 117, before tax. Other gateways such as PayFast quote their own rates, so ask for the full cost in writing, including tax, set-up charges and how many days until the money reaches your bank.',
+        ],
+      },
+      {
+        h: 'Is online payment cheaper than cash on delivery?',
+        short: 'Often, once returns are counted. A gateway fee is small and known in advance; a refused COD parcel costs delivery both ways.',
+        p: [
+          'Compare Rs 117 on a paid order with a returned COD parcel, which in the example from our profit calculator loses Rs 580 in packaging and delivery before counting ads. Someone who has already paid has every reason to accept the parcel.',
+          'There is a tax difference too. For tax year 2027, income tax is withheld at 1% on digital payments and 2% on cash on delivery for active taxpayers.',
+        ],
+      },
+      {
+        h: 'What do you need to open a gateway account?',
+        short: 'Expect to show who you are, that the business is real, and a working website. Each provider has its own list, so ask before you build around one.',
+        p: ['Have these ready; a provider may ask for more or less:'],
+        list: [
+          'Your CNIC and a bank account for the business.',
+          'Your NTN or business registration.',
+          'A live website with prices, contact details, and delivery, return and privacy policies.',
+          'A developer or plugin to connect the gateway to your checkout and test it.',
+        ],
+      },
+      {
+        h: 'Which should you add first?',
+        short: 'Keep cash on delivery and add bank transfer. Move to a gateway when checking transfers by hand takes too long.',
+        p: [
+          'A small discount or free delivery for paying online can move some customers over without losing the ones who only trust cash. Work out the discount from what a return costs you, not from a guess.',
+          'In an Automazio store, cash on delivery works from day one, and JazzCash, Easypaisa and card payments are added on request.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Can I use Stripe or PayPal in Pakistan?', a: 'Check their own lists of supported countries before planning around them. A store based in Pakistan usually needs a local gateway instead.' },
+      { q: 'Do I need a company to accept card payments?', a: 'It depends on the gateway. Ask the provider whether it accepts sole proprietors and which documents it needs.' },
+      { q: 'Should I remove cash on delivery?', a: 'For most Pakistani brands, no. Keep it, confirm every order before shipping, and give customers a reason to pay online.' },
+    ],
+    sources: [
+      { label: 'Safepay help centre: fee breakdown (updated January 2026)', url: 'https://safepay.helpscoutdocs.com/article/131-safepay-fee-breakdown' },
+      { label: 'FBR: Withholding Income Tax Rate Card, tax year 2027 (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202681113864992WithholdingTaxRatesCard2027.pdf' },
+    ],
+    next: { label: 'Can you use Shopify Payments in Pakistan?', href: '/blog/shopify-payments-pakistan' },
+  },
+  {
+    slug: 'cod-order-confirmation-message',
+    title: 'COD order confirmation messages: English and Roman Urdu',
+    h1: 'What should a COD order confirmation message say?',
+    paint: 'confirmation message',
+    metaDescription:
+      'Copy-paste COD order confirmation messages in English and Roman Urdu, plus a call script and what to do when the customer does not reply.',
+    answer:
+      'A good COD confirmation message names your shop, lists the item, total and address, and asks the customer to reply with one word: YES to confirm or NO to cancel. Send it within minutes of the order, while they still remember it, and ship only after a yes. Below are messages you can copy in English and Roman Urdu, with a call script.',
+    topic: 'COD operations',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 4,
+    inShort: [
+      'Include five things: shop name, item, total, address, and one clear question.',
+      'Ask for a one-word reply: YES or NO.',
+      'Send it within minutes of the order, then remind once.',
+      'No answer after a reminder and a call: do not ship.',
+      'Never ask for a PIN, password or card number in a confirmation.',
+    ],
+    sections: [
+      {
+        h: 'What should the message include?',
+        short: 'Enough for the customer to recognise the order and spot a mistake, and one easy question. Anything longer gets skipped.',
+        list: [
+          'Your shop name, so they know who is writing.',
+          'The item, with size or colour.',
+          'The total to pay at the door, including delivery.',
+          'The delivery address, so they can correct it.',
+          'One question with a one-word answer.',
+        ],
+      },
+      {
+        h: 'Which message can I copy in English?',
+        short: 'Replace the words in square brackets. Keep it short enough to read without scrolling.',
+        list: [
+          'Confirmation: “Hi [name], thanks for your order from [shop]. [Item, size, colour], Rs [total] cash on delivery, to: [address]. Reply YES to confirm or NO to cancel. If the address is wrong, send us the right one.”',
+          'Reminder: “Hi [name], we are holding your [shop] order until you confirm it. Reply YES and we will ship it, or NO to cancel.”',
+          'Shipped: “Your [shop] order is on its way with [courier], tracking [number]. Please keep Rs [total] ready for the rider.”',
+        ],
+      },
+      {
+        h: 'Which message can I copy in Roman Urdu?',
+        short: 'Use it when your customers write to you that way. It reads like a person, not a system.',
+        list: [
+          'Confirmation: “Assalam o alaikum [name], [shop] se order karne ka shukriya. [Item, size, colour], total Rs [total], cash on delivery. Address: [address]. Confirm karne ke liye HAAN likhein, cancel karne ke liye NAHI. Address ghalat ho to sahi address bhej dein.”',
+          'Reminder: “[name], aap ka [shop] ka order abhi confirm nahi hua. HAAN likh dein to hum bhej dete hain, warna NAHI likh dein.”',
+          'Shipped: “Aap ka [shop] ka order [courier] se rawana ho gaya hai, tracking [number]. Rider ke liye Rs [total] tayyar rakhein.”',
+        ],
+      },
+      {
+        h: 'What should I say on a confirmation call?',
+        short: 'Say who you are, read the order back, and ask a question. The whole call should take under a minute.',
+        list: [
+          '“Assalam o alaikum, main [shop] se baat kar raha/rahi hoon. Aap ne [item] order kiya tha, sahi?”',
+          '“Total Rs [total] hai, rider ko cash dena hoga. Address [address] hai, koi nishani bata dein?”',
+          '“Parcel [day] tak aa jaye ga. Is number par call uthayenge? Shukriya.”',
+        ],
+        after: ['Ask for a landmark. It helps the rider find a thin address, and someone who never meant to order often says so at this point.'],
+      },
+      {
+        h: 'What if the customer does not reply?',
+        short: 'Remind once, call once, then hold the order. Paying a courier to carry an unconfirmed parcel is a gamble with your money.',
+        list: [
+          'Straight away: send the confirmation.',
+          'A few hours later: send one reminder.',
+          'Next morning: call once.',
+          'Still nothing: mark it unconfirmed and leave it on the shelf. Ship it if they get back to you.',
+        ],
+        after: [
+          'If you get more than a few orders a day, doing this by hand takes over your morning. In an Automazio store the confirmation goes out by itself and the customer’s answer shows next to the order.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Should I message or call to confirm a COD order?', a: 'Message first, because it is quick and leaves a record. Call the ones who do not reply, and call for expensive orders.' },
+      { q: 'How soon should I confirm an order?', a: 'Within minutes if you can. The longer you wait, the more likely the customer has changed their mind or forgotten.' },
+      { q: 'Can I ask for an advance in the message?', a: 'Yes, for costly items or customers who returned a parcel before. Explain why, and give the account name so they can check it is really you.' },
+    ],
+    sources: [],
+    next: { label: 'How to cut COD returns in Pakistan', href: '/blog/reduce-cod-returns-pakistan' },
+  },
+  {
+    slug: 'return-exchange-policy-online-store-pakistan',
+    title: 'Return policy for a Pakistani online store: free template',
+    h1: 'What should your online store’s return policy say?',
+    paint: 'return policy',
+    metaDescription:
+      'A return and exchange policy template for Pakistani online stores, what Punjab consumer law asks you to disclose, and how to choose fair terms for COD.',
+    answer:
+      'A return policy should say how many days customers have, what condition the item must be in, who pays the return delivery, how refunds are sent, and what cannot be returned. Punjab’s Consumer Protection Act requires sellers to disclose the policy clearly before the sale is completed. Put it on its own page, link it at checkout, and copy our template to start.',
+    topic: 'Selling online',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 5,
+    inShort: [
+      'Answer five things: days, condition, who pays delivery, how you refund, what is excluded.',
+      'Punjab law: disclose the policy before the sale is completed, and give a receipt.',
+      'Wrong or damaged item: you pay. Changed mind: the customer usually pays.',
+      'On COD orders you send the refund yourself, so say how long it takes.',
+    ],
+    sections: [
+      {
+        h: 'What must a return policy cover?',
+        short: 'The five questions a customer asks before buying: how long, in what condition, who pays, how the money comes back, and what is not returnable.',
+        table: {
+          caption: 'The five decisions, with a starting point for small brands',
+          head: ['Question', 'A starting point', 'Why'],
+          rows: [
+            ['How many days?', '7 days from delivery', 'Long enough to try it on, short enough to resell'],
+            ['What condition?', 'Unused, with tags and packaging', 'So you can sell it again'],
+            ['Who pays the return?', 'You for your mistake, the customer otherwise', 'Fair, and easy to explain'],
+            ['Refund or exchange?', 'Exchange first, refund if it is not available', 'Keeps the sale'],
+            ['What is excluded?', 'Sale items, innerwear, custom-made', 'Hard to resell'],
+          ],
+          note: 'These are starting points, not legal requirements. Pick what you can actually honour.',
+        },
+      },
+      {
+        h: 'What does the law in Punjab say?',
+        short: 'The Punjab Consumer Protection Act 2005 says your return and refund policy must be disclosed clearly before the transaction is completed.',
+        p: [
+          'Section 20 of the Act covers return and refund policy and refers to a sign at the point of purchase. It does not mention websites; the sensible equivalent is a visible link on the product page and at checkout. Section 19 requires a receipt showing the date, the goods, the quantity and price, and the seller’s name and address.',
+          'Section 21 bans misleading claims about a product’s quality, style or origin. So do not rely on a “no returns” line if what arrives is not what you showed. Other provinces have their own laws, and this is not legal advice.',
+        ],
+      },
+      {
+        h: 'Can I copy a return policy template?',
+        short: 'Yes, use the one below. Change the words in square brackets and delete anything you will not honour.',
+        list: [
+          'Returns: “You can return or exchange an item within [7] days of delivery. It must be unused, with its tags and original packaging.”',
+          'Our mistake: “If we sent the wrong, damaged or faulty item, send us a photo within [2] days. We will replace it or refund you in full, and we pay the delivery.”',
+          'Changed your mind: “You can exchange for another size, colour or item. You pay the return delivery of Rs [amount].”',
+          'Refunds: “We refund by bank transfer or mobile wallet within [7] working days of receiving the item. Delivery charges are not refunded unless the mistake was ours.”',
+          'Not returnable: “[Sale items, innerwear, opened cosmetics and custom-made orders] cannot be returned unless they arrive damaged or wrong.”',
+          'How to start: “Contact us at [number or email] with your order number and the reason. Please do not send a parcel back before we reply.”',
+        ],
+      },
+      {
+        h: 'How do refunds work on cash-on-delivery orders?',
+        short: 'The customer paid the courier in cash, so you send the money back yourself. Ask for account details only after the item is received and checked.',
+        p: [
+          'Tell customers on the policy page that you will never ask for a PIN, password or one-time code. Scammers copy shops and message their customers about “refunds”.',
+          'Offer an exchange first. If a piece of clothing came back over size, a customer who gets the right one keeps the order.',
+        ],
+      },
+      {
+        h: 'Does an easy return policy cause more returns?',
+        short: 'It may bring a few more, but it also helps hesitant people buy. Refused COD parcels are a different problem, and no policy controls those.',
+        p: [
+          'A refused parcel happens at the door, before your policy applies. You cut those by confirming orders and showing the product honestly. Track the reasons people give for returns; if one product keeps coming back for size, fix its size chart.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'Can I say “no returns, no exchange” in Pakistan?', a: 'You can disclose strict terms before the sale, but do not expect them to cover a faulty item or one that differs from what you showed. Ask a lawyer about your own case.' },
+      { q: 'Where should the return policy go on my website?', a: 'On its own page, linked from the footer, each product page and the checkout.' },
+      { q: 'Should customers be allowed to open the parcel before paying?', a: 'Only if your courier offers it and you agree. Say clearly on your site whether you do.' },
+    ],
+    sources: [
+      { label: 'Punjab Consumer Protection Act 2005 (text of the Act, PDF)', url: 'https://khalidzafar.com/wp-content/files_mf/1527069567ThePunjabConsumerProtectionAct2005.pdf' },
+    ],
+    next: { label: 'How to cut COD returns in Pakistan', href: '/blog/reduce-cod-returns-pakistan' },
+  },
+  {
+    slug: 'start-online-clothing-brand-pakistan',
+    title: 'How to start an online clothing brand in Pakistan (2027)',
+    h1: 'How do you start an online clothing brand in Pakistan?',
+    paint: 'clothing brand',
+    metaDescription:
+      'Start a clothing brand in Pakistan step by step: one product, honest costing, NTN, photos, COD, courier, first ads, and when to get a website.',
+    answer:
+      'Start with one product for one kind of customer, make a small batch, and work out your profit after returns before you spend on ads. Register with the FBR, because couriers may only serve registered sellers. Sell on Instagram with cash on delivery first, confirm every order, and add your own website once orders come in steadily and messages become hard to manage.',
+    topic: 'Getting started',
+    date: '2026-12-11',
+    updated: '2026-12-11',
+    readMins: 6,
+    inShort: [
+      'One product, one customer, a small first batch.',
+      'Price from your costs, including returned parcels and ads.',
+      'Get an NTN: couriers are barred from serving unregistered sellers.',
+      'Show a real size chart and real photos. They prevent returns.',
+      'Instagram and COD first, a website once orders are steady.',
+    ],
+    sections: [
+      {
+        h: 'What should you sell first?',
+        short: 'One product you can make well and describe in a sentence. A narrow start is cheaper to stock and easier to advertise.',
+        p: [
+          '“Women’s clothing” is hard to sell because it could be anyone’s. “Plain cotton kurtas for office wear, in five colours” tells a customer at once whether it is for her. It also means five colours of one pattern instead of twenty designs that may not sell.',
+          'Order a small batch, wear it, wash it and check the stitching and the shrinkage yourself. A fault you find now costs one piece; a fault customers find can cost a delivery both ways.',
+        ],
+      },
+      {
+        h: 'How do you set the price?',
+        short: 'Add up everything one order costs, including its share of returned parcels and ads, then add profit. Copying a competitor’s price can mean selling at a loss.',
+        table: {
+          caption: 'Pricing one kurta (example numbers, PKR)',
+          head: ['', 'Amount'],
+          rows: [
+            ['Selling price', '3,000'],
+            ['Fabric, stitching and finishing', '−1,200'],
+            ['Packaging', '−80'],
+            ['Delivery', '−250'],
+            ['Ad cost for the order', '−450'],
+            ['Result', 'Rs 1,020 when delivered'],
+          ],
+          note: 'Example only. A returned order loses money, so the true average is lower: Rs 610 per shipped order at a 20% return rate and Rs 250 return delivery. Tax is also withheld on each sale.',
+        },
+      },
+      {
+        h: 'What do you need to register?',
+        short: 'An NTN from the FBR. It says every online seller must register, and couriers and marketplaces may not serve those who have not.',
+        p: [
+          'You can register as a sole proprietor; you do not need a company to begin. File a return each year so you stay on the Active Taxpayers List, because the income tax withheld on your COD sales is 2% if you are on it and 4% if you are not.',
+          'Check that your brand name is free as a domain and as an Instagram handle before you print labels. Consider a trademark with IPO-Pakistan once the brand is selling; clothing is in class 25.',
+        ],
+      },
+      {
+        h: 'How do you get the first orders?',
+        short: 'Post real photos and videos of people wearing it, answer fast, and put a small ad budget behind the post that already does well.',
+        list: [
+          'Show it on a person, in daylight, with a short video of the fabric moving. Phone video is fine.',
+          'Give a size chart in inches, measured from your own pieces, and say what size the model is wearing.',
+          'Put the price in the post. Hiding it fills your inbox with “price?”.',
+          'Offer cash on delivery, and confirm every order before shipping.',
+          'Advertise only what already sells without ads, and know the most you can pay per order first.',
+        ],
+      },
+      {
+        h: 'When do you need your own website?',
+        short: 'When orders are steady and messages get lost, or when you start paying for ads. Until then, Instagram is enough.',
+        p: [
+          'A website takes the size, address and phone number without you typing, lets an ad end in a checkout, and gets you found on Google. It also keeps your customer list if your Instagram account is ever restricted.',
+        ],
+      },
+      {
+        h: 'Which mistakes should a new brand avoid?',
+        short: 'Too many designs, not knowing your real profit, and shipping unconfirmed orders. All three use up cash before the brand has found its customers.',
+        list: [
+          'Stocking many designs before one has sold out.',
+          'Counting sales instead of profit after returns.',
+          'Booking couriers for orders nobody confirmed.',
+          'Using photos from another brand. The parcel will not match, and it will come back.',
+          'Letting someone else register the domain or own the Instagram login.',
+        ],
+      },
+    ],
+    faqs: [
+      { q: 'How much money do I need to start a clothing brand in Pakistan?', a: 'It depends on your fabric, stitching and batch size. Add up one small batch, packaging, delivery for the first orders and a week of test ads, and keep enough back to pay for returned parcels.' },
+      { q: 'Can I start a clothing brand from home?', a: 'Yes. One tailor or a small stitching unit, a phone camera and an Instagram page are enough to test a first product.' },
+      { q: 'Should I sell on Daraz or my own page?', a: 'Daraz brings buyers but charges sellers and keeps the customer relationship. Your own page or website builds your brand. You can use both.' },
+      { q: 'Do I need to register a company?', a: 'Not to begin. You can register with the FBR as a sole proprietor. A company makes more sense later, with partners or investors.' },
+    ],
+    sources: [
+      { label: 'FBR: Income Tax Circular No. 01 of 2025-26, seller registration (PDF)', url: 'https://download1.fbr.gov.pk/Docs/2025841183918948CircularNo01of2025-26IncomeTax.pdf' },
+      { label: 'FBR: Withholding Income Tax Rate Card, tax year 2027 (PDF)', url: 'https://download1.fbr.gov.pk/Docs/202681113864992WithholdingTaxRatesCard2027.pdf' },
+    ],
+    next: { label: 'What tax does an online seller pay?', href: '/blog/online-business-tax-pakistan' },
+  },
+  {
     slug: 'meta-ads-budget-pakistan',
     title: 'Meta ads budget in Pakistan: how much to spend (2027)',
     h1: 'How much should you spend on Meta ads in Pakistan?',
