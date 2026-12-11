@@ -47,3 +47,15 @@ Perplexity, Q1 only: not mentioned. It named HypeUp, Storelala, WooCommerce and 
   - dateModified is now 2026-12-10.
 - Service and stores pages were not changed yet.
 - The 6 Jan 2027 re-check falls only about 4 weeks after this change, so treat it as an early read. Judge it properly around February.
+- Later on 10 Dec, the money pages got the same answer-first treatment: 5 service pages (commit 3437427), and on stores the 6 feature pages, /features and /shopify-alternative-pakistan (commit 937f374).
+- Full claude-seo audit of both sites; report in website/seo-audits/FULL-AUDIT-REPORT.md. Fixes from it are deployed (commits 855826d, 8027385 and stores 7a9e180):
+  - profit tracking described as an add-on everywhere
+  - Shopify range Rs 10,000–13,000 on both sites
+  - PostEx and Rocket named
+  - shorter titles and descriptions
+  - Organization disambiguatingDescription (not Automatio) and a WebSite node
+  - security headers
+  - real sitemap dates
+- Indexing:
+  - IndexNow pinged for all changed URLs.
+  - GSC indexing requested for 12 URLs. Two of them, the courier-booking and profit-tracking feature pages, had been unknown to Google until then.
