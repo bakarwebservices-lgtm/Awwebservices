@@ -6,6 +6,7 @@ import { ORG_ID } from '@/lib/siteConfig';
 import PageHead, { crumbSchema } from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
 import { services } from '@/data/services';
+import { srcSetFor } from '@/lib/smallImages';
 
 export const metadata: Metadata = {
   title: 'Services: websites, stores, ads and automation',
@@ -29,11 +30,11 @@ export const metadata: Metadata = {
 };
 
 const serviceImages: Record<string, string> = {
-  'website-design': '/images/services/website-design.jpg',
-  'digital-marketing': '/images/services/digital-marketing.jpg',
-  'e-commerce': '/images/services/e-commerce.jpg',
-  'business-automation': '/images/services/business-automation.jpg',
-  'virtual-assistance': '/images/services/virtual-assistance.jpg',
+  'website-design': '/images/services/website-design.webp',
+  'digital-marketing': '/images/services/digital-marketing.webp',
+  'e-commerce': '/images/services/e-commerce.webp',
+  'business-automation': '/images/services/business-automation.webp',
+  'virtual-assistance': '/images/services/virtual-assistance.webp',
 };
 
 export default function ServicesPage() {
@@ -52,7 +53,7 @@ export default function ServicesPage() {
           {services.map((s, i) => (
             <Link key={s.slug} href={`/services/${s.slug}`} className="svc-row">
               <div className="frame svc-row__img">
-                <img src={serviceImages[s.slug]} alt={s.title} loading={i < 2 ? 'eager' : 'lazy'} />
+                <img src={serviceImages[s.slug]} srcSet={srcSetFor(serviceImages[s.slug])} sizes="(max-width: 900px) 100vw, 50vw" width={1376} height={768} alt={s.title} loading={i < 1 ? 'eager' : 'lazy'} />
               </div>
               <div className="svc-row__body">
                 <span className="label">{s.title}</span>

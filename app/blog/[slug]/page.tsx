@@ -8,6 +8,7 @@ import EndCta from '@/components/EndCta';
 import RentMeter from '@/components/home/RentMeter';
 import ProfitCalc from '@/components/ProfitCalc';
 import { posts, postBySlug, type PostTable } from '@/data/posts';
+import { RELATED_POSTS } from '@/data/relatedPosts';
 import { SITE_URL, ORG_REF } from '@/lib/siteConfig';
 
 export const dynamicParams = false;
@@ -53,7 +54,8 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
   const p = postBySlug(params.slug);
   if (!p) notFound();
   const url = `${SITE_URL}/blog/${p.slug}`;
-  const others = posts.filter((o) => o.slug !== p.slug);
+  const picked = (RELATED_POSTS[p.slug] ?? []).flatMap((s) => postBySlug(s) ?? []);
+  const related = picked.length ? picked : posts.filter((o) => o.slug !== p.slug).slice(0, 3);
   const i = p.h1.indexOf(p.paint);
   const title = i < 0 ? p.h1 : <>{p.h1.slice(0, i)}<span className="hl" data-paint>{p.paint}</span>{p.h1.slice(i + p.paint.length)}</>;
 
@@ -162,9 +164,9 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <section className="section--tight section--paper2">
         <div className="wrap">
-          <span className="label">More from the journal</span>
+          <span className="label">Related reading</span>
           <div className="post-cards" style={{ marginTop: 28 }}>
-            {others.slice(0, 3).map((o) => (
+            {related.map((o) => (
               <Link key={o.slug} href={`/blog/${o.slug}`} className="post-card">
                 <small>{o.topic} · {o.readMins} min</small>
                 <h3>{o.h1}</h3>

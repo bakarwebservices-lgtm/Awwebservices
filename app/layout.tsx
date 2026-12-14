@@ -7,6 +7,8 @@ import Footer from '@/components/Footer';
 import ChatWidget from '@/components/ChatWidget';
 import StickyWhatsApp from '@/components/StickyWhatsApp';
 import Motion from '@/components/Motion';
+import Guard from '@/components/Guard';
+import PageTrouble from '@/components/PageTrouble';
 import '@/css/chat-widget.css';
 import '@/css/site.css';
 
@@ -67,12 +69,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           `}
         </Script>
         <a className="skip" href="#main">Skip to content</a>
-        <Header />
-        <main id="main">{children}</main>
-        <Footer />
-        <ChatWidget />
-        <StickyWhatsApp />
-        <Motion />
+        <Guard name="Header" keep="header"><Header /></Guard>
+        <Guard name="Page" keep="#main" fallback={<main id="main"><PageTrouble /></main>}><main id="main">{children}</main></Guard>
+        <Guard name="Footer" keep="footer"><Footer /></Guard>
+        <Guard name="ChatWidget"><ChatWidget /></Guard>
+        <Guard name="StickyWhatsApp"><StickyWhatsApp /></Guard>
+        <Guard name="Motion"><Motion /></Guard>
       </body>
     </html>
   );
