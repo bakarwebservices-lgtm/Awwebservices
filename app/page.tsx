@@ -51,7 +51,7 @@ export default function HomePage() {
     areaServed: ['Pakistan', 'United States', 'United Kingdom', 'Europe'],
     knowsAbout: ['Custom website development', 'E-commerce development', 'Cash on delivery e-commerce in Pakistan', 'Courier integration (PostEx, Rocket)', 'Meta ads and lead funnels', 'Business process automation', 'Next.js'],
     email: 'bakarwebservices@gmail.com',
-    telephone: '+923061513191',
+    telephone: '+923172366676',
     address: { '@type': 'PostalAddress', addressLocality: 'Lahore', addressCountry: 'PK' },
     sameAs: SAME_AS,
   };

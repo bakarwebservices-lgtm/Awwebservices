@@ -14,10 +14,10 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/company/automazio-hq';
 export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stores.automazio.com'];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
 
-export const WHATSAPP_NUMBER = '03061513191';
-export const WHATSAPP_INTL = '+92 306 1513191';
-export const WHATSAPP_LINK = 'https://wa.me/923061513191';
+export const WHATSAPP_NUMBER = '03172366676';
+export const WHATSAPP_INTL = '+92 317 2366676';
+export const WHATSAPP_LINK = 'https://wa.me/923172366676';
 export const WHATSAPP_INQUIRY_LINK =
-  'https://wa.me/923061513191?text=Hi%20Automazio,%20I%20would%20like%20to%20inquire%20about%20your%20services';
+  'https://wa.me/923172366676?text=Hi%20Automazio,%20I%20would%20like%20to%20inquire%20about%20your%20services';
 
 export const CONTACT_EMAIL = 'bakarwebservices@gmail.com';

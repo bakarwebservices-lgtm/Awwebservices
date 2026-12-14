@@ -22,7 +22,7 @@ export default function EndCta({ title }: { title?: React.ReactNode }) {
             Tell us on WhatsApp what you want built: a site, a store, ads or a system. You get a straight answer and a plan, not a sales script.
           </p>
           <div className="end__actions">
-            <a className="btn" href={MOCKUP_LINK} target="_blank" rel="noopener noreferrer">WhatsApp 0306 1513191 <Arrow /></a>
+            <a className="btn" href={MOCKUP_LINK} target="_blank" rel="noopener noreferrer">WhatsApp 0317 2366676 <Arrow /></a>
             <Link className="btn btn--line" href="/contact">Other ways</Link>
           </div>
         </div>

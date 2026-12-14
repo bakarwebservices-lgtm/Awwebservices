@@ -28,7 +28,7 @@ export default function ContactForm() {
       '',
       details.trim(),
     ].filter((l, i) => l || i === 3);
-    window.open(`https://wa.me/923061513191?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
+    window.open(`https://wa.me/923172366676?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
   };
 
   return (
