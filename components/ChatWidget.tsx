@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
+import { CONTACT_EMAIL } from '@/lib/siteConfig';
 
 // ============================================================================
 // CONFIGURATION
@@ -245,7 +246,7 @@ export default function ChatWidget({
       const errorMessage: Message = {
         id: `err_${Date.now()}`,
         sender: 'bot',
-        text: "I'm having a little trouble connecting to the server right now. Please feel free to email us directly at contact@automazio.com or try again in a moment.",
+        text: `I'm having a little trouble connecting to the server right now. Please feel free to email us directly at ${CONTACT_EMAIL} or try again in a moment.`,
         timestamp: botTimeStr,
         isError: true,
       };
