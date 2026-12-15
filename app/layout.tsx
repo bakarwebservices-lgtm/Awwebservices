@@ -4,7 +4,6 @@ import Script from 'next/script';
 import { Archivo } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import ChatWidget from '@/components/ChatWidget';
 import StickyWhatsApp from '@/components/StickyWhatsApp';
 import Motion from '@/components/Motion';
 import Guard from '@/components/Guard';
@@ -72,7 +71,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Guard name="Header" keep="header"><Header /></Guard>
         <Guard name="Page" keep="#main" fallback={<main id="main"><PageTrouble /></main>}><main id="main">{children}</main></Guard>
         <Guard name="Footer" keep="footer"><Footer /></Guard>
-        <Guard name="ChatWidget"><ChatWidget /></Guard>
+        {/* components/ChatWidget.tsx is kept but not shown: its server is offline. Put it back here once it has a permanent one. */}
         <Guard name="StickyWhatsApp"><StickyWhatsApp /></Guard>
         <Guard name="Motion"><Motion /></Guard>
       </body>
