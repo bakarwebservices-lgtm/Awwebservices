@@ -118,11 +118,11 @@ export const posts: Post[] = [
   },
   {
     slug: 'ecommerce-website-cost-pakistan',
-    title: 'Ecommerce website cost in Pakistan: what you pay for (2027)',
+    title: 'Ecommerce website price in Pakistan: what it costs (2027)',
     h1: 'How much does an ecommerce website cost in Pakistan?',
     paint: 'cost in Pakistan',
     metaDescription:
-      'An online store has a build cost, a yearly domain and, on some platforms, a monthly fee. Compare Shopify, WooCommerce and a custom store over two years.',
+      'An online store has a build cost, a yearly domain and, on some platforms, a monthly fee. Compare the price of Shopify, WooCommerce and a custom store.',
     answer:
       'An ecommerce website in Pakistan has three costs: the build, the domain and whatever you pay every month to keep it running. A .pk domain costs Rs 2,100 a year. Shopify with the apps a cash-on-delivery store needs runs about Rs 10,000–13,000 a month. A store you own costs more at the start but has no monthly platform fee, so compare two-year totals.',
     topic: 'E-commerce costs',
