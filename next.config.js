@@ -15,6 +15,10 @@ const nextConfig = {
         { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
         { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
       ],
+    }, {
+      // Pictures keep their file name, so a visitor can see an old copy for about a week after one is replaced.
+      source: '/images/:path*',
+      headers: [{ key: 'Cache-Control', value: 'public, max-age=604800, stale-while-revalidate=2592000' }],
     }];
   },
   async redirects() {
