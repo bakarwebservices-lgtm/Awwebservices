@@ -14,6 +14,7 @@ export const LINKEDIN_URL = 'https://www.linkedin.com/company/automazio-hq';
 export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stores.automazio.com',
   'https://www.sortlist.com/agency/automazio',
   'https://clutch.co/profile/automazio',
+  'https://techbehemoths.com/company/automazio',
 ];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
 
