@@ -15,6 +15,7 @@ export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stor
   'https://www.sortlist.com/agency/automazio',
   'https://clutch.co/profile/automazio',
   'https://techbehemoths.com/company/automazio',
+  'https://www.youtube.com/@automaziohq',
 ];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
 
