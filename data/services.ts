@@ -136,7 +136,7 @@ updatedAt: "2026-12-10"
       { q: "Which stores have you built?", a: "Vortex Rings, a Pakistani COD brand with a real-time profit engine, and Attireburg, a fully owned store selling in Germany and the EU." },
       { q: "How much does a store cost?", a: "Our ready store packages have one-time prices listed on stores.automazio.com. Fully custom builds are quoted after a short call." },
     ],
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-22"
   },
   {
     slug: "digital-marketing",
