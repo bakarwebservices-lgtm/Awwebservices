@@ -11,13 +11,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
-      lastModified: new Date('2026-12-14'),
+      lastModified: new Date('2026-12-22'),
       changeFrequency: 'weekly',
       priority: 1.0,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date('2026-12-10'),
+      lastModified: new Date('2026-12-22'),
       changeFrequency: 'monthly',
       priority: 0.8,
     },
@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/work`,
-      lastModified: new Date('2026-12-10'),
+      lastModified: new Date('2026-12-22'),
       changeFrequency: 'weekly',
       priority: 0.9,
     },
