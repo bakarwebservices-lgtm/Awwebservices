@@ -3,7 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL, DEMO_URL } from '@/lib/siteConfig';
+import { WHATSAPP_INQUIRY_LINK, WHATSAPP_INTL, CONTACT_EMAIL, STORE_INQUIRY_LINK } from '@/lib/siteConfig';
 
 const links = [
   { href: '/work', label: 'Work' },
@@ -75,10 +75,7 @@ export default function Header() {
             ))}
           </nav>
           <div className="nav__right">
-            <a className="btn btn--sm btn--emerald nav__demo" href={DEMO_URL} target="_blank" rel="noopener">Try the demo</a>
-            <a className="btn btn--sm btn--line nav__cta" href={WHATSAPP_INQUIRY_LINK} target="_blank" rel="noopener noreferrer">
-              WhatsApp us
-            </a>
+            <a className="btn btn--sm btn--emerald nav__store" href={STORE_INQUIRY_LINK} target="_blank" rel="noopener noreferrer" aria-label="Get your own store on WhatsApp"><span>Get your <span className="nav__own">own </span>store</span></a>
             <button className="burger" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
               <span />
               <span />
@@ -89,7 +86,7 @@ export default function Header() {
 
       <div className={`menu ${open ? 'is-open' : ''}`} id="menu" aria-hidden={!open}>
         <nav aria-label="Mobile">
-          <a className="menu__demo" href={DEMO_URL} target="_blank" rel="noopener" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Try the demo <small>Free, 2 hours</small></a>
+          <a className="menu__store" href={STORE_INQUIRY_LINK} target="_blank" rel="noopener noreferrer" tabIndex={open ? 0 : -1} onClick={() => setOpen(false)}>Get your own store <small>On WhatsApp</small></a>
           <Link href="/" tabIndex={open ? 0 : -1}>Home</Link>
           {links.map((l, i) => (
             <Link key={l.href} href={l.href} tabIndex={open ? 0 : -1}>

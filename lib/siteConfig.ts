@@ -25,6 +25,9 @@ export const WHATSAPP_LINK = 'https://wa.me/923172366676';
 export const WHATSAPP_INQUIRY_LINK =
   'https://wa.me/923172366676?text=Hi%20Automazio,%20I%20would%20like%20to%20inquire%20about%20your%20services';
 
+export const STORE_INQUIRY_LINK =
+  'https://wa.me/923172366676?text=Hi%20Automazio,%20I%20would%20like%20my%20own%20online%20store.';
+
 export const CONTACT_EMAIL = 'bakarwebservices@gmail.com';
 
 /** Free 2-hour store admin demo (lead form). The page itself is noindex. */
