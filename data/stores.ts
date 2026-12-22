@@ -88,6 +88,16 @@ export const liveWork: LiveItem[] = [
     country: 'Pakistan',
   },
   {
+    id: 'azeem',
+    name: 'Azeem Wood Crafts',
+    niche: 'Handmade wooden furniture',
+    line: 'Furniture made in Lahore, with a custom-furniture quote form that takes sizes, materials and reference photos.',
+    url: 'https://azeemwoodcrafts.com',
+    domain: 'azeemwoodcrafts.com',
+    kind: 'store',
+    country: 'Pakistan',
+  },
+  {
     id: 'attireburg',
     name: 'Attireburg',
     niche: 'Apparel & print on demand',

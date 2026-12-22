@@ -43,6 +43,8 @@ export const SMALL_IMAGES: Record<string, [number, number]> = {
   '/images/work/arena-mobile.webp': [300, 540],
   '/images/work/attireburg-desktop.webp': [700, 1200],
   '/images/work/attireburg-mobile.webp': [300, 540],
+  '/images/work/azeem-desktop.webp': [700, 1200],
+  '/images/work/azeem-mobile.webp': [300, 540],
   '/images/work/baytak-desktop.webp': [700, 1200],
   '/images/work/baytak-mobile.webp': [300, 540],
   '/images/work/dawn-desktop.webp': [700, 1200],

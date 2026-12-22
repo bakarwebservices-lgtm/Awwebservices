@@ -877,3 +877,6 @@ html { overflow-x: clip; }
 .calc__fine { font-size: 14px; color: var(--on-ink-2); line-height: 1.55; margin-top: 8px; }
 @media (max-width: 340px) { .calc__inputs { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .calc__rs input { font-size: 19px; } .calc__field { font-size: 13px; } }
+.storeband__actions { display: grid; gap: 14px; justify-items: start; }
+.storeband__try { font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.storeband__try:hover { color: var(--emerald); }

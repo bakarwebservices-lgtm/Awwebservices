@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import React from 'react';
-import { ORG_REF } from '@/lib/siteConfig';
+import { ORG_REF, DEMO_URL } from '@/lib/siteConfig';
 import JsonLd from '@/components/JsonLd';
 import PageHead from '@/components/PageHead';
 import EndCta from '@/components/EndCta';
@@ -184,7 +184,10 @@ export default function DynamicServicePage({ params }: ServicePageProps) {
                   <span className="label">Inside the admin</span>
                   <h2 className="h2" id="admin-title" style={{ marginTop: 22, maxWidth: '14ch' }}>See your real profit. <span className="hl" data-paint>Ask it anything.</span></h2>
                 </div>
-                <p className="lead" style={{ maxWidth: '34ch' }}>Every store comes with an admin built for how COD brands work. Shown here with demo data from our template store.</p>
+                <div style={{ maxWidth: '34ch' }}>
+                  <p className="lead">Every store comes with an admin built for how COD brands work. Shown here with demo data from our template store.</p>
+                  <a className="btn btn--emerald" style={{ marginTop: 24 }} href={DEMO_URL} target="_blank" rel="noopener">Try the admin yourself, free for 2 hours</a>
+                </div>
               </div>
               <div className="admin-shots">
                 <figure>

@@ -13,7 +13,7 @@ import { projects } from '@/data/projects';
 import { services } from '@/data/services';
 import { concepts } from '@/data/stores';
 import { testimonials } from '@/data/testimonials';
-import { WHATSAPP_LINK, ORG_ID, SAME_AS } from '@/lib/siteConfig';
+import { WHATSAPP_LINK, ORG_ID, SAME_AS, DEMO_URL } from '@/lib/siteConfig';
 
 const TITLE = 'Automazio | Websites, Online Stores, Ads & Automation';
 const DESC =
@@ -157,11 +157,14 @@ export default function HomePage() {
             <h2 className="h3" id="storeband-title" style={{ marginTop: 16 }}>Selling online in Pakistan? Stores have their own home now.</h2>
           </div>
           <div className="storeband__shots" aria-hidden="true">
-            {['baytak', 'hma', 'nain', 'vortex'].map((id) => (
+            {['baytak', 'azeem', 'hma', 'vortex'].map((id) => (
               <img key={id} src={`/images/work/${id}-mobile.webp`} srcSet={srcSetFor(`/images/work/${id}-mobile.webp`)} sizes="100px" alt="" width={540} height={1168} loading="lazy" />
             ))}
           </div>
-          <a className="btn" href="https://stores.automazio.com" target="_blank" rel="noopener noreferrer">Automazio Stores <Arrow /></a>
+          <div className="storeband__actions">
+            <a className="btn" href="https://stores.automazio.com" target="_blank" rel="noopener noreferrer">Automazio Stores <Arrow /></a>
+            <a className="storeband__try" href={DEMO_URL} target="_blank" rel="noopener">Or try the admin yourself, free for 2 hours</a>
+          </div>
         </div>
       </section>
 
