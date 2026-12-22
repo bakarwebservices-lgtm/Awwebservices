@@ -85,10 +85,10 @@ export default function HomePage() {
               <span>No vendor lock-in. <b>Code, data and hosting stay in your name.</b></span>
             </p>
             <div className="hero__actions">
-              <a className="btn btn--emerald" href={START_LINK} target="_blank" rel="noopener noreferrer">
-                Start a project <Arrow />
+              <a className="btn btn--emerald" href={DEMO_URL} target="_blank" rel="noopener">
+                Try our store admin free <Arrow />
               </a>
-              <Link className="btn btn--line" href="/work">See the work</Link>
+              <a className="btn btn--line" href={START_LINK} target="_blank" rel="noopener noreferrer">Start a project</a>
             </div>
           </div>
         </div>

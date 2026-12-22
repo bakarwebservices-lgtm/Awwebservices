@@ -880,3 +880,25 @@ html { overflow-x: clip; }
 .storeband__actions { display: grid; gap: 14px; justify-items: start; }
 .storeband__try { font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .storeband__try:hover { color: var(--emerald); }
+
+/* The demo is the main action: always in the header, first in the phone menu. */
+.nav__links a { white-space: nowrap; }
+.menu nav a.menu__demo { color: var(--emerald-light); }
+.menu nav a.menu__demo { flex-wrap: wrap; gap: 4px 14px; padding-bottom: 12px; }
+.menu nav a.menu__demo small { white-space: nowrap; }
+@media (max-width: 480px) {
+  .nav__in { gap: 8px; }
+  .nav__right { gap: 8px; }
+  .nav .mark { gap: 8px; }
+  .nav .mark__svg { width: 34px; height: 34px; }
+  .nav .mark__word { font-size: 18px; }
+  .nav .burger { width: 44px; height: 44px; }
+  .nav__demo { padding: 0 12px; font-size: 14px; }
+}
+@media (max-width: 349px) { .nav__demo { display: none; } }
+body.menu-open .nav__demo { visibility: hidden; }
+/* The floating chat button never sits on top of the menu's own button. */
+body.menu-open .sticky-whatsapp-root { visibility: hidden; }
+/* At the very top of the homepage it would cover the hero buttons, so it appears on scroll. */
+body:has(.hero):has(.nav:not(.is-scrolled)) .sticky-whatsapp-root { visibility: hidden; }
+@media (max-width: 1099px) { .nav .nav__cta { display: none; } }
