@@ -364,8 +364,8 @@ body.menu-open .burger span { background: var(--paper); }
    ========================================================================== */
 .statement { font-family: var(--font-display); font-variation-settings: 'wdth' var(--wdth, 112); font-weight: 700; font-size: clamp(30px, 4.3vw, 68px); line-height: 1.06; letter-spacing: -0.018em; max-width: 22ch; }
 .statement .w { transition: color 0.3s; }
-.js .statement[data-scrub] .w { color: rgba(18, 18, 18, 0.16); }
-.js .section--ink .statement[data-scrub] .w { color: rgba(246, 242, 234, 0.18); }
+.js .statement[data-scrub] .w { color: rgba(18, 18, 18, 0.62); }
+.js .section--ink .statement[data-scrub] .w { color: rgba(246, 242, 234, 0.62); }
 .js .statement[data-scrub] .w.on { color: inherit; }
 .statement-grid { display: grid; gap: 40px; }
 @media (min-width: 1024px) { .statement-grid { grid-template-columns: 1fr 2.6fr; } }
@@ -561,7 +561,7 @@ body.menu-open .burger span { background: var(--paper); }
 .foot { background: var(--ink); color: var(--on-ink); padding-block: clamp(56px, 6vw, 96px) 28px; }
 .foot__grid { display: grid; gap: 44px; }
 .foot__brand p { color: var(--on-ink-2); max-width: 34ch; margin-top: 18px; font-size: 15px; }
-.foot h4 { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-ink-2); font-weight: 600; margin-bottom: 16px; }
+.foot h2 { font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-ink-2); font-weight: 600; margin-bottom: 16px; }
 .foot li + li { margin-top: 10px; }
 .foot li a { color: var(--on-ink); transition: color 0.2s; font-size: 15px; }
 .foot li a:hover { color: var(--emerald-light); }

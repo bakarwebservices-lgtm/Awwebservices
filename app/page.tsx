@@ -48,7 +48,7 @@ export default function HomePage() {
     logo: 'https://automazio.com/images/logo-mark.png',
     image: 'https://automazio.com/images/og.png',
     description: 'Automazio is a Lahore studio that builds custom websites, online stores, Meta ad funnels and business automation for businesses in Pakistan, the US and Europe. The code, data and hosting stay in the client’s name, with no monthly platform fees.',
-    areaServed: ['Pakistan', 'United States', 'United Kingdom', 'Europe'],
+    areaServed: ['Pakistan', 'United States', 'Europe'],
     knowsAbout: ['Custom website development', 'E-commerce development', 'Cash on delivery e-commerce in Pakistan', 'Courier integration (PostEx, Rocket)', 'Meta ads and lead funnels', 'Business process automation', 'Next.js'],
     email: 'bakarwebservices@gmail.com',
     telephone: '+923172366676',
@@ -72,8 +72,8 @@ export default function HomePage() {
             <span className="label label--plain muted">Lahore · <Clock /> PKT</span>
           </div>
           <h1 className="hero__title">
-            <span className="row"><span>We build the</span></span>
-            <span className="row indent"><span><span className="hl">systems</span> behind</span></span>
+            <span className="row"><span>We build the{' '}</span></span>
+            <span className="row indent"><span><span className="hl">systems</span> behind{' '}</span></span>
             <span className="row"><span>growing brands.</span></span>
           </h1>
           <div className="hero__bottom">

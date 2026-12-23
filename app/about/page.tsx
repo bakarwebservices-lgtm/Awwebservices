@@ -35,7 +35,7 @@ export default function AboutPage() {
     { n: String(liveWork.length), l: 'live sites and stores' },
     { n: String(concepts.length), l: 'concept builds' },
     { n: String(services.length), l: 'services under one roof' },
-    { n: '2', l: 'markets: Pakistan and the EU' },
+    { n: '3', l: 'markets: Pakistan, the US and Europe' },
   ];
   return (
     <>

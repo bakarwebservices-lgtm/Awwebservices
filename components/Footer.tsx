@@ -15,7 +15,7 @@ export default function Footer() {
             <p>Websites, online stores, Meta ads and automation for growing businesses. Custom-built, and fully yours.</p>
           </div>
           <div>
-            <h4>Talk</h4>
+            <h2>Talk</h2>
             <ul>
               <li><a href={WHATSAPP_INQUIRY_LINK} target="_blank" rel="noopener noreferrer">WhatsApp {WHATSAPP_INTL}</a></li>
               <li><a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
@@ -25,7 +25,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Services</h4>
+            <h2>Services</h2>
             <ul>
               {services.map((s) => (
                 <li key={s.slug}><Link href={`/services/${s.slug}`}>{s.short}</Link></li>
@@ -33,7 +33,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h4>Live work</h4>
+            <h2>Live work</h2>
             <ul>
               {liveWork.slice(0, 6).map((w) => (
                 <li key={w.id}><a href={w.url} target="_blank" rel="noopener noreferrer">{w.name}</a></li>
