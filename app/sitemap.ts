@@ -46,8 +46,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     },
     {
+      url: `${baseUrl}/connect`,
+      lastModified: new Date('2026-12-23'),
+      changeFrequency: 'yearly',
+      priority: 0.4,
+    },
+    {
       url: `${baseUrl}/privacy-policy`,
-      lastModified: new Date('2026-12-01'),
+      lastModified: new Date('2026-12-23'),
       changeFrequency: 'yearly',
       priority: 0.3,
     },

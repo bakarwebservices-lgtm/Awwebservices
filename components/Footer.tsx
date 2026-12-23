@@ -45,7 +45,7 @@ export default function Footer() {
         <div className="foot__bottom">
           <span>© {new Date().getFullYear()} Automazio · Lahore, Pakistan</span>
           <span>
-            <Link href="/privacy-policy">Privacy</Link> &nbsp;·&nbsp; <Link href="/terms-of-service">Terms</Link>
+            <Link href="/connect">Connect Google</Link> &nbsp;·&nbsp; <Link href="/privacy-policy">Privacy</Link> &nbsp;·&nbsp; <Link href="/terms-of-service">Terms</Link>
           </span>
         </div>
       </div>
