@@ -9,7 +9,7 @@ import RentMeter from '@/components/home/RentMeter';
 import ProfitCalc from '@/components/ProfitCalc';
 import { posts, postBySlug, type PostTable } from '@/data/posts';
 import { RELATED_POSTS } from '@/data/relatedPosts';
-import { SITE_URL, ORG_REF } from '@/lib/siteConfig';
+import { SITE_URL, ORG_REF, AUTHOR, AUTHOR_REF } from '@/lib/siteConfig';
 
 export const dynamicParams = false;
 
@@ -26,7 +26,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: { absolute: p.title.length > 48 ? p.title : `${p.title} | Automazio` },
     description: p.metaDescription,
     alternates: { canonical: url },
-    openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', publishedTime: p.date, images: [{ url: '/images/og.png', width: 1200, height: 630, alt: p.title }] },
+    openGraph: { title: p.title, description: p.metaDescription, url, type: 'article', publishedTime: p.date, authors: [AUTHOR.name], images: [{ url: '/images/og.png', width: 1200, height: 630, alt: p.title }] },
     twitter: { card: 'summary_large_image', title: p.title, description: p.metaDescription, images: ['/images/og.png'] },
   };
 }
@@ -69,7 +69,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
     mainEntityOfPage: url,
     datePublished: p.date,
     dateModified: p.updated ?? p.date,
-    author: ORG_REF,
+    author: AUTHOR_REF,
     publisher: ORG_REF,
     image: `${SITE_URL}/images/og.png`,
     ...(p.sources.length ? { citation: p.sources.map((s) => s.url) } : {}),
@@ -88,7 +88,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
 
       <PageHead crumbs={[{ name: 'Journal', href: '/blog' }, { name: p.topic }]} label={p.topic} title={title} lead={p.answer}>
         <p className="post-meta">
-          <span>By Automazio</span><span aria-hidden="true">·</span>
+          <span>By {AUTHOR.name}, {AUTHOR.role}</span><span aria-hidden="true">·</span>
           <time dateTime={p.date}>{fmtDate(p.date)}</time><span aria-hidden="true">·</span>
           {p.updated && p.updated !== p.date && <><span>Updated <time dateTime={p.updated}>{fmtDate(p.updated)}</time></span><span aria-hidden="true">·</span></>}
           <span>{p.readMins} min read</span>
@@ -133,6 +133,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 <ol>{p.sources.map((s) => <li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.label}</a></li>)}</ol>
               </div>
             )}
+            <p className="post__author"><b>About the author.</b> {AUTHOR.bio}</p>
           </article>
 
           <aside className="post__aside">

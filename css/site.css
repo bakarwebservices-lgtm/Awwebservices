@@ -820,6 +820,7 @@ html { overflow-x: clip; }
 .post__next small { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--emerald-light); }
 .post__next b { font-family: var(--font-display); font-variation-settings: 'wdth' 112; font-size: 20px; line-height: 1.2; }
 .post__next:hover { background: var(--emerald-deep); }
+.prose .post__author { margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(18, 18, 18, 0.18); font-size: 15px; }
 .post__sources ol { margin-top: 12px; padding-left: 20px; list-style: decimal; display: grid; gap: 6px; font-size: 15px; }
 
 .ptable-wrap { margin: 24px 0 8px; overflow-x: auto; }

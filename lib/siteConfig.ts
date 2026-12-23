@@ -19,6 +19,14 @@ export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stor
 ];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
 
+/** Author of the journal articles. Name and wording approved by Abu Bakr on 23 Dec 2026 (no photo). */
+export const AUTHOR = {
+  name: 'Abu Bakr',
+  role: 'co-founder of Automazio',
+  bio: 'Abu Bakr is a co-founder of Automazio and builds online stores for Pakistani brands.',
+};
+export const AUTHOR_REF = { '@type': 'Person', '@id': 'https://automazio.com/#abu-bakr', name: AUTHOR.name, jobTitle: 'Co-founder', description: AUTHOR.bio, worksFor: ORG_REF };
+
 export const WHATSAPP_NUMBER = '03172366676';
 export const WHATSAPP_INTL = '+92 317 2366676';
 export const WHATSAPP_LINK = 'https://wa.me/923172366676';

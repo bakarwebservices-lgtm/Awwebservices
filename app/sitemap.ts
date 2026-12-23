@@ -81,7 +81,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const postRoutes: MetadataRoute.Sitemap = posts.map((post) => ({
     url: `${baseUrl}/blog/${post.slug}`,
-    lastModified: new Date(post.date),
+    // 23 Dec 2026: named author added to every article (visible text and structured data).
+    lastModified: new Date([post.updated ?? post.date, '2026-12-23'].sort().at(-1)!),
     changeFrequency: 'monthly',
     priority: 0.7,
   }));
