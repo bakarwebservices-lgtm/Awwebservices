@@ -100,7 +100,7 @@ export const liveWork: LiveItem[] = [
   {
     id: 'attireburg',
     name: 'Attireburg',
-    niche: 'Apparel & print on demand',
+    niche: 'Clothing',
     line: 'A German clothing brand on its own platform: PayPal checkout, EU compliance, no platform fees.',
     url: 'https://www.attireburg.de',
     domain: 'attireburg.de',

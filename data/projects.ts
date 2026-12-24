@@ -89,11 +89,15 @@ export const projects: ProjectItem[] = [
     builtWith: ["Zero Platform Fees", "100% Owned Storefront", "Native PayPal Checkout", "German & EU Compliance"],
     location: "Germany & EU",
     body: {
-      problem: "Attireburg needed an online store but wanted to actually own their infrastructure rather than rent it through a platform like Shopify: platform fees, limited customization, and no real ownership of data or codebase were the core concerns.",
+      problem: "The owner of Attireburg did not want a simple Shopify store. They wanted a store of their own, built around the way the brand already handles its stock and orders, without platform fees and with full ownership of the code and the data.",
       solution: [
         {
           heading: "Fully Custom Storefront",
           text: "A complete e-commerce frontend and backend built from the ground up rather than assembled from a platform's theme system."
+        },
+        {
+          heading: "An Admin Built Around Their Workflow",
+          text: "Shoppers see a normal clothing store: pick a hoodie or T-shirt, a colour and a size, and buy. Behind it, the admin follows the brand's own way of keeping stock and preparing orders. Each order arrives with the exact item, colour and size the customer chose, so the team only has to prepare it and ship it."
         },
         {
           heading: "Direct Infrastructure Ownership",
@@ -108,11 +112,11 @@ export const projects: ProjectItem[] = [
           text: "Full OWASP Top 10 audit completed, closing IDOR vulnerabilities and unauthenticated routes discovered during review."
         }
       ],
-      result: "Attireburg operates on infrastructure it fully owns, with no platform fees and no vendor lock-in, running a checkout experience built specifically for its European customer base.",
+      result: "Attireburg runs on a store it fully owns, with no platform fees. The website handles the ordering, stock and payment side, and the team does the hands-on work of preparing and shipping each order.",
       before: "Platform Rent & Third-Party Fees",
       after: "100% Owned Infrastructure & $0 Platform Rent"
     },
-    updatedAt: "2026-08-01"
+    updatedAt: "2026-12-24"
   },
   {
     slug: "css-kro",
@@ -134,7 +138,7 @@ export const projects: ProjectItem[] = [
     builtWith: ["Instant AI Essay Marking", "24-Yr Past Paper Archive", "Automated Daily Current Affairs", "Exam-Grade Scoring"],
     location: "Pakistan",
     body: {
-      problem: "CSS exam aspirants in Pakistan had to piece together prep material from scattered sources (newspapers, old past papers, essay feedback) with no single place to study from or get consistent feedback on their writing.",
+      problem: "CSS Kro is a startup for people preparing for Pakistan's CSS exam. Its founders saw that everything an aspirant needs was scattered: past papers in one place, newspapers in another, study material and essay feedback somewhere else. They wanted all of it under one umbrella.",
       solution: [
         {
           heading: "Curated Daily Newspaper Summaries",
@@ -149,11 +153,11 @@ export const projects: ProjectItem[] = [
           text: "Students submit essays and receive a score out of 100 with structural, examiner-style feedback, scored against exam-specific structural criteria rather than generic writing feedback."
         }
       ],
-      result: "A single platform replacing what used to require piecing together newspapers, forums, and disconnected past-paper sources, with automated essay feedback available on demand.",
+      result: "Aspirants now have one place for past papers, study resources, daily newspaper summaries and essay feedback, instead of piecing them together from newspapers, forums and scattered PDFs.",
       before: "Scattered Forums & Delayed Human Marking",
       after: "Centralized Hub & Instant Examiner AI Feedback"
     },
-    updatedAt: "2026-08-01"
+    updatedAt: "2026-12-24"
   },
   {
     slug: "zn-interiors",
@@ -306,7 +310,7 @@ export const projects: ProjectItem[] = [
     builtWith: ["Online Appointment Booking", "AI Frame Animation Visuals", "Google Local SEO Optimized", "Mobile Booking Flow"],
     location: null,
     body: {
-      problem: "Many local service businesses (auto shops, repair services) have a Facebook page but no real website, losing potential customers who search on Google before calling.",
+      problem: "We built this demo for a prospect in the US who wanted a website for a car repair business. The aim was to show how someone searching for a repair could see the services and book a visit online.",
       solution: [
         {
           heading: "Custom Frame-Sequence Animation",
@@ -321,11 +325,11 @@ export const projects: ProjectItem[] = [
           text: "An online appointment scheduling form with vehicle details, service selection, and preferred time slot, designed to convert a Google search into a booked appointment."
         }
       ],
-      result: "A concept build demonstrating how a local service business can move from a Facebook-only presence to a full booking-capable website.",
+      result: "A working demo of a repair shop website with its services and an online booking form. It is a concept, not a live client site.",
       before: null,
       after: null
     },
-    updatedAt: "2026-08-01"
+    updatedAt: "2026-12-24"
   },
   {
     slug: "swanah",
@@ -384,7 +388,7 @@ export const projects: ProjectItem[] = [
     builtWith: ["Occasion-Based E-Commerce", "Bespoke Concierge Ordering", "Curated Premium Collections", "Local Florist Booking"],
     location: null,
     body: {
-      problem: "Local florists competing on quality and presentation need a storefront that reflects a premium positioning, not a generic template.",
+      problem: "We built this demo for a prospect in Karachi who wanted to sell flowers online. The aim was to show what a premium flower shop could look like, instead of a generic template.",
       solution: [
         {
           heading: "Curated Collection Structure",
@@ -399,10 +403,10 @@ export const projects: ProjectItem[] = [
           text: "Structured browsing by occasion (birthdays, anniversaries, weddings, sympathy) rather than just by product type, matching how customers actually search for flowers."
         }
       ],
-      result: "A concept build demonstrating premium local e-commerce design for a service-based, occasion-driven business.",
+      result: "A demo flower store that customers can browse by occasion, with a consultation option for bigger orders. It is a concept, not a live client site.",
       before: null,
       after: null
     },
-    updatedAt: "2026-08-01"
+    updatedAt: "2026-12-24"
   }
 ];
