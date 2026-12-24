@@ -16,6 +16,7 @@ export const SAME_AS = [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, 'https://stor
   'https://clutch.co/profile/automazio',
   'https://techbehemoths.com/company/automazio',
   'https://www.youtube.com/@automaziohq',
+  'https://www.google.com/maps?cid=8598996421380805036', // Google Business Profile, verified 24 Dec 2026
 ];
 export const ORG_REF = { '@type': 'Organization', '@id': ORG_ID, name: 'Automazio', url: 'https://automazio.com' };
 
